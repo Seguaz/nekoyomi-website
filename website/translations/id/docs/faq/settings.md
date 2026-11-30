@@ -22,10 +22,12 @@ Buka <nav to="appearance">. Di bawah **Bilah navigasi**, Anda dapat:
 
 ## Bisakah saya memilih bagian mana yang muncul di Pembaruan dan Riwayat? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Ya. Di <nav to="appearance">, gunakan **Bagian Manga / Anime** untuk menampilkan keduanya (dan memilih mana yang muncul lebih dulu), atau hanya salah satunya.
+Novel mendapatkan subtab **Novel** sendiri saat tab **Novel** ada di bilah navigasi Anda (kecuali dengan **Hanya anime**).
 
 ## Bagaimana cara mengganti ikon aplikasi? {#how-do-i-change-the-app-icon}
 Buka <nav to="appearance"> -> **Ikon aplikasi** lalu pilih salah satu. Beberapa di antaranya dirancang oleh komunitas dalam kontes seni kami.
 Di Android 13 dan yang lebih baru, ikon juga dapat mengikuti tema sistem Anda (ikon bertema).
+Aplikasi perlu dimulai ulang untuk menerapkan ikon baru: pilih **Mulai ulang sekarang** atau **Nanti**.
 
 ## Bagaimana cara mengubah sampul buram di belakang entri? {#how-do-i-change-the-blurred-cover-behind-entries}
 Di <nav to="appearance">, di bawah **Latar sampul**, sesuaikan opasitas, efek buram, dan tingkat kegelapannya.

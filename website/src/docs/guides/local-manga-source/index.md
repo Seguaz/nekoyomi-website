@@ -43,7 +43,8 @@ For text novels in `.epub` format, use the **Local novel source** instead. See t
 
 If you add more chapters then you'll have to manually refresh the chapter list (by pulling down the list).
 
-Supported chapter formats are folders with pictures inside (such as `.jpg`, `.png`, etc) or archive files (`ZIP`/`CBZ`, `RAR`/`CBR`, and `EPUB`).
+Supported chapter formats are folders with pictures inside (such as `.jpg`, `.png`, etc) or archive files (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT`, and `EPUB`).
+To read light novels in `.epub` as text, use the [Local novel source](/docs/guides/local-novel-source/) instead.
 But expect better performance with directories and `ZIP`/`CBZ`.
 
 Note that a single folder or archive file is treated as a single chapter. For example, Nekoyomi will not automatically split an `EPUB` file containing multiple chapters into separate chapters within the app.

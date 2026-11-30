@@ -37,6 +37,11 @@ description: İzleme, kitaplığınızı farklı çevrimiçi hizmetlerle takip e
 > Nasıl kurulacağını [Suwayomi](https://suwayomi.org/) web sitesinden öğrenin.
 ::::
 
+## Light novel'lar {#light-novels}
+
+Novel'larda da **İzleme** düğmesi vardır ve manga ile aynı izleyicileri kullanırlar.
+Ancak çoğu izleyici light novel'ları arama sonuçlarına dahil etmez, bu yüzden okuduğunuz novel'ı bulamayabilirsiniz.
+
 ## Genel sorular {#general-questions}
 
 ### İzleyicilere nasıl giriş yaparım? {#how-do-i-log-in-to-trackers}

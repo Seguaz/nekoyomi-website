@@ -37,6 +37,11 @@ Tracking helps you automatically send read chapters to supported trackers, so yo
 > Learn how to set it up on the [Suwayomi](https://suwayomi.org/) website.
 ::::
 
+## Light novels {#light-novels}
+
+Novels have the **Tracking** button too, and they use the same trackers as manga.
+However, most trackers leave light novels out of their search results, so you may not find the novel you're reading.
+
 ## General questions {#general-questions}
 
 ### How do I log in to trackers? {#how-do-i-log-in-to-trackers}

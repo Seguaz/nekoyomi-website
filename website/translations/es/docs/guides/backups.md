@@ -20,9 +20,10 @@ Las copias de seguridad de **Nekoyomi** son compatibles entre distintas versione
 ## Información general sobre las copias de seguridad {#general-backup-details}
 
 ### ¿Qué se incluye en una copia de seguridad? {#what-s-included-in-a-backup}
-- **Títulos**
-- **Categorías**
+- **Títulos** (anime, manga y novelas)
+- **Categorías**, incluidas las categorías de novelas
 - **Episodios vistos / Capítulos leídos** de los títulos de la biblioteca
+- Contadores de **Veces visto / Veces leído**
 - **Ajustes de seguimiento**
 - **Historial de visionado/lectura**
 - **Información de las series**
@@ -88,5 +89,6 @@ Además, algunos forks tienen limitaciones específicas al restaurar copias de s
 
 - Todos los forks tienen ajustes y cambios propios que pueden guardarse en las copias de seguridad.
   Esos ajustes no se restauran en **Nekoyomi** y se perderán al crear una nueva copia de seguridad.
+- Las novelas y las categorías de novelas son una función de **Nekoyomi**, así que otras apps no pueden restaurarlas como novelas.
 
 Ten en cuenta estas limitaciones al trabajar con copias de seguridad entre distintos forks de **Aniyomi** y **Mihon**.

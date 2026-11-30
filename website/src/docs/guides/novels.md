@@ -19,6 +19,8 @@ To add it to the bottom bar:
 1. Go to <nav to="appearance"> -> **Navigation style**.
 1. Check **Novels** and drag it to the position you want.
 
+This also adds a **Novels** sub-tab to Updates and History.
+
 ## Add novel sources {#add-novel-sources}
 
 Novel sources come from novel extension repositories, just like manga and anime sources.
@@ -69,36 +71,19 @@ When a chapter ends, it continues into the next one, and it stops at the end of 
 ## Downloads {#downloads}
 
 Novel chapters can be downloaded like manga chapters, and downloaded chapters can be read offline.
+They show up in the **Manga** tab of the download queue.
 
 ## Local novels {#local-novels}
 
 To read your own `.epub` files, use the **Local novel source** in the **Novel sources** tab.
-
-### Importing from the app {#importing-from-the-app}
-
-1. Open the **Local novel source**.
-1. Tap the **Import** button in the toolbar.
-1. Enter a title, then add the `.epub` files (or a whole folder) and confirm.
-
-### Adding files manually {#adding-files-manually}
-
-You can also place novels in the `localnovel` folder inside your storage location (e.g. `/Nekoyomi/localnovel/`), with one folder per novel:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Epubs in the Local novel source count as novels: they go to the novel library, updates and history, and they open in the text reader.
+You can import them from the app or place them in the `localnovel` folder. The [Local novel source guide](/docs/guides/local-novel-source/) explains how.
 
 ## Organizing your novels {#organizing-your-novels}
 
 - **Categories:** novel categories are separate from manga ones. Manage them in <nav to="categories"> -> **Novels**.
 - **Library settings:** filters, tag filters, grouping, pinning, column count and [custom series](/docs/faq/library#how-do-i-group-several-entries-into-one-series) work the same as in the manga library, but are saved separately.
-- **Updates and history:** novels have their own **Novels** sub-tab in Updates and History.
-- **Library updates:** refreshing the novel library only updates novels. To choose which novel categories are included in or excluded from automatic updates, go to <nav to="library">.
+- **Updates and history:** novels have their own **Novels** sub-tab in Updates and History, shown when the **Novels** tab is in your navigation bar.
+- **Library updates:** refreshing the novel library only updates novels. To choose which novel categories are included in or excluded from automatic updates, go to <nav to="library"> and tap **Novel Categories** under **Global update**.
 - **Migration:** use the **Migrate Novels** tab in <nav to="main_browse">. Novels are only matched with novel sources.
+- **Tracking:** novels use the same trackers as manga. See [Tracking](/docs/guides/tracking#light-novels).
 - **Backups:** novels and their categories are included in your backups.

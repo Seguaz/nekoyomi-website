@@ -1,14 +1,14 @@
 ---
-title: Yerel anime/manga kaynağı
+title: Yerel kaynaklar
 titleTemplate: Göz At - Sıkça Sorulan Sorular
-description: Yerel anime/manga kaynağı hakkında Sıkça Sorulan Sorular.
+description: Yerel anime, manga ve novel kaynakları hakkında Sıkça Sorulan Sorular.
 ---
 
-# Yerel anime/manga kaynağı {#local-anime-manga-source}
-Yerel anime/manga kaynağı hakkında Sıkça Sorulan Sorular.
+# Yerel kaynaklar {#local-anime-manga-source}
+Yerel anime, manga ve novel kaynakları hakkında Sıkça Sorulan Sorular.
 
 ## İndirdiğim serileri nasıl içe aktarabilirim? {#how-can-i-import-my-downloaded-series}
-Adım adım bir süreç için [yerel manga kaynağı kılavuzuna](/docs/guides/local-manga-source/) veya [yerel anime kaynağı kılavuzuna](/docs/guides/local-anime-source/) başvurmanızı öneririz.
+Adım adım bir süreç için [yerel manga kaynağı](/docs/guides/local-manga-source/), [yerel anime kaynağı](/docs/guides/local-anime-source/) ve [yerel novel kaynağı](/docs/guides/local-novel-source/) kılavuzlarına başvurmanızı öneririz.
 
 ## Nekoyomi klasörünü bulamazsam ne yapmalıyım? {#what-should-i-do-if-i-can-t-find-the-nekoyomi-folder}
 **Nekoyomi** klasörü görünmüyorsa bir dosya yöneticisi kullanarak oluşturun.
@@ -22,7 +22,7 @@ Bazen yerel serilerin kapak görselleri görünmeyebilir.
 1. İzlediğiniz/okuduğunuz bölümlerin ekran görüntüsünü alın, ardından seriyi kitaplığınızdan kaldırın.
 1. <nav to="advanced"> bölümüne gidin ve **Veritabanını temizle** seçeneğine dokunun.
    * Bu işlem yalnızca kitaplığınızda olmayan serileri etkiler.
-2. <nav to="sources"> bölümüne dönün, **Yerel anime kaynağı** veya **Yerel manga kaynağı** bölümüne gidin ve seriyi bulun.
+2. <nav to="sources"> bölümüne dönün, **Yerel anime kaynağı**, **Yerel manga kaynağı** veya **Yerel novel kaynağı** bölümüne gidin ve seriyi bulun.
    * Kapak sorunu artık çözülmüş olmalıdır.
    * Seriyi kitaplığınıza yeniden ekleyin, izlediğiniz/okuduğunuz bölümleri işaretleyin ve gerekirse izlemeyi yeniden etkinleştirin.
 

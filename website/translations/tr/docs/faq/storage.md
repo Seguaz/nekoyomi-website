@@ -209,7 +209,7 @@ Mevcut bir `downloads` klasörünüz varsa onun üst klasörünü seçmeli (vars
 Yukarıdaki örnekte `downloads` klasörünün ayarlanan konumun _içinde_ bir klasör olduğuna ve her kaynağın klasörünün o `downloads` klasörünün _içinde_ bulunduğuna dikkat edin.
 :::
 
-Depolama konumunuzu değiştirmeniz gerekiyorsa veya dosyaları uygulamanın dışından taşıdıysanız, <nav to="advanced"> bölümüne gidip **İndirmeleri tekrar kontrol et** seçeneğine dokunarak uygulamayı dosyaları yeniden kontrol etmeye zorlamanız gerekebilir.
+Depolama konumunuzu değiştirmeniz gerekiyorsa veya dosyaları uygulamanın dışından taşıdıysanız, <nav to="data-and-storage"> (veya <nav to="advanced">) bölümüne gidip **İndirmeleri tekrar kontrol et** seçeneğine dokunarak uygulamayı dosyaları yeniden kontrol etmeye zorlamanız gerekebilir.
 
 # Kapsamlı Depolama {#scoped-storage}
 

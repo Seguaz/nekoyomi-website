@@ -209,7 +209,7 @@ Si ya tienes una carpeta `downloads`, debes seleccionar su carpeta superior (si 
 Fíjate en el ejemplo de arriba: `downloads` es una carpeta _dentro_ de la ubicación que se establece, y las carpetas de cada fuente están _dentro_ de esa carpeta `downloads`.
 :::
 
-Si necesitas cambiar la ubicación del almacenamiento o has movido archivos desde fuera de la app, puede que tengas que obligar a la app a volver a comprobar los archivos: ve a <nav to="advanced"> y toca **Reconstruir el índice de descargas**.
+Si necesitas cambiar la ubicación del almacenamiento o has movido archivos desde fuera de la app, puede que tengas que obligar a la app a volver a comprobar los archivos: ve a <nav to="data-and-storage"> (o a <nav to="advanced">) y toca **Reconstruir el índice de descargas**.
 
 # Almacenamiento específico {#scoped-storage}
 

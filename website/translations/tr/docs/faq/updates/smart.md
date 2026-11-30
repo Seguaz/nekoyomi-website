@@ -13,5 +13,7 @@ Nekoyomi, kaynaklar üzerindeki yükü azaltmak için genel güncellemedeki seri
 3. **Bölümlerin tamamlanması**: Serinin **okunmamış bölümü** veya **izlenmemiş bölümü** olmamalıdır; yani elinizdeki tüm bölümleri okumuş veya izlemiş olmalısınız.
 4. **Geçen süre**: Serinin son güncellemesinden bu yana, **uygulamanın yeni bir bölümün mevcut olduğunu tahmin edeceği** kadar zaman geçmiş olmalıdır.
 
+Bu koşullar yalnızca otomatik güncellemeler için geçerlidir, kendi başlattığınız bir yenileme için geçerli değildir.
+
 Uygulamanın bir seri için ne sıklıkla yeni bölüm tahmin ettiğini **kum saatine bakarak** görebilirsiniz.
 O kadar gün geçtikten sonra uygulama, o serinin güncellemeleri kontrol etmesine izin verir.

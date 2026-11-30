@@ -31,11 +31,13 @@ Jakmile máte **Nekoyomi** nainstalované ve svém zařízení, můžete si při
 Pokyny najdete v návodech k lokálním zdrojům:
 - [Manga](/docs/guides/local-manga-source/)
 - [Anime](/docs/guides/local-anime-source/)
+- [Novely](/docs/guides/local-novel-source/)
 
 == Externí repozitáře
-Externí repozitáře přidávají do **Nekoyomi** další zdroje. Externí repozitář přidáte tak, že přejdete do <nav to="browse"> a klepnete na **Repozitáře rozšíření anime/mangy**.
+Externí repozitáře přidávají do **Nekoyomi** další zdroje. Externí repozitář přidáte tak, že přejdete do <nav to="browse"> a klepnete na **Repozitáře rozšíření anime** nebo **Repozitáře rozšíření mangy**.
 
-Tam můžete přidávat repozitáře zadáním adres URL, které končí na `index.min.json`.
+Tam můžete přidat repozitář zadáním jeho adresy URL (obvykle končí na `index.min.json`).
+Repozitáře novel se přidávají v **Repozitáře rozšíření novel**, jak je vysvětleno v [návodu k light novelám](/docs/guides/novels#add-novel-sources).
 
 ::: danger Upozornění
 Nekoyomi neposkytuje žádné prostředky pro neoficiální repozitáře. Mějte na paměti, že jakékoli repozitáře nebo rozšíření třetích stran budou mít plný přístup k aplikaci a mohou obsahovat malware.
@@ -57,7 +59,7 @@ Nekoyomi neposkytuje žádné prostředky pro neoficiální rozšíření. Mějt
 
 ### Přidání sérií do knihovny {#adding-series-to-your-library}
 
-Po instalaci požadovaného rozšíření ho najdete na kartě **Zdroje mangy/anime**.
+Po instalaci požadovaného rozšíření ho najdete na kartě **Zdroje anime**, **Zdroje mangy** nebo **Zdroje novel**.
 
 Sérii do knihovny přidáte takto:
 
@@ -75,8 +77,10 @@ Pokud chcete hledat série ve všech svých zdrojích najednou, můžete použí
 Postupujte takto:
 
 1. Přejděte do sekce „**Procházet**“.
-2. Ujistěte se, že jste na kartě „**Zdroje**“ v pravém horním rohu.
+2. Otevřete kartu **Zdroje anime**, **Zdroje mangy** nebo **Zdroje novel**. Vyhledávání prochází zdroje dané karty.
 3. Pomocí ikony hledání na panelu nástrojů najděte série ve všech dostupných zdrojích.
+
+Ve výsledcích zvolte **Připnuté**, chcete-li hledat jen ve svých připnutých zdrojích, nebo **Vše**. **Nekoyomi** si vaši volbu zapamatuje.
 
 ### Nemůžete najít konkrétní sérii? {#trouble-finding-a-specific-series}
 

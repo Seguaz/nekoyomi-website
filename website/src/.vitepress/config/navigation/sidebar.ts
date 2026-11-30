@@ -131,6 +131,7 @@ function defaultSidebar(): DefaultTheme.SidebarItem[] {
             },
           ],
         },
+        { text: 'Local novel source', link: '/docs/guides/local-novel-source/' },
         {
           text: 'Reader settings',
           link: '/docs/guides/reader-settings',

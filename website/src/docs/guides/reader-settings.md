@@ -13,6 +13,7 @@ This section relates to the reading experience in the app and navigating the rea
 ### Default reading mode <Badge type="info" text="Paged (right to left)" /> {#default-reading-mode}
 
 This setting sets the reader's default direction when you open a series.
+A category can have its own default reading mode (see [Category options](/docs/guides/categories#category-options)), and novels always open in the [text reader](/docs/guides/novels#reading).
 
 ::: tabs
 == Paged (right to left)
@@ -273,9 +274,10 @@ TBA
 
 ### Auto-scroll {#auto-scroll}
 
-Tap the ▶ **Auto-scroll** button in the reader menu to scroll hands-free.
+In the webtoon reading modes, tap the ▶ **Auto-scroll** button in the reader menu to scroll hands-free.
 Change the speed with **Auto-scroll speed** in the reader's settings sheet.
-Auto-scroll keeps going after you swipe manually, and the screen stays on while it runs.
+Tap the screen to pause it. Auto-scroll keeps going after you swipe manually, and the screen stays on while it runs.
+Novels have their own [auto-scroll](/docs/guides/novels#auto-scroll) in the text reader.
 
 ## Navigation {#navigation}
 TBA

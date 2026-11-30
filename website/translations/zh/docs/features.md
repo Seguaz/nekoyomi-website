@@ -13,7 +13,7 @@ description: Nekoyomi 在 Aniyomi 基础上新增功能的亮点。
 
 - [轻小说](/docs/guides/novels)：第三种内容类型，拥有独立的书架、分类、更新和历史记录。
 - [文本阅读器](/docs/guides/novels#reading)：可调节字体、字号、间距和边距，自动滚动还能接续到下一章。
-- [本地小说](/docs/guides/novels#local-novels)：阅读你自己的 `.epub` 文件。
+- [本地小说](/docs/guides/local-novel-source/)：阅读你自己的 `.epub` 文件。
 
 ## 书架 {#library}
 

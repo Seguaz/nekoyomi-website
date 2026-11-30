@@ -11,6 +11,7 @@ Foire aux questions sur l'onglet Explorer.
 
 ### Si la langue de l'extension diffère de la langue principale de votre appareil {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Activez la langue de la source dans <nav to="sources">, appuyez sur **Filtre**, puis activez la langue de la source souhaitée.
+Les sources de romans ont leur propre **Filtre** dans l'onglet **Sources de romans**.
 
 ### S'il s'agit d'une extension NSFW {#if-it-s-an-nsfw-extension}
 Allez dans <nav to="browse"> et cochez l'option **Afficher dans les listes de sources et d'extensions**.

@@ -37,6 +37,11 @@ Praćenje vam pomaže automatski slati pročitana poglavlja podržanim servisima
 > Saznajte kako ga postaviti na web-stranici [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light novele {#light-novels}
+
+I novele imaju gumb **Praćenje** te koriste iste servise za praćenje kao i manga.
+Međutim, većina servisa za praćenje izostavlja light novele iz rezultata pretraživanja, pa možda nećete pronaći novelu koju čitate.
+
 ## Opća pitanja {#general-questions}
 
 ### Kako se prijaviti u servise za praćenje? {#how-do-i-log-in-to-trackers}

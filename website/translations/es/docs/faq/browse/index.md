@@ -11,6 +11,7 @@ Preguntas frecuentes sobre Explorar.
 
 ### Si el idioma de la extensión es distinto del idioma principal de tu dispositivo {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Activa el idioma de la fuente en <nav to="sources">: toca **Filtrar** y activa el idioma de la fuente que quieras.
+Las fuentes de novelas tienen su propio **Filtrar** en la pestaña **Fuentes de novela**.
 
 ### Si es una extensión NSFW {#if-it-s-an-nsfw-extension}
 Ve a <nav to="browse"> y marca la opción **Mostrar en la lista de fuentes y extensiones**.

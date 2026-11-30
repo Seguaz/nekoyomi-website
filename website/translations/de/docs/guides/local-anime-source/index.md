@@ -39,7 +39,7 @@ Wenn du denselben Titel später erneut importierst, beginnt er von vorn.
 
 Wenn du weitere Episoden hinzufügst, musst du die Episodenliste manuell aktualisieren (indem du die Liste nach unten ziehst).
 
-Unterstützte Episodenformate sind die Videodateien `.mp4` und `.mkv`.
+Unterstützte Episodenformate sind die Videodateien `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv` und `.flv`.
 
 ### Ordnerstruktur {#folder-structure}
 

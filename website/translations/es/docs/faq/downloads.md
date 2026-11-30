@@ -31,6 +31,12 @@ Puede que las descargas no se detecten por varios motivos:
   > Cambia el nombre de la carpeta de la fuente para que coincida con el nuevo.
 * La fuente ha modificado el título de la serie.
   > Ajusta el nombre de la carpeta al título actualizado.
+* La app no ha detectado archivos que has movido tú.
+  > Ve a <nav to="data-and-storage"> y toca **Reconstruir el índice de descargas**.
+
+## ¿Puedo descargar novelas? {#can-i-download-novels}
+Sí. Los capítulos de novelas de las extensiones se pueden descargar y leer sin conexión en el lector de texto.
+Aparecen en la pestaña **Manga** de la cola de descargas. Se guardan como texto, así que **Guardar como archivo CBZ** no se aplica a ellos.
 
 ## ¿Cómo gestiono lo que se está descargando? {#how-do-i-manage-what-s-downloading}
 Ve a <nav to="download-queue"> para gestionar las descargas en cola.

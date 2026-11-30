@@ -13,5 +13,7 @@ Nekoyomi chytře snižuje počet sérií v globální aktualizaci, aby se sníž
 3. **Dokončení kapitol/epizod**: Série **nemá žádné nepřečtené kapitoly** ani **žádné nezhlédnuté epizody**, tedy jste přečetli všechny kapitoly nebo zhlédli všechny epizody, které už máte,
 4. **Uplynulý čas**: Od poslední aktualizace série uběhlo dost času na to, aby **aplikace předpokládala, že je k dispozici nová kapitola/epizoda**.
 
+Tyto podmínky platí pouze pro automatické aktualizace, ne pro obnovení, které spustíte sami.
+
 Jak často aplikace u série očekává novou kapitolu/epizodu, zjistíte **podle přesýpacích hodin**.
 Po uplynutí tohoto počtu dní aplikace dovolí, aby se u série zkontrolovaly aktualizace.

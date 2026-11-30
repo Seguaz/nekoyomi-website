@@ -13,7 +13,7 @@ Všechny změny verzi po verzi najdete v [seznamech změn](/changelogs/).
 
 - [Light novely](/docs/guides/novels): třetí typ obsahu s vlastní knihovnou, kategoriemi, aktualizacemi a historií.
 - [Textová čtečka](/docs/guides/novels#reading): nastavitelné písmo, velikost, řádkování a okraje a automatické posouvání, které pokračuje do další kapitoly.
-- [Lokální novely](/docs/guides/novels#local-novels): čtěte své vlastní soubory `.epub`.
+- [Lokální novely](/docs/guides/local-novel-source/): čtěte své vlastní soubory `.epub`.
 
 ## Knihovna {#library}
 

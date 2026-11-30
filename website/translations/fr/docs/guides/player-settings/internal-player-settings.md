@@ -111,7 +111,7 @@ Le nom parle de lui-même.
 
 ### Changement automatique de source <Badge text="Désactivé" type="info" /> {#automatic-source-fallback}
 
-Lorsqu'une source n'a aucune vidéo fonctionnelle pour un épisode, **Nekoyomi** cherche le même épisode dans vos autres sources installées et passe à la première qui le lit.
+Lorsqu'une source n'a aucune vidéo fonctionnelle pour un épisode, renvoie une erreur (par exemple à cause de limites de requêtes ou de Cloudflare) ou que sa vidéo ne se lit pas, **Nekoyomi** cherche le même épisode dans vos autres sources installées et passe à la première qui le lit.
 Pendant la recherche, le player affiche *« La source n'a pas de vidéo, essai d'une autre… »*.
 
 ::: warning Expérimental

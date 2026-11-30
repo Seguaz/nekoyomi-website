@@ -111,7 +111,7 @@ Selbsterklärend.
 
 ### Automatischer Quellenwechsel <Badge text="Aus" type="info" /> {#automatic-source-fallback}
 
-Wenn eine Quelle für eine Folge kein funktionierendes Video hat, sucht **Nekoyomi** dieselbe Folge in deinen anderen installierten Quellen und wechselt zur ersten, die sich abspielen lässt.
+Wenn eine Quelle für eine Folge kein funktionierendes Video hat, einen Fehler zurückgibt (zum Beispiel wegen Ratenbegrenzungen oder Cloudflare) oder ihr Video sich nicht abspielen lässt, sucht **Nekoyomi** dieselbe Folge in deinen anderen installierten Quellen und wechselt zur ersten, die sich abspielen lässt.
 Während der Suche zeigt der Player *„Quelle hat kein Video, versuche eine andere …“* an.
 
 ::: warning Experimentell

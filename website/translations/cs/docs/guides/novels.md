@@ -19,6 +19,8 @@ Přidání na spodní panel:
 1. Přejděte do <nav to="appearance"> -> **Styl navigace**.
 1. Zaškrtněte **Novely** a přetáhněte je na požadované místo.
 
+Tím se do Aktualizací a Historie přidá také podkarta **Novely**.
+
 ## Přidání zdrojů novel {#add-novel-sources}
 
 Zdroje novel pocházejí z repozitářů rozšíření pro novely, stejně jako zdroje mangy a anime.
@@ -69,36 +71,19 @@ Když kapitola skončí, pokračuje do další a zastaví se na konci poslední 
 ## Stahování {#downloads}
 
 Kapitoly novel lze stahovat stejně jako kapitoly mangy a stažené kapitoly můžete číst offline.
+Zobrazují se na kartě **Manga** ve frontě stahování.
 
 ## Lokální novely {#local-novels}
 
 Chcete-li číst své vlastní soubory `.epub`, použijte **Lokální zdroj novel** na kartě **Zdroje novel**.
-
-### Import z aplikace {#importing-from-the-app}
-
-1. Otevřete **Lokální zdroj novel**.
-1. Klepněte na tlačítko **Importovat** na panelu nástrojů.
-1. Zadejte název, pak přidejte soubory `.epub` (nebo celou složku) a potvrďte.
-
-### Ruční přidání souborů {#adding-files-manually}
-
-Novely můžete také vložit do složky `localnovel` ve vašem umístění úložiště (např. `/Nekoyomi/localnovel/`), s jednou složkou pro každou novelu:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Soubory EPUB v lokálním zdroji novel se počítají jako novely: patří do knihovny novel, aktualizací a historie a otevírají se v textové čtečce.
+Můžete je importovat z aplikace nebo vložit do složky `localnovel`. Jak na to, vysvětluje [návod k lokálnímu zdroji novel](/docs/guides/local-novel-source/).
 
 ## Uspořádání novel {#organizing-your-novels}
 
 - **Kategorie:** kategorie novel jsou oddělené od kategorií mangy. Spravujte je v <nav to="categories"> -> **Novely**.
 - **Nastavení knihovny:** filtry, filtry štítků, seskupování, připnutí, počet sloupců a [vlastní série](/docs/faq/library#how-do-i-group-several-entries-into-one-series) fungují stejně jako v knihovně mangy, ale ukládají se zvlášť.
-- **Aktualizace a historie:** novely mají v Aktualizacích a Historii vlastní podkartu **Novely**.
-- **Aktualizace knihovny:** obnovení knihovny novel aktualizuje pouze novely. Které kategorie novel se zahrnou do automatických aktualizací nebo se z nich vyloučí, zvolíte v <nav to="library">.
+- **Aktualizace a historie:** novely mají v Aktualizacích a Historii vlastní podkartu **Novely**, která se zobrazuje, pokud je karta **Novely** ve vašem navigačním panelu.
+- **Aktualizace knihovny:** obnovení knihovny novel aktualizuje pouze novely. Které kategorie novel se zahrnou do automatických aktualizací nebo se z nich vyloučí, zvolíte v <nav to="library"> klepnutím na **Kategorie novel** v části **Globální aktualizace**.
 - **Migrace:** použijte kartu **Přesunout novely** v <nav to="main_browse">. Novely se párují pouze se zdroji novel.
+- **Sledování:** novely používají stejné služby pro sledování jako manga. Viz [Sledování](/docs/guides/tracking#light-novels).
 - **Zálohy:** novely a jejich kategorie jsou součástí vašich záloh.

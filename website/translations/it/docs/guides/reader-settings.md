@@ -13,6 +13,7 @@ Questa sezione riguarda l'esperienza di lettura nell'app e la navigazione nel le
 ### Modalità di lettura predefinita <Badge type="info" text="Per pagina (da destra a sinistra)" /> {#default-reading-mode}
 
 Questa impostazione definisce la direzione predefinita del lettore quando apri una serie.
+Una categoria può avere una propria modalità di lettura predefinita (vedi [Opzioni delle categorie](/docs/guides/categories#category-options)), e i romanzi si aprono sempre nel [lettore di testo](/docs/guides/novels#reading).
 
 ::: tabs
 == Per pagina (da destra a sinistra)
@@ -273,9 +274,10 @@ Da definire
 
 ### Scorrimento automatico {#auto-scroll}
 
-Tocca il pulsante ▶ **Auto-scroll** nel menu del lettore per scorrere a mani libere.
+Nelle modalità di lettura webtoon, tocca il pulsante ▶ **Auto-scroll** nel menu del lettore per scorrere a mani libere.
 Cambia la velocità con **Auto-scroll speed** nel foglio delle impostazioni del lettore.
-Lo scorrimento automatico continua anche dopo che scorri manualmente, e lo schermo resta acceso mentre è in funzione.
+Tocca lo schermo per metterlo in pausa. Lo scorrimento automatico continua anche dopo che scorri manualmente, e lo schermo resta acceso mentre è in funzione.
+I romanzi hanno un proprio [scorrimento automatico](/docs/guides/novels#auto-scroll) nel lettore di testo.
 
 ## Navigazione {#navigation}
 Da definire

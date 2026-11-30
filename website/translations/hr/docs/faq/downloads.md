@@ -31,6 +31,12 @@ Preuzimanja možda neće biti prepoznata zbog više čimbenika:
   > Preimenujte mapu izvora tako da odgovara novom nazivu.
 * Izvor je promijenio naslov serije.
   > Prilagodite naziv mape novom naslovu.
+* Aplikacija nije primijetila datoteke koje ste sami premjestili.
+  > Idite na <nav to="data-and-storage"> i dodirnite **Ponovo indeksiraj preuzimanja**.
+
+## Mogu li preuzimati novele? {#can-i-download-novels}
+Da. Poglavlja novela iz proširenja mogu se preuzeti i čitati izvanmrežno u čitaču teksta.
+Prikazuju se na kartici **Manga** u redu čekanja za preuzimanje. Spremaju se kao tekst, pa se opcija **Spremi kao CBZ arhivu** na njih ne odnosi.
 
 ## Kako upravljati onim što se preuzima? {#how-do-i-manage-what-s-downloading}
 Idite na <nav to="download-queue"> kako biste upravljali preuzimanjima u redu čekanja.

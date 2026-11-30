@@ -31,11 +31,13 @@ Read or watch content stored locally on your device.
 See the local source guides for instructions:
 - [Manga](/docs/guides/local-manga-source/)
 - [Anime](/docs/guides/local-anime-source/)
+- [Novels](/docs/guides/local-novel-source/)
 
 == External repositories
-External repositories add additional sources to **Nekoyomi**. You can add external repositories by going to <nav to="browse"> and tapping **Anime/Manga extension repos**.
+External repositories add additional sources to **Nekoyomi**. You can add external repositories by going to <nav to="browse"> and tapping **Anime extension repos** or **Manga extension repos**.
 
-Once there, you can add repositories by inputting URLs ending with `index.min.json`.
+Once there, you can add a repository by entering its URL (it usually ends with `index.min.json`).
+Novel repositories are added in **Novel extension repos**, as explained in the [light novels guide](/docs/guides/novels#add-novel-sources).
 
 ::: danger Caution
 Nekoyomi will not provide resources for any unofficial repositories. Beware that any third-party repositories or extensions will have full access to the app and may contain malware.
@@ -57,7 +59,7 @@ Nekoyomi will not provide resources for any unofficial extensions. Beware that a
 
 ### Adding series to your library {#adding-series-to-your-library}
 
-After installing the desired extension, you'll find it in the **Manga/Anime Sources** tab.
+After installing the desired extension, you'll find it in the **Anime Sources**, **Manga Sources** or **Novel sources** tab.
 
 Here's how you can add series to your library:
 
@@ -75,8 +77,10 @@ If you want to search for series across all your sources, you can use the Global
 Follow these steps:
 
 1. Go to the "**Browse**" section.
-2. Ensure you're on the "**Sources**" tab located at the top-right corner.
+2. Open the **Anime Sources**, **Manga Sources** or **Novel sources** tab. The search covers the sources of that tab.
 3. Use the Search icon in the toolbar to find series from all available sources.
+
+In the results, choose **Pinned** to search only your pinned sources, or **All**. **Nekoyomi** remembers your choice.
 
 ### Trouble finding a specific series? {#trouble-finding-a-specific-series}
 

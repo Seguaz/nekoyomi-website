@@ -43,7 +43,8 @@ Pro textové novely ve formátu `.epub` použijte místo toho **Lokální zdroj 
 
 Pokud přidáte další kapitoly, budete muset seznam kapitol obnovit ručně (stažením seznamu dolů).
 
-Podporované formáty kapitol jsou složky s obrázky (například `.jpg`, `.png` atd.) nebo archivní soubory (`ZIP`/`CBZ`, `RAR`/`CBR` a `EPUB`).
+Podporované formáty kapitol jsou složky s obrázky (například `.jpg`, `.png` atd.) nebo archivní soubory (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` a `EPUB`).
+Chcete-li číst light novely ve formátu `.epub` jako text, použijte místo toho [Lokální zdroj novel](/docs/guides/local-novel-source/).
 Lepší výkon však můžete čekat u složek a souborů `ZIP`/`CBZ`.
 
 Mějte na paměti, že jedna složka nebo jeden archivní soubor se považuje za jednu kapitolu. Nekoyomi například automaticky nerozdělí soubor `EPUB`, který obsahuje více kapitol, na samostatné kapitoly v aplikaci.

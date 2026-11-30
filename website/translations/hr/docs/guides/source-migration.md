@@ -35,7 +35,7 @@ Morat ćete ih ručno ukloniti pomoću upravitelja datoteka.
 ### Migracija iz izvora {#migrating-from-source}
 
 1. Dodirnite Pretraži na donjoj navigacijskoj traci.
-1. Dodirnite karticu Migracija na vrhu, pokraj kartice Proširenja.
+1. Otvorite karticu **Migriraj anime**, **Migriraj manga** ili **Migracija novela** na vrhu.
 1. Odaberite **izvor** _s_ kojeg želite migrirati.
 1. Dodirnite **seriju** koju želite migrirati _s_ tog **izvora**.
 
@@ -45,12 +45,14 @@ Morat ćete ih ručno ukloniti pomoću upravitelja datoteka.
 
 ### Migracija više serija odjednom {#migrating-several-series-at-once}
 
-1. Dodirnite Pretraži na donjoj navigacijskoj traci i otvorite karticu Migracija.
+1. Dodirnite Pretraži na donjoj navigacijskoj traci i otvorite karticu **Migriraj anime**, **Migriraj manga** ili **Migracija novela**.
 1. Odaberite **izvor** _s_ kojeg želite migrirati.
 1. Dugo pritisnite **seriju** da biste započeli odabir, a zatim dodirnite ostale serije koje želite migrirati (ili upotrijebite **Odaberi sve**).
 1. Dodirnite strelicu **Migriraj** na alatnoj traci. **Nekoyomi** pretražuje vaše izvore za svaku seriju i prikazuje najbolje pronađeno podudaranje.
 1. Pregledajte rezultate. Dodirnite izbornik <nav to="overflow"> na bilo kojoj kartici kako biste ručno odabrali drugo podudaranje ili preskočili tu seriju.
 1. Dodirnite **Migriraj sve**.
+1. U prozoru **Odaberi podatke koje želiš uključiti** odaberite što želite prenijeti (poput opcija **Poglavlja** ili **Epizode**, **Kategorije** i **Prilagođena naslovnica**) te želite li opcijom **Izbriši preuzete** ukloniti preuzete datoteke stare serije.
+1. Dodirnite **Migracija** da biste zamijenili staru seriju ili **Kopiraj** da biste zadržali obje.
 
 ::::
 

@@ -22,10 +22,12 @@ Vá até <nav to="appearance">. Em **Barra de navegação**, você pode:
 
 ## Posso escolher quais seções aparecem em Atualizações e Histórico? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Sim. Em <nav to="appearance">, use **Seções de Mangá / Anime** para mostrar as duas (e escolher qual vem primeiro) ou apenas uma delas.
+As novels ganham uma subaba **Novels** própria quando a aba **Novels** está na sua barra de navegação (exceto com **Somente anime**).
 
 ## Como mudo o ícone do app? {#how-do-i-change-the-app-icon}
 Vá até <nav to="appearance"> -> **Ícone do app** e escolha um. Vários deles foram criados pela comunidade no nosso concurso de arte.
 No Android 13 ou superior, o ícone também pode seguir o tema do sistema (ícones temáticos).
+O app precisa ser reiniciado para aplicar o novo ícone: escolha **Reiniciar agora** ou **Mais tarde**.
 
 ## Como mudo a capa desfocada atrás das entradas? {#how-do-i-change-the-blurred-cover-behind-entries}
 Em <nav to="appearance">, em **Fundo de capa**, ajuste a opacidade, o desfoque e o escurecimento.

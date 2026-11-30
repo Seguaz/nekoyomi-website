@@ -35,7 +35,7 @@ Diese musst du manuell mit einem Dateimanager entfernen.
 ### Migration aus einer Quelle {#migrating-from-source}
 
 1. Tippe in der unteren Navigationsleiste auf „Stöbern“.
-1. Tippe oben neben „Erweiterungen“ auf den Tab „Migrieren“.
+1. Öffne oben den Tab **Anime migrieren**, **Manga migrieren** oder **Romane migrieren**.
 1. Wähle die **Quelle** aus, _von_ der du migrieren möchtest.
 1. Tippe auf die **Serie**, die du _aus_ dieser **Quelle** migrieren möchtest.
 
@@ -45,12 +45,14 @@ Diese musst du manuell mit einem Dateimanager entfernen.
 
 ### Mehrere Serien auf einmal migrieren {#migrating-several-series-at-once}
 
-1. Tippe in der unteren Navigationsleiste auf „Stöbern“ und öffne den Tab „Migrieren“.
+1. Tippe in der unteren Navigationsleiste auf „Stöbern“ und öffne den Tab **Anime migrieren**, **Manga migrieren** oder **Romane migrieren**.
 1. Wähle die **Quelle** aus, _von_ der du migrieren möchtest.
 1. Halte eine **Serie** gedrückt, um die Auswahl zu starten, und tippe dann auf die weiteren Serien, die du migrieren möchtest (oder nutze **Alle auswählen**).
 1. Tippe in der Symbolleiste auf den Pfeil **Migrieren**. **Nekoyomi** durchsucht deine Quellen nach jeder Serie und zeigt den besten gefundenen Treffer an.
 1. Prüfe die Ergebnisse. Tippe auf das Menü <nav to="overflow"> einer Karte, um von Hand einen anderen Treffer zu wählen oder diese Serie zu überspringen.
 1. Tippe auf **Alle migrieren**.
+1. Wähle unter **Wähle zu beinhaltende Daten** aus, was übernommen werden soll (etwa **Kapitel** bzw. **Folgen**, **Kategorien** und **Benutzerdefiniertes Cover**), und ob die heruntergeladenen Dateien der alten Serie mit **Heruntergeladenes löschen** entfernt werden sollen.
+1. Tippe auf **Migrieren**, um die alte Serie zu ersetzen, oder auf **Kopieren**, um beide zu behalten.
 
 ::::
 

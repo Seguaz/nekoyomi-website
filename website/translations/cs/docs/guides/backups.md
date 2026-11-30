@@ -20,9 +20,10 @@ Zálohy v **Nekoyomi** jsou kompatibilní mezi různými verzemi aplikace.
 ## Obecné informace o zálohách {#general-backup-details}
 
 ### Co záloha obsahuje? {#what-s-included-in-a-backup}
-- **Tituly**
-- **Kategorie**
+- **Tituly** (anime, manga a novely)
+- **Kategorie**, včetně kategorií novel
 - **Zhlédnuté epizody / přečtené kapitoly** u titulů v knihovně
+- Počítadla **Počet zhlédnutí / Počet přečtení**
 - **Nastavení sledování**
 - **Historii sledování/čtení**
 - **Informace o sériích**
@@ -88,5 +89,6 @@ Některé forky navíc mají specifická omezení týkající se obnovení zálo
 
 - Všechny forky mají vlastní nastavení a změny, které se mohou ukládat do záloh.
   Taková nastavení se v **Nekoyomi** neobnoví a při vytvoření nové zálohy se ztratí.
+- Novely a kategorie novel jsou funkcí **Nekoyomi**, takže je jiné aplikace nedokážou obnovit jako novely.
 
 Na tato omezení pamatujte při práci se zálohami v různých forcích **Aniyomi** a **Mihon**.

@@ -13,7 +13,7 @@ Para ver todas as mudanças, versão por versão, confira as [notas de versão](
 
 - [Light novels](/docs/guides/novels): um terceiro tipo de conteúdo, com biblioteca, categorias, atualizações e histórico próprios.
 - [Leitor de texto](/docs/guides/novels#reading): fonte, tamanho, espaçamento e margens ajustáveis, e rolagem automática que continua no próximo capítulo.
-- [Novels locais](/docs/guides/novels#local-novels): leia seus próprios arquivos `.epub`.
+- [Novels locais](/docs/guides/local-novel-source/): leia seus próprios arquivos `.epub`.
 
 ## Biblioteca {#library}
 

@@ -111,7 +111,7 @@ Adından da anlaşılacağı gibi.
 
 ### Otomatik kaynak değiştirme <Badge text="Kapalı" type="info" /> {#automatic-source-fallback}
 
-Bir kaynakta bir bölüm için çalışan video olmadığında **Nekoyomi**, aynı bölümü yüklü diğer kaynaklarınızda arar ve oynatılabilen ilk kaynağa geçer.
+Bir kaynakta bir bölüm için çalışan video olmadığında, kaynak bir hata döndürdüğünde (örneğin istek sınırları veya Cloudflare nedeniyle) ya da videosu oynatılamadığında **Nekoyomi**, aynı bölümü yüklü diğer kaynaklarınızda arar ve oynatılabilen ilk kaynağa geçer.
 Arama sırasında oynatıcı *"Kaynakta video yok, başka biri deneniyor…"* mesajını gösterir.
 
 ::: warning Deneysel

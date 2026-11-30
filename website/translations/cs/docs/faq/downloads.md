@@ -31,6 +31,12 @@ Stažené soubory nemusí být rozpoznány z několika důvodů:
   > Přejmenujte složku zdroje tak, aby odpovídala novému názvu.
 * Zdroj změnil název série.
   > Upravte název složky podle aktualizovaného názvu.
+* Aplikace nezaznamenala soubory, které jste přesunuli sami.
+  > Přejděte do <nav to="data-and-storage"> a klepněte na **Znovu prohledat stažené**.
+
+## Mohu stahovat novely? {#can-i-download-novels}
+Ano. Kapitoly novel z rozšíření lze stáhnout a číst offline v textové čtečce.
+Zobrazují se na kartě **Manga** ve frontě stahování. Ukládají se jako text, takže se na ně **Uložit jako CBZ archiv** nevztahuje.
 
 ## Jak spravovat to, co se stahuje? {#how-do-i-manage-what-s-downloading}
 Se staženími ve frontě můžete pracovat v <nav to="download-queue">.

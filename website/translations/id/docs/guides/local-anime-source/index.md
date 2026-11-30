@@ -39,7 +39,7 @@ Jika nanti Anda mengimpor judul yang sama lagi, judul tersebut akan dimulai dari
 
 Jika Anda menambahkan episode lagi, Anda harus memuat ulang daftar episode secara manual (dengan menarik daftar ke bawah).
 
-Format episode yang didukung adalah file video `.mp4` dan `.mkv`.
+Format episode yang didukung adalah file video `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv`, dan `.flv`.
 
 ### Struktur folder {#folder-structure}
 

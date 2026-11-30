@@ -13,7 +13,7 @@ description: أبرز ما يضيفه Nekoyomi إلى Aniyomi.
 
 - [الروايات الخفيفة](/docs/guides/novels): نوع محتوى ثالث، له مكتبته وفئاته وتحديثاته وسجله الخاص.
 - [قارئ النصوص](/docs/guides/novels#reading): خط وحجم وتباعد وهوامش قابلة للتعديل، وتمرير تلقائي يستمر إلى الفصل التالي.
-- [الروايات المحلية](/docs/guides/novels#local-novels): اقرأ ملفات `.epub` الخاصة بك.
+- [الروايات المحلية](/docs/guides/local-novel-source/): اقرأ ملفات `.epub` الخاصة بك.
 
 ## المكتبة {#library}
 

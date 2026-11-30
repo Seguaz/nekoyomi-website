@@ -31,6 +31,12 @@ Plusieurs raisons peuvent empêcher la détection des téléchargements :
   > Renommez le dossier de la source pour qu'il corresponde au nouveau nom.
 * Le titre de la série a été modifié par la source.
   > Adaptez le nom du dossier au nouveau titre.
+* L'application n'a pas détecté des fichiers que vous avez déplacés vous-même.
+  > Allez dans <nav to="data-and-storage"> et appuyez sur **Réindexe les téléchargements**.
+
+## Puis-je télécharger des romans ? {#can-i-download-novels}
+Oui. Les chapitres de romans provenant d'extensions peuvent être téléchargés et lus hors ligne dans le lecteur de texte.
+Ils apparaissent dans l'onglet **Manga** de la file de téléchargement. Comme ils sont enregistrés sous forme de texte, **Enregistrer comme archive CBZ** ne s'applique pas à eux.
 
 ## Comment gérer ce qui est en cours de téléchargement ? {#how-do-i-manage-what-s-downloading}
 Allez dans <nav to="download-queue"> pour gérer les téléchargements en file d'attente.

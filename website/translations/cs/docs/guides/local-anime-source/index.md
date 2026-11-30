@@ -39,7 +39,7 @@ Pokud stejný titul později importujete znovu, začne se od nuly.
 
 Pokud přidáte další epizody, budete muset seznam epizod obnovit ručně (stažením seznamu dolů).
 
-Podporované formáty epizod jsou videosoubory `.mp4` a `.mkv`.
+Podporované formáty epizod jsou videosoubory `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv` a `.flv`.
 
 ### Struktura složek {#folder-structure}
 

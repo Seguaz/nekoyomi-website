@@ -209,7 +209,7 @@ Si vous avez déjà un dossier `downloads`, vous devez sélectionner son dossier
 Remarquez, dans l'exemple illustré ci-dessus, que `downloads` est un dossier situé _dans_ l'emplacement défini, et que les dossiers de chaque source se trouvent _dans_ ce dossier `downloads`.
 :::
 
-Si vous devez changer d'emplacement de stockage ou si vous avez déplacé des fichiers en dehors de l'application, vous devrez peut-être forcer l'application à vérifier de nouveau les fichiers en allant dans <nav to="advanced">, puis **Réindexe les téléchargements**.
+Si vous devez changer d'emplacement de stockage ou si vous avez déplacé des fichiers en dehors de l'application, vous devrez peut-être forcer l'application à vérifier de nouveau les fichiers en allant dans <nav to="data-and-storage"> (ou <nav to="advanced">) et en appuyant sur **Réindexe les téléchargements**.
 
 # Stockage délimité {#scoped-storage}
 

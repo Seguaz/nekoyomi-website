@@ -31,11 +31,13 @@ Leggi o guarda contenuti salvati localmente sul tuo dispositivo.
 Consulta le guide sulle fonti locali per le istruzioni:
 - [Manga](/docs/guides/local-manga-source/)
 - [Anime](/docs/guides/local-anime-source/)
+- [Romanzi](/docs/guides/local-novel-source/)
 
 == Repository esterni
-I repository esterni aggiungono altre fonti a **Nekoyomi**. Puoi aggiungere repository esterni andando in <nav to="browse"> e toccando **Repo delle estensioni anime/manga**.
+I repository esterni aggiungono altre fonti a **Nekoyomi**. Puoi aggiungere repository esterni andando in <nav to="browse"> e toccando **Repo delle estensioni anime** o **Repo delle estensioni manga**.
 
-Da lì, puoi aggiungere repository inserendo URL che terminano con `index.min.json`.
+Da lì, puoi aggiungere un repository inserendo il suo URL (di solito termina con `index.min.json`).
+I repository di romanzi si aggiungono in **Repo delle estensioni romanzi**, come spiegato nella [guida alle light novel](/docs/guides/novels#add-novel-sources).
 
 ::: danger Attenzione
 Nekoyomi non fornirà risorse per nessun repository non ufficiale. Tieni presente che qualsiasi repository o estensione di terze parti avrà pieno accesso all'app e potrebbe contenere malware.
@@ -57,7 +59,7 @@ Nekoyomi non fornirà risorse per nessuna estensione non ufficiale. Tieni presen
 
 ### Aggiungere serie alla libreria {#adding-series-to-your-library}
 
-Dopo aver installato l'estensione desiderata, la troverai nella scheda **Fonti Manga/Anime**.
+Dopo aver installato l'estensione desiderata, la troverai nella scheda **Fonti Anime**, **Fonti Manga** o **Fonti Romanzi**.
 
 Ecco come aggiungere serie alla tua libreria:
 
@@ -75,8 +77,10 @@ Se vuoi cercare serie in tutte le tue fonti, puoi usare la funzione Ricerca glob
 Segui questi passaggi:
 
 1. Vai alla sezione "**Sfoglia**".
-2. Assicurati di essere nella scheda "**Fonti**" in alto a destra.
+2. Apri la scheda **Fonti Anime**, **Fonti Manga** o **Fonti Romanzi**. La ricerca riguarda le fonti di quella scheda.
 3. Usa l'icona di ricerca nella barra degli strumenti per trovare serie da tutte le fonti disponibili.
+
+Nei risultati, scegli **Fissato** per cercare solo nelle fonti fissate, oppure **Tutte**. **Nekoyomi** ricorda la tua scelta.
 
 ### Difficoltà a trovare una serie? {#trouble-finding-a-specific-series}
 

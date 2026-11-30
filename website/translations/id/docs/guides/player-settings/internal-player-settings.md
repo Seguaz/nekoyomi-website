@@ -111,7 +111,7 @@ Sudah cukup jelas.
 
 ### Peralihan sumber otomatis <Badge text="Matikan" type="info" /> {#automatic-source-fallback}
 
-Jika suatu sumber tidak memiliki video yang berfungsi untuk sebuah episode, **Nekoyomi** akan mencari episode yang sama di sumber lain yang Anda pasang dan beralih ke sumber pertama yang dapat memutarnya.
+Jika suatu sumber tidak memiliki video yang berfungsi untuk sebuah episode, mengembalikan galat (misalnya karena batas permintaan atau Cloudflare), atau videonya tidak dapat diputar, **Nekoyomi** akan mencari episode yang sama di sumber lain yang Anda pasang dan beralih ke sumber pertama yang dapat memutarnya.
 Selama pencarian berlangsung, pemutar akan menampilkan *"Sumber tidak memiliki video, mencoba sumber lain…"*.
 
 ::: warning Eksperimental

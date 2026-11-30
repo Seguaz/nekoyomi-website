@@ -37,6 +37,11 @@ Sledování vám pomáhá automaticky odesílat přečtené kapitoly do podporov
 > Jak službu nastavit, zjistíte na webu [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light novely {#light-novels}
+
+Novely mají také tlačítko **Sledování** a používají stejné služby pro sledování jako manga.
+Většina služeb pro sledování však light novely ve výsledcích vyhledávání vynechává, takže novelu, kterou čtete, nemusíte najít.
+
 ## Obecné otázky {#general-questions}
 
 ### Jak se přihlásit ke službám pro sledování? {#how-do-i-log-in-to-trackers}

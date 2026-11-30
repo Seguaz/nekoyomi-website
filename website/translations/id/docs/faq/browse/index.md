@@ -11,6 +11,7 @@ Pertanyaan yang Sering Diajukan tentang Jelajahi.
 
 ### Jika bahasa ekstensi berbeda dari bahasa utama perangkat Anda {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Aktifkan bahasa sumber di <nav to="sources">, ketuk **Filter**, lalu aktifkan bahasa sumber yang diinginkan.
+Sumber novel memiliki **Filter** sendiri di tab **Sumber novel**.
 
 ### Jika ekstensinya NSFW {#if-it-s-an-nsfw-extension}
 Buka <nav to="browse"> dan centang opsi **Tampilkan di daftar sumber dan ekstensi**.

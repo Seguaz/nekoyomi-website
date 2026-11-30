@@ -31,6 +31,12 @@ Unduhan mungkin tidak terdeteksi karena beberapa faktor:
   > Ganti nama folder sumber agar sesuai dengan nama yang baru.
 * Judul serial diubah oleh sumber.
   > Sesuaikan nama folder dengan nama yang diperbarui.
+* Aplikasi belum mendeteksi file yang Anda pindahkan sendiri.
+  > Buka <nav to="data-and-storage"> lalu ketuk **Mengindeks ulang unduhan**.
+
+## Bisakah saya mengunduh novel? {#can-i-download-novels}
+Ya. Bab novel dari ekstensi dapat diunduh dan dibaca secara offline di pembaca teks.
+Bab tersebut muncul di tab **Manga** pada antrean unduhan. Karena disimpan sebagai teks, **Simpan sebagai arsip CBZ** tidak berlaku untuknya.
 
 ## Bagaimana cara mengelola apa yang sedang diunduh? {#how-do-i-manage-what-s-downloading}
 Buka <nav to="download-queue"> untuk mengelola unduhan dalam antrean.

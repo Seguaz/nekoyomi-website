@@ -209,7 +209,7 @@ Wenn du bereits einen Ordner `downloads` hast, solltest du dessen übergeordnete
 Beachte im obigen Beispiel, dass `downloads` ein Ordner _innerhalb_ des festgelegten Speicherorts ist und die einzelnen Quellenordner sich _innerhalb_ dieses `downloads`-Ordners befinden.
 :::
 
-Wenn du deinen Speicherort ändern musst oder Dateien außerhalb der App verschoben hast, musst du die App eventuell zwingen, die Dateien erneut zu prüfen. Gehe dazu zu <nav to="advanced"> und tippe auf **Downloads neu indizieren**.
+Wenn du deinen Speicherort ändern musst oder Dateien außerhalb der App verschoben hast, musst du die App eventuell zwingen, die Dateien erneut zu prüfen. Gehe dazu zu <nav to="data-and-storage"> (oder <nav to="advanced">) und tippe auf **Downloads neu indizieren**.
 
 # Scoped Storage {#scoped-storage}
 

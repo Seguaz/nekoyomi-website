@@ -43,7 +43,8 @@ Za tekstualne novele u formatu `.epub` umjesto toga koristite **Izvor lokalnih n
 
 Ako dodate još poglavlja, morat ćete ručno osvježiti popis poglavlja (povlačenjem popisa prema dolje).
 
-Podržani formati poglavlja su mape sa slikama (poput `.jpg`, `.png` itd.) ili arhivske datoteke (`ZIP`/`CBZ`, `RAR`/`CBR` i `EPUB`).
+Podržani formati poglavlja su mape sa slikama (poput `.jpg`, `.png` itd.) ili arhivske datoteke (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` i `EPUB`).
+Da biste light novele u formatu `.epub` čitali kao tekst, umjesto toga koristite [Izvor lokalnih novela](/docs/guides/local-novel-source/).
 Ipak, očekujte bolje performanse s mapama i datotekama `ZIP`/`CBZ`.
 
 Imajte na umu da se jedna mapa ili arhivska datoteka smatra jednim poglavljem. Primjerice, Nekoyomi neće automatski podijeliti datoteku `EPUB` koja sadrži više poglavlja na zasebna poglavlja u aplikaciji.

@@ -22,10 +22,12 @@ Gehe zu <nav to="appearance">. Unter **Navigationsleiste** kannst du:
 
 ## Kann ich auswählen, welche Bereiche in „Neues“ und „Verlauf“ erscheinen? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Ja. Nutze unter <nav to="appearance"> die Option **Manga-/Anime-Bereiche**, um beide anzuzeigen (und festzulegen, welcher zuerst kommt) oder nur einen davon.
+Romane erhalten einen eigenen Unter-Tab **Romane**, wenn der Tab **Romane** in deiner Navigationsleiste ist (außer bei **Nur Anime**).
 
 ## Wie ändere ich das App-Symbol? {#how-do-i-change-the-app-icon}
 Gehe zu <nav to="appearance"> -> **App-Symbol** und wähle eines aus. Einige davon wurden von der Community in unserem Kunstwettbewerb gestaltet.
 Ab Android 13 kann sich das Symbol auch an dein System-Design anpassen (Designsymbole).
+Damit das neue Symbol übernommen wird, muss die App neu starten: Wähle **Jetzt neu starten** oder **Später**.
 
 ## Wie ändere ich das unscharfe Cover hinter Einträgen? {#how-do-i-change-the-blurred-cover-behind-entries}
 Passe unter <nav to="appearance"> im Bereich **Cover-Hintergrund** dessen Deckkraft, Unschärfe und Abdunkelung an.

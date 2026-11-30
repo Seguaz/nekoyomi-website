@@ -15,6 +15,8 @@ Aplikacija prema zadanim postavkama preskače aktualiziranje unosa koji ispunjav
 * Imaju status "**Završeno**"
 * Još se ne očekuju nova poglavlja
 
+Ova pravila vrijede samo za automatska aktualiziranja, a ne i za osvježavanje koje sami pokrenete.
+
 Ovaj pristup sprječava nepotrebno opterećenje koje bi moglo navesti izvore da uvedu mjere protiv aplikacije **Nekoyomi**.
 Za unose koji se rijetko ili nikad ne aktualiziraju razmislite o korištenju kategorija i njihovom isključivanju iz aktualiziranja.
 
@@ -28,7 +30,7 @@ Preveliko opterećenje poslužitelja može potaknuti izvore da uvedu mjere proti
 Da biste to ublažili:
 
 * Podijelite biblioteku pomoću kategorija ("Gledam", "Planiram gledati", "Završeno" itd.).
-* Aktualizirajte samo kategoriju "Gledam" tako da odete na <nav to="library">, a zatim dodirnete **Kategorije** pod **Globalno aktualiziranje**.
+* Aktualizirajte samo kategoriju "Gledam" tako da odete na <nav to="library">, a zatim dodirnete **Kategorije** pod **Globalno aktualiziranje** (ili **Kategorije novela** za novele).
 * Ako se upozorenje i dalje pojavljuje, stvorite novu kategoriju za unose koji se rijetko aktualiziraju (poput mjesečnih serija ili onih na pauzi) i postavite globalno aktualiziranje tako da obuhvaća samo češće aktualiziranu kategoriju "Gledam".
 
 ## Zašto aktualiziranja biblioteke ne rade? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Biblioteku možete i sortirati prema opciji **Broj gledanja** ili **Broj čitanj
 ## Mogu li prikazati epizode ili poglavlja kao mrežu? {#can-i-show-episodes-or-chapters-as-a-grid}
 Da. U unosu otvorite izbornik **Filtar** popisa epizoda ili poglavlja, idite na karticu **Prikaz** i uključite **Prikaz mreže (2 stupca)**.
 
+## Koliko se često biblioteka može automatski aktualizirati? {#how-often-can-the-library-update-automatically}
+U <nav to="library"> postavite **Automatska aktualiziranja** pod **Globalno aktualiziranje**.
+Najkraći je interval svakih 12 sati, kako izvori ne bi bili previše opterećeni.
+
 ## Mogu li odabrati u koje se vrijeme biblioteka aktualizira? {#can-i-choose-what-time-the-library-updates}
 Da. U <nav to="library"> postavite **Aktualiziraj u određeno vrijeme** pod **Globalno aktualiziranje**.
 Dostupno je za dnevne i dulje intervale aktualiziranja.
@@ -99,6 +105,7 @@ Ako su određene epizode serije označene kao nepogledane bez vaše intervencije
 
 ## Kako pauzirati povijest gledanja? {#how-do-i-pause-watching-history}
 Omogućite **Anonimni modus** putem <nav to="incognito-mode">.
+Dok je uključen, prikazuje se obavijest. Dodirnite **Deaktiviraj anonimni modus** u njoj da biste ga isključili.
 
 ## Mogu li automatski brisati staru povijest? {#can-i-delete-old-history-automatically}
 Da. U <nav to="data-and-storage"> postavite **Automatski izbriši povijest stariju od** na željeno razdoblje.

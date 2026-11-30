@@ -20,9 +20,10 @@ description: Yedekler, bir şey olması durumunda kitaplığınızı kaybetmeniz
 ## Genel yedekleme ayrıntıları {#general-backup-details}
 
 ### Yedeğe neler dahildir? {#what-s-included-in-a-backup}
-- **Başlıklar**
-- **Kategoriler**
+- **Başlıklar** (anime, manga ve novel'lar)
+- Novel kategorileri dahil **Kategoriler**
 - Kitaplıktaki başlıkların **izlenen / okunan bölümleri**
+- **İzlenme / okunma sayısı** sayaçları
 - **İzleme ayarları**
 - **İzleme/okuma geçmişi**
 - **Seri bilgileri**
@@ -88,5 +89,6 @@ Ayrıca bazı çatalların yedek geri yüklemeyle ilgili belirli sınırlamalar�
 
 - Tüm çatalların yedeklere kaydedilebilecek, çatala özgü ayarları ve değişiklikleri vardır.
   Bu ayarlar **Nekoyomi**'de geri yüklenmez ve yeni bir yedek oluşturulduğunda kaybolur.
+- Novel'lar ve novel kategorileri bir **Nekoyomi** özelliğidir, bu yüzden diğer uygulamalar bunları novel olarak geri yükleyemez.
 
 Farklı **Aniyomi** ve **Mihon** çatallarındaki yedeklerle çalışırken bu sınırlamaları göz önünde bulundurun.

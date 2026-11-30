@@ -39,7 +39,7 @@ Se você importar o mesmo título de novo mais tarde, ele começará do zero.
 
 Se você adicionar mais episódios, precisará atualizar manualmente a lista de episódios (puxando a lista para baixo).
 
-Os formatos de episódio compatíveis são arquivos de vídeo `.mp4` e `.mkv`.
+Os formatos de episódio compatíveis são arquivos de vídeo `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv` e `.flv`.
 
 ### Estrutura de pastas {#folder-structure}
 

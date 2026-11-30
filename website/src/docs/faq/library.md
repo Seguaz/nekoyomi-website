@@ -15,6 +15,8 @@ The app's default behavior is to skip updates for entries that meet the followin
 * Carry a "**Completed**" status
 * Isn't expected to have new chapters yet
 
+These rules only apply to automatic updates, not to a refresh you start yourself.
+
 This strategy prevents unnecessary load which may lead to sources implementing measures against **Nekoyomi**.
 To manage entries with infrequent or no updates, consider using categories and excluding them from updates.
 
@@ -28,7 +30,7 @@ Excessive server load may trigger anti-**Nekoyomi** measures from sources. See t
 To mitigate these concerns:
 
 * Use categories to segment your library ("Watching", "Plan to Watch", "Completed", etc.).
-* Update only the "Watching" category by navigating to <nav to="library">, then tap **Categories** under **Global update**.
+* Update only the "Watching" category by navigating to <nav to="library">, then tap **Categories** under **Global update** (or **Novel Categories** for novels).
 * If the warning persists, create a new category for infrequently updated entries (like monthly series or those on hiatus) and set global updates to target the more frequently updated "watching" category.
 
 ## Why aren't library updates working? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ You can also sort your library by **Times watched** or **Times read**.
 ## Can I show episodes or chapters as a grid? {#can-i-show-episodes-or-chapters-as-a-grid}
 Yes. In an entry, open the **Filter** menu of the episode or chapter list, go to the **Display** tab and turn on **Grid view (2 columns)**.
 
+## How often can the library update automatically? {#how-often-can-the-library-update-automatically}
+In <nav to="library">, set **Automatic updates** under **Global update**.
+The shortest interval is every 12 hours, to avoid putting too much load on sources.
+
 ## Can I choose what time the library updates? {#can-i-choose-what-time-the-library-updates}
 Yes. In <nav to="library">, set **Update at a specific time** under **Global update**.
 It's available for daily and longer update intervals.
@@ -99,6 +105,7 @@ If certain series episodes are marked as unwatched without your interaction, it 
 
 ## How do I pause watching history? {#how-do-i-pause-watching-history}
 Enable **Incognito Mode** through <nav to="incognito-mode">.
+While it's on, a notification is shown. Tap **Disable incognito mode** in it to turn it off.
 
 ## Can I delete old history automatically? {#can-i-delete-old-history-automatically}
 Yes. In <nav to="data-and-storage">, set **Auto-delete history older than** to the period you want.

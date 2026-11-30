@@ -111,7 +111,7 @@ Dispensa explicações.
 
 ### Fonte alternativa automática <Badge text="Desligado" type="info" /> {#automatic-source-fallback}
 
-Quando uma fonte não tem nenhum vídeo que funcione para um episódio, o **Nekoyomi** procura o mesmo episódio nas suas outras fontes instaladas e muda para a primeira que o reproduza.
+Quando uma fonte não tem nenhum vídeo que funcione para um episódio, devolve um erro (por exemplo, devido a limites de pedidos ou ao Cloudflare) ou o seu vídeo não é reproduzido, o **Nekoyomi** procura o mesmo episódio nas suas outras fontes instaladas e muda para a primeira que o reproduza.
 Durante a procura, o reprodutor mostra *"A fonte não tem vídeo, a tentar outra…"*.
 
 ::: warning Experimental

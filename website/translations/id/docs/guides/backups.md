@@ -20,9 +20,10 @@ Cadangan di **Nekoyomi** kompatibel antarberbagai versi aplikasi.
 ## Detail umum cadangan {#general-backup-details}
 
 ### Apa saja yang disertakan dalam cadangan? {#what-s-included-in-a-backup}
-- **Judul**
-- **Kategori**
+- **Judul** (anime, manga, dan novel)
+- **Kategori**, termasuk kategori novel
 - **Episode yang sudah ditonton / Bab yang sudah dibaca** untuk judul di Pustaka
+- Penghitung **Jumlah ditonton / Jumlah dibaca**
 - **Pengaturan pelacakan**
 - **Riwayat tonton/baca**
 - **Informasi serial**
@@ -88,5 +89,6 @@ Selain itu, beberapa fork memiliki batasan khusus terkait pemulihan cadangan:
 
 - Semua fork memiliki pengaturan dan perubahan khusus fork yang mungkin tersimpan di Cadangan.
   Pengaturan tersebut tidak dipulihkan di **Nekoyomi** dan akan hilang saat membuat cadangan baru.
+- Novel dan kategori novel adalah fitur **Nekoyomi**, sehingga aplikasi lain tidak dapat memulihkannya sebagai novel.
 
 Perhatikan batasan-batasan ini saat menangani cadangan di berbagai fork **Aniyomi** dan **Mihon**.

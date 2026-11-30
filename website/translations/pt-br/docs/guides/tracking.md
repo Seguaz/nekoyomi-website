@@ -37,6 +37,11 @@ O monitoramento ajuda você a enviar automaticamente os capítulos lidos para os
 > Saiba como configurá-lo no site do [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light novels {#light-novels}
+
+As novels também têm o botão **Monitoramento** e usam os mesmos serviços de monitoramento que os mangás.
+No entanto, a maioria dos serviços de monitoramento deixa as light novels de fora dos resultados de pesquisa, então talvez você não encontre a novel que está lendo.
+
 ## Perguntas gerais {#general-questions}
 
 ### Como faço login nos serviços de monitoramento? {#how-do-i-log-in-to-trackers}

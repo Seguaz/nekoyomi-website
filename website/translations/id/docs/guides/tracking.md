@@ -37,6 +37,11 @@ Pelacakan membantu Anda mengirim bab yang sudah dibaca secara otomatis ke pelaca
 > Pelajari cara menyiapkannya di situs web [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light novel {#light-novels}
+
+Novel juga memiliki tombol **Pelacakan**, dan menggunakan pelacak yang sama dengan manga.
+Namun, sebagian besar pelacak tidak menyertakan light novel dalam hasil pencariannya, sehingga Anda mungkin tidak menemukan novel yang sedang Anda baca.
+
 ## Pertanyaan umum {#general-questions}
 
 ### Bagaimana cara masuk ke pelacak? {#how-do-i-log-in-to-trackers}

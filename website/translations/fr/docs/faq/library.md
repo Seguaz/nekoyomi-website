@@ -15,6 +15,8 @@ Par défaut, l'application ignore les mises à jour des entrées qui remplissent
 * Elles ont le statut « **Terminé** »
 * Elles ne devraient pas encore avoir de nouveaux chapitres
 
+Ces règles ne s'appliquent qu'aux mises à jour automatiques, pas à une actualisation que vous lancez vous-même.
+
 Cette stratégie évite une charge inutile qui pourrait pousser les sources à prendre des mesures contre **Nekoyomi**.
 Pour gérer les entrées rarement ou jamais mises à jour, pensez à utiliser des catégories et à les exclure des mises à jour.
 
@@ -28,7 +30,7 @@ Une charge excessive sur les serveurs peut amener les sources à prendre des mes
 Pour limiter ces problèmes :
 
 * Utilisez des catégories pour segmenter votre bibliothèque (« En cours », « À regarder », « Terminé », etc.).
-* Mettez à jour uniquement la catégorie « En cours » en allant dans <nav to="library">, puis appuyez sur **Catégories** sous **Mises à jour**.
+* Mettez à jour uniquement la catégorie « En cours » en allant dans <nav to="library">, puis appuyez sur **Catégories** sous **Mises à jour** (ou **Catégories de romans** pour les romans).
 * Si l'avertissement persiste, créez une nouvelle catégorie pour les entrées rarement mises à jour (comme les séries mensuelles ou en pause) et configurez les mises à jour globales pour cibler la catégorie « en cours », mise à jour plus fréquemment.
 
 ## Pourquoi les mises à jour de la bibliothèque ne fonctionnent-elles pas ? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Vous pouvez aussi trier votre bibliothèque par **Nombre de visionnages** ou **N
 ## Puis-je afficher les épisodes ou les chapitres sous forme de grille ? {#can-i-show-episodes-or-chapters-as-a-grid}
 Oui. Dans une entrée, ouvrez le menu **Filtre** de la liste des épisodes ou des chapitres, allez dans l'onglet **Affichage** et activez **Vue en grille (2 colonnes)**.
 
+## À quelle fréquence la bibliothèque peut-elle se mettre à jour automatiquement ? {#how-often-can-the-library-update-automatically}
+Dans <nav to="library">, réglez **Mises à jour automatiques** sous **Mises à jour**.
+L'intervalle le plus court est de 12 heures, pour éviter de surcharger les sources.
+
 ## Puis-je choisir l'heure de mise à jour de la bibliothèque ? {#can-i-choose-what-time-the-library-updates}
 Oui. Dans <nav to="library">, définissez **Mettre à jour à une heure précise** sous **Mises à jour**.
 Cette option est disponible pour les intervalles de mise à jour quotidiens ou plus longs.
@@ -99,6 +105,7 @@ Si certains épisodes d'une série sont marqués comme non vus sans que vous aye
 
 ## Comment mettre en pause l'historique de visionnage ? {#how-do-i-pause-watching-history}
 Activez le **Mode navigation privée** via <nav to="incognito-mode">.
+Tant qu'il est activé, une notification s'affiche. Appuyez sur **Désactiver le mode incognito** dans celle-ci pour le désactiver.
 
 ## Puis-je supprimer automatiquement l'ancien historique ? {#can-i-delete-old-history-automatically}
 Oui. Dans <nav to="data-and-storage">, réglez **Supprimer automatiquement l'historique datant de plus de** sur la durée souhaitée.

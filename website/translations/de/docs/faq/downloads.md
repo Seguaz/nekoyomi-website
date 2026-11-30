@@ -31,6 +31,12 @@ Dass Downloads nicht erkannt werden, kann mehrere Gründe haben:
   > Benenne den Ordner der Quelle so um, dass er dem neuen Namen entspricht.
 * Der Serientitel wurde von der Quelle geändert.
   > Passe den Ordnernamen an den neuen Titel an.
+* Die App hat Dateien, die du selbst verschoben hast, nicht bemerkt.
+  > Gehe zu <nav to="data-and-storage"> und tippe auf **Downloads neu indizieren**.
+
+## Kann ich Romane herunterladen? {#can-i-download-novels}
+Ja. Romankapitel aus Erweiterungen lassen sich herunterladen und offline im Textleser lesen.
+Sie erscheinen im Tab **Manga** der Download-Warteschlange. Sie werden als Text gespeichert, daher gilt **Als CBZ-Archiv speichern** für sie nicht.
 
 ## Wie verwalte ich laufende Downloads? {#how-do-i-manage-what-s-downloading}
 Gehe zu <nav to="download-queue">, um die Downloads in der Warteschlange zu verwalten.

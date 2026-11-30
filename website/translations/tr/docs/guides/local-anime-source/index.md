@@ -39,7 +39,7 @@ Aynı başlığı daha sonra tekrar içe aktarırsanız sıfırdan başlar.
 
 Daha fazla bölüm eklerseniz bölüm listesini elle yenilemeniz gerekir (listeyi aşağı çekerek).
 
-Desteklenen bölüm biçimleri `.mp4` ve `.mkv` video dosyalarıdır.
+Desteklenen bölüm biçimleri `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv` ve `.flv` video dosyalarıdır.
 
 ### Klasör yapısı {#folder-structure}
 

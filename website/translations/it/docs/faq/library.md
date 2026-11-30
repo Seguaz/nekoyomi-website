@@ -15,6 +15,8 @@ Per impostazione predefinita, l'app salta l'aggiornamento delle voci che soddisf
 * Hanno lo stato "**Completato**"
 * Non dovrebbero ancora avere nuovi capitoli
 
+Queste regole valgono solo per gli aggiornamenti automatici, non per un aggiornamento che avvii tu.
+
 Questa strategia evita un carico inutile, che potrebbe spingere le fonti ad adottare misure contro **Nekoyomi**.
 Per gestire le voci che si aggiornano raramente o mai, valuta di usare le categorie ed escluderle dagli aggiornamenti.
 
@@ -28,7 +30,7 @@ Un carico eccessivo sui server può spingere le fonti ad adottare misure contro 
 Per ridurre questi problemi:
 
 * Usa le categorie per suddividere la tua libreria ("Sto guardando", "Da guardare", "Completati", ecc.).
-* Aggiorna solo la categoria "Sto guardando" andando in <nav to="library">, poi tocca **Categorie** sotto **Aggiornamenti globali**.
+* Aggiorna solo la categoria "Sto guardando" andando in <nav to="library">, poi tocca **Categorie** sotto **Aggiornamenti globali** (o **Categorie dei romanzi** per i romanzi).
 * Se l'avviso persiste, crea una nuova categoria per le voci aggiornate raramente (come le serie mensili o quelle in pausa) e imposta gli aggiornamenti globali sulla categoria "Sto guardando", aggiornata più spesso.
 
 ## Perché gli aggiornamenti della libreria non funzionano? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Puoi anche ordinare la libreria per **Volte guardato** o **Volte letto**.
 ## Posso mostrare episodi o capitoli in una griglia? {#can-i-show-episodes-or-chapters-as-a-grid}
 Sì. In una voce, apri il menu **Filtro** dell'elenco degli episodi o dei capitoli, vai alla scheda **Visualizzazione** e attiva **Vista a griglia (2 colonne)**.
 
+## Ogni quanto può aggiornarsi automaticamente la libreria? {#how-often-can-the-library-update-automatically}
+In <nav to="library">, imposta **Aggiornamenti automatici** sotto **Aggiornamenti globali**.
+L'intervallo più breve è ogni 12 ore, per evitare di sovraccaricare le fonti.
+
 ## Posso scegliere a che ora si aggiorna la libreria? {#can-i-choose-what-time-the-library-updates}
 Sì. In <nav to="library">, imposta **Aggiorna a un orario specifico** sotto **Aggiornamenti globali**.
 È disponibile per gli intervalli di aggiornamento giornalieri o più lunghi.
@@ -99,6 +105,7 @@ Se alcuni episodi di una serie vengono segnati come non visti senza che tu abbia
 
 ## Come metto in pausa la cronologia di visione? {#how-do-i-pause-watching-history}
 Attiva la **Modalità incognito** da <nav to="incognito-mode">.
+Mentre è attiva, viene mostrata una notifica. Tocca **Disabilita modalità incognito** nella notifica per disattivarla.
 
 ## Posso eliminare automaticamente la cronologia vecchia? {#can-i-delete-old-history-automatically}
 Sì. In <nav to="data-and-storage">, imposta **Elimina automaticamente la cronologia più vecchia di** sul periodo che preferisci.

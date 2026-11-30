@@ -13,7 +13,7 @@ Para ver todos los cambios, versión por versión, consulta el [registro de camb
 
 - [Novelas ligeras](/docs/guides/novels): un tercer tipo de contenido, con su propia biblioteca, categorías, actualizaciones e historial.
 - [Lector de texto](/docs/guides/novels#reading): fuente, tamaño, interlineado y márgenes ajustables, y desplazamiento automático que continúa en el siguiente capítulo.
-- [Novelas locales](/docs/guides/novels#local-novels): lee tus propios archivos `.epub`.
+- [Novelas locales](/docs/guides/local-novel-source/): lee tus propios archivos `.epub`.
 
 ## Biblioteca {#library}
 

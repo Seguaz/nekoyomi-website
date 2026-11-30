@@ -13,6 +13,7 @@ Dieser Abschnitt behandelt das Leseerlebnis in der App und die Bedienung des Les
 ### Standard-Lesemodus <Badge type="info" text="Seiten (rechts nach links)" /> {#default-reading-mode}
 
 Diese Einstellung legt die Standard-Leserichtung fest, wenn du eine Serie öffnest.
+Eine Kategorie kann einen eigenen Standard-Lesemodus haben (siehe [Kategorieoptionen](/docs/guides/categories#category-options)), und Romane werden immer im [Textleser](/docs/guides/novels#reading) geöffnet.
 
 ::: tabs
 == Seiten (rechts nach links)
@@ -273,9 +274,10 @@ Folgt in Kürze.
 
 ### Auto-Scroll {#auto-scroll}
 
-Tippe im Lesermenü auf die Schaltfläche ▶ **Auto-Scroll**, um freihändig zu scrollen.
+Tippe in den Webtoon-Lesemodi im Lesermenü auf die Schaltfläche ▶ **Auto-Scroll**, um freihändig zu scrollen.
 Die Geschwindigkeit änderst du mit **Auto-Scroll-Geschwindigkeit** im Einstellungsmenü des Lesers.
-Auto-Scroll läuft weiter, nachdem du manuell gewischt hast, und der Bildschirm bleibt an, solange es läuft.
+Tippe auf den Bildschirm, um es zu pausieren. Auto-Scroll läuft weiter, nachdem du manuell gewischt hast, und der Bildschirm bleibt an, solange es läuft.
+Romane haben im Textleser ein eigenes [Auto-Scroll](/docs/guides/novels#auto-scroll).
 
 ## Navigation {#navigation}
 Folgt in Kürze.

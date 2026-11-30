@@ -39,7 +39,7 @@ If you import the same title again later, it starts fresh.
 
 If you add more episodes then you'll have to manually refresh the episode list (by pulling down the list).
 
-Supported episode formats are `.mp4` and `.mkv` video files.
+Supported episode formats are `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv` and `.flv` video files.
 
 ### Folder structure {#folder-structure}
 

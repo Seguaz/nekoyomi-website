@@ -22,10 +22,12 @@ description: 关于应用各项设置的常见问题。
 
 ## 可以选择在“更新”和“历史”中显示哪些板块吗？ {#can-i-choose-which-sections-appear-in-updates-and-history}
 可以。在 <nav to="appearance"> 中，使用**漫画/动画板块**来同时显示两者（并选择哪个排在前面），或只显示其中一个。
+当**小说**标签页位于你的导航栏中时，小说会拥有独立的**小说**子标签页（选择**仅动画**时除外）。
 
 ## 如何更改应用图标？ {#how-do-i-change-the-app-icon}
 前往 <nav to="appearance"> -> **应用图标**并选择一个。其中有几款是由社区在我们的绘画比赛中设计的。
 在 Android 13 及更高版本中，图标还可以跟随系统主题（主题图标）。
+应用需要重启才能应用新图标：请选择**立即重启**或**稍后**。
 
 ## 如何更改作品后方的模糊封面？ {#how-do-i-change-the-blurred-cover-behind-entries}
 在 <nav to="appearance"> 中的**封面背景**下，调整其透明度、模糊程度和暗化程度。

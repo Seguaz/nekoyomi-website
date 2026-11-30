@@ -111,7 +111,7 @@ Self-explanatory.
 
 ### Automatic source fallback <Badge text="Off" type="info" /> {#automatic-source-fallback}
 
-When a source has no working video for an episode, **Nekoyomi** looks for the same episode in your other installed sources and switches to the first one that plays.
+When a source has no working video for an episode, returns an error (for example because of rate limits or Cloudflare), or its video doesn't play, **Nekoyomi** looks for the same episode in your other installed sources and switches to the first one that plays.
 While it searches, the player shows *"Source has no video, trying another…"*.
 
 ::: warning Experimental

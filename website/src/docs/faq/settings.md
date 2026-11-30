@@ -22,10 +22,12 @@ Go to <nav to="appearance">. Under **Navigation bar** you can:
 
 ## Can I choose which sections appear in Updates and History? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Yes. In <nav to="appearance">, use **Manga / Anime sections** to show both (and choose which one comes first), or only one of them.
+Novels get their own **Novels** sub-tab when the **Novels** tab is in your navigation bar (except with **Anime only**).
 
 ## How do I change the app icon? {#how-do-i-change-the-app-icon}
 Go to <nav to="appearance"> -> **App icon** and pick one. Several of them were designed by the community in our art contest.
 On Android 13 and newer, the icon can also follow your system theme (themed icons).
+The app has to restart to apply the new icon: choose **Restart now** or **Later**.
 
 ## How do I change the blurred cover behind entries? {#how-do-i-change-the-blurred-cover-behind-entries}
 In <nav to="appearance">, under **Cover backdrop**, adjust its opacity, blur and darkening.

@@ -35,7 +35,7 @@ Bunları bir dosya yöneticisiyle elle kaldırmanız gerekir.
 ### Kaynaktan taşıma {#migrating-from-source}
 
 1. Alt gezinme çubuğundaki Göz At'a dokunun.
-1. Üstte, Uzantılar'ın yanındaki Taşı sekmesine basın.
+1. Üstteki **Anime'yi Taşı**, **Manga'yı Taşı** veya **Novel'ları taşı** sekmesini açın.
 1. Taşıma işleminin _kaynağı_ olacak **Kaynağı** seçin.
 1. **Kaynaktan** taşımak istediğiniz **Seriye** dokunun.
 
@@ -45,12 +45,14 @@ Bunları bir dosya yöneticisiyle elle kaldırmanız gerekir.
 
 ### Birden fazla seriyi tek seferde taşıma {#migrating-several-series-at-once}
 
-1. Alt gezinme çubuğundaki Göz At'a dokunun ve Taşı sekmesini açın.
+1. Alt gezinme çubuğundaki Göz At'a dokunun ve **Anime'yi Taşı**, **Manga'yı Taşı** veya **Novel'ları taşı** sekmesini açın.
 1. Taşıma işleminin _kaynağı_ olacak **Kaynağı** seçin.
 1. Seçime başlamak için bir **Seriye** uzun basın, ardından taşımak istediğiniz diğer serilere dokunun (veya **Tümünü seç**'i kullanın).
 1. Araç çubuğundaki **Taşı** okuna dokunun. **Nekoyomi** her seri için kaynaklarınızda arama yapar ve bulduğu en iyi eşleşmeyi gösterir.
 1. Sonuçları gözden geçirin. Elle farklı bir eşleşme seçmek veya o seriyi atlamak için herhangi bir karttaki <nav to="overflow"> menüsüne dokunun.
 1. **Tümünü taşı**'ya dokunun.
+1. **Dahil edilecek veri seç** bölümünde neleri aktaracağınızı (**Bölümler**, **Kategoriler** ve **Özel kapak** gibi) ve eski serinin indirilen dosyalarını silmek için **İndirilenleri sil** seçeneğini kullanıp kullanmayacağınızı seçin.
+1. Eski serinin yerine geçirmek için **Taşı**'ya, ikisini birden tutmak için **Kopyala**'ya dokunun.
 
 ::::
 

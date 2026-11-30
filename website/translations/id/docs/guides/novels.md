@@ -19,6 +19,8 @@ Untuk menambahkannya ke bilah bawah:
 1. Buka <nav to="appearance"> -> **Gaya navigasi**.
 1. Centang **Novel** lalu seret ke posisi yang Anda inginkan.
 
+Ini juga menambahkan subtab **Novel** ke Pembaruan dan Riwayat.
+
 ## Menambahkan sumber novel {#add-novel-sources}
 
 Sumber novel berasal dari repositori ekstensi novel, sama seperti sumber manga dan anime.
@@ -69,36 +71,19 @@ Saat sebuah bab berakhir, gulir otomatis berlanjut ke bab berikutnya, dan berhen
 ## Unduhan {#downloads}
 
 Bab novel dapat diunduh seperti bab manga, dan bab yang sudah diunduh dapat dibaca secara offline.
+Bab tersebut muncul di tab **Manga** pada antrean unduhan.
 
 ## Novel lokal {#local-novels}
 
 Untuk membaca file `.epub` milik Anda sendiri, gunakan **Sumber lokal novel** di tab **Sumber novel**.
-
-### Mengimpor dari aplikasi {#importing-from-the-app}
-
-1. Buka **Sumber lokal novel**.
-1. Ketuk tombol **Impor** di bilah alat.
-1. Masukkan judul, lalu tambahkan file `.epub` (atau seluruh folder) dan konfirmasi.
-
-### Menambahkan file secara manual {#adding-files-manually}
-
-Anda juga dapat meletakkan novel di folder `localnovel` di dalam lokasi penyimpanan Anda (misalnya `/Nekoyomi/localnovel/`), dengan satu folder untuk setiap novel:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-File epub di Sumber lokal novel dihitung sebagai novel: file tersebut masuk ke pustaka, pembaruan, dan riwayat novel, serta dibuka di pembaca teks.
+Anda dapat mengimpornya dari aplikasi atau meletakkannya di folder `localnovel`. [Panduan Sumber lokal novel](/docs/guides/local-novel-source/) menjelaskan caranya.
 
 ## Mengatur novel Anda {#organizing-your-novels}
 
 - **Kategori:** kategori novel terpisah dari kategori manga. Kelola kategori tersebut di <nav to="categories"> -> **Novel**.
 - **Pengaturan pustaka:** filter, filter tag, pengelompokan, penyematan, jumlah kolom, dan [serial kustom](/docs/faq/library#how-do-i-group-several-entries-into-one-series) bekerja sama seperti di pustaka manga, tetapi disimpan secara terpisah.
-- **Pembaruan dan riwayat:** novel memiliki subtab **Novel** sendiri di Pembaruan dan Riwayat.
-- **Pembaruan pustaka:** memuat ulang pustaka novel hanya memperbarui novel. Untuk memilih kategori novel mana yang disertakan atau dikecualikan dari pembaruan otomatis, buka <nav to="library">.
+- **Pembaruan dan riwayat:** novel memiliki subtab **Novel** sendiri di Pembaruan dan Riwayat, yang ditampilkan saat tab **Novel** ada di bilah navigasi Anda.
+- **Pembaruan pustaka:** memuat ulang pustaka novel hanya memperbarui novel. Untuk memilih kategori novel mana yang disertakan atau dikecualikan dari pembaruan otomatis, buka <nav to="library"> lalu ketuk **Kategori novel** di bawah **Pembaruan**.
 - **Migrasi:** gunakan tab **Migrasi Novel** di <nav to="main_browse">. Novel hanya dicocokkan dengan sumber novel.
+- **Pelacakan:** novel menggunakan pelacak yang sama dengan manga. Lihat [Pelacakan](/docs/guides/tracking#light-novels).
 - **Cadangan:** novel beserta kategorinya disertakan dalam cadangan Anda.

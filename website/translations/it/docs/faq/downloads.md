@@ -31,6 +31,12 @@ I download potrebbero non essere rilevati per diversi motivi:
   > Rinomina la cartella della fonte in modo che corrisponda al nuovo nome.
 * La fonte ha modificato il titolo della serie.
   > Adegua il nome della cartella al titolo aggiornato.
+* L'app non ha rilevato i file che hai spostato tu.
+  > Vai in <nav to="data-and-storage"> e tocca **Reindicizza i download**.
+
+## Posso scaricare i romanzi? {#can-i-download-novels}
+Sì. I capitoli dei romanzi provenienti dalle estensioni possono essere scaricati e letti offline nel lettore di testo.
+Compaiono nella scheda **Manga** della coda dei download. Vengono salvati come testo, quindi **Salva come archivio CBZ** non si applica a loro.
 
 ## Come gestisco ciò che si sta scaricando? {#how-do-i-manage-what-s-downloading}
 Vai in <nav to="download-queue"> per gestire i download in coda.

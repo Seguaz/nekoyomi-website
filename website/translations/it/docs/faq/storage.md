@@ -209,7 +209,7 @@ Se hai già una cartella `downloads`, dovresti selezionare la sua cartella super
 Nota che nell'esempio illustrato sopra `downloads` è una cartella _all'interno_ della posizione impostata, e le singole cartelle delle fonti sono _all'interno_ di quella cartella `downloads`.
 :::
 
-Se devi cambiare la posizione di archiviazione o hai spostato dei file dall'esterno dell'app, potrebbe essere necessario forzare l'app a ricontrollare i file andando in <nav to="advanced"> e poi in **Reindicizza i download**.
+Se devi cambiare la posizione di archiviazione o hai spostato dei file dall'esterno dell'app, potrebbe essere necessario forzare l'app a ricontrollare i file andando in <nav to="data-and-storage"> (o in <nav to="advanced">) e toccando **Reindicizza i download**.
 
 # Scoped Storage {#scoped-storage}
 

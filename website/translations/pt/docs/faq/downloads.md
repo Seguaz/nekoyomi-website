@@ -31,6 +31,12 @@ As transferências podem não ser detetadas por vários motivos:
   > Mude o nome da pasta da fonte para corresponder ao novo nome.
 * O título da série foi alterado pela fonte.
   > Ajuste o título da pasta para o nome atualizado.
+* A aplicação não detetou ficheiros que moveu por conta própria.
+  > Vá a <nav to="data-and-storage"> e toque em **Reindexar descargas**.
+
+## Posso transferir novels? {#can-i-download-novels}
+Sim. Os capítulos de novels de extensões podem ser transferidos e lidos offline no leitor de texto.
+Aparecem no separador **Manga** da fila de transferências. São guardados como texto, por isso **Guardar como ficheiro CBZ** não se aplica a eles.
 
 ## Como faço a gestão do que está a ser transferido? {#how-do-i-manage-what-s-downloading}
 Vá a <nav to="download-queue"> para interagir com as transferências em fila.

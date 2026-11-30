@@ -13,6 +13,7 @@ Bu bölüm, uygulamadaki okuma deneyimi ve okuyucuda gezinme ile ilgilidir.
 ### Varsayılan okuma modu <Badge type="info" text="Sayfalı (sağdan sola)" /> {#default-reading-mode}
 
 Bu ayar, bir seriyi açtığınızda okuyucunun varsayılan yönünü belirler.
+Bir kategorinin kendi varsayılan okuma modu olabilir (bkz. [Kategori seçenekleri](/docs/guides/categories#category-options)) ve novel'lar her zaman [metin okuyucuda](/docs/guides/novels#reading) açılır.
 
 ::: tabs
 == Sayfalı (sağdan sola)
@@ -273,9 +274,10 @@ Yakında eklenecek.
 
 ### Otomatik kaydırma {#auto-scroll}
 
-Eller serbest kaydırmak için okuyucu menüsündeki ▶ **Otomatik kaydırma** butonuna dokunun.
+Webtoon okuma modlarında, eller serbest kaydırmak için okuyucu menüsündeki ▶ **Otomatik kaydırma** butonuna dokunun.
 Hızı, okuyucunun ayarlar sayfasındaki **Otomatik kaydırma hızı** ile değiştirin.
-Otomatik kaydırma, elle kaydırdıktan sonra da devam eder ve çalıştığı sürece ekran açık kalır.
+Duraklatmak için ekrana dokunun. Otomatik kaydırma, elle kaydırdıktan sonra da devam eder ve çalıştığı sürece ekran açık kalır.
+Novel'ların metin okuyucuda kendi [otomatik kaydırması](/docs/guides/novels#auto-scroll) vardır.
 
 ## Gezinme {#navigation}
 Yakında eklenecek.

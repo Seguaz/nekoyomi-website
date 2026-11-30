@@ -43,7 +43,8 @@ Untuk novel teks dalam format `.epub`, gunakan **Sumber lokal novel**. Lihat [pa
 
 Jika Anda menambahkan bab lagi, Anda harus memuat ulang daftar bab secara manual (dengan menarik daftar ke bawah).
 
-Format bab yang didukung adalah folder berisi gambar (seperti `.jpg`, `.png`, dll.) atau file arsip (`ZIP`/`CBZ`, `RAR`/`CBR`, dan `EPUB`).
+Format bab yang didukung adalah folder berisi gambar (seperti `.jpg`, `.png`, dll.) atau file arsip (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT`, dan `EPUB`).
+Untuk membaca light novel `.epub` sebagai teks, gunakan [Sumber lokal novel](/docs/guides/local-novel-source/) sebagai gantinya.
 Namun, performa yang lebih baik bisa didapatkan dengan direktori dan `ZIP`/`CBZ`.
 
 Perlu diketahui bahwa satu folder atau satu file arsip diperlakukan sebagai satu bab. Misalnya, Nekoyomi tidak akan secara otomatis memecah file `EPUB` yang berisi beberapa bab menjadi bab-bab terpisah di dalam aplikasi.

@@ -20,9 +20,10 @@ Les sauvegardes de **Nekoyomi** sont compatibles entre les différentes versions
 ## Informations générales sur les sauvegardes {#general-backup-details}
 
 ### Que contient une sauvegarde ? {#what-s-included-in-a-backup}
-- **Titres**
-- **Catégories**
+- **Titres** (animés, mangas et romans)
+- **Catégories**, y compris les catégories de romans
 - **Épisodes vus / chapitres lus** des titres de la bibliothèque
+- Compteurs **Nombre de visionnages / Nombre de lectures**
 - **Paramètres de suivi**
 - **Historique de visionnage/lecture**
 - **Informations sur les séries**
@@ -88,5 +89,6 @@ Par ailleurs, certains forks présentent des limitations particulières concerna
 
 - Tous les forks ont des paramètres et des modifications qui leur sont propres et qui peuvent être enregistrés dans les sauvegardes.
   Ces paramètres ne sont pas restaurés dans **Nekoyomi** et seront perdus lors de la création d'une nouvelle sauvegarde.
+- Les romans et les catégories de romans sont une fonctionnalité de **Nekoyomi** : les autres applications ne peuvent donc pas les restaurer en tant que romans.
 
 Tenez compte de ces limitations lorsque vous manipulez des sauvegardes entre différents forks d'**Aniyomi** et de **Mihon**.

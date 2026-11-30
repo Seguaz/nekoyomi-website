@@ -37,6 +37,11 @@ Mit Tracking sendest du gelesene Kapitel automatisch an unterstützte Tracker, s
 > Wie du es einrichtest, erfährst du auf der Website von [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light Novels {#light-novels}
+
+Auch Romane haben die Schaltfläche **Tracking** und nutzen dieselben Tracker wie Manga.
+Die meisten Tracker lassen Light Novels jedoch aus ihren Suchergebnissen heraus, sodass du den Roman, den du liest, möglicherweise nicht findest.
+
 ## Allgemeine Fragen {#general-questions}
 
 ### Wie melde ich mich bei Trackern an? {#how-do-i-log-in-to-trackers}

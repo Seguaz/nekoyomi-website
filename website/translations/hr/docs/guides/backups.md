@@ -20,9 +20,10 @@ Sigurnosne kopije u aplikaciji **Nekoyomi** kompatibilne su između različitih 
 ## Općenito o sigurnosnim kopijama {#general-backup-details}
 
 ### Što je uključeno u sigurnosnu kopiju? {#what-s-included-in-a-backup}
-- **Naslovi**
-- **Kategorije**
+- **Naslovi** (anime, manga i novele)
+- **Kategorije**, uključujući kategorije novela
 - **Pogledane epizode / pročitana poglavlja** za naslove u biblioteci
+- **Broj gledanja / broj čitanja**
 - **Postavke praćenja**
 - **Povijest gledanja/čitanja**
 - **Informacije o seriji**
@@ -88,5 +89,6 @@ Osim toga, neki forkovi imaju posebna ograničenja u vezi s obnovom sigurnosnih 
 
 - Svi forkovi imaju vlastite postavke i promjene koje se mogu spremiti u sigurnosne kopije.
   Takve se postavke ne obnavljaju u aplikaciji **Nekoyomi** i izgubit će se pri izradi nove sigurnosne kopije.
+- Novele i kategorije novela značajka su aplikacije **Nekoyomi**, pa ih druge aplikacije ne mogu obnoviti kao novele.
 
 Imajte na umu ta ograničenja kada radite sa sigurnosnim kopijama u različitim forkovima aplikacija **Aniyomi** i **Mihon**.

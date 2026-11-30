@@ -37,6 +37,11 @@ O acompanhamento permite-lhe enviar automaticamente os capítulos lidos para os 
 > Saiba como o configurar no site do [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light novels {#light-novels}
+
+As novels também têm o botão **Monitorização** e usam os mesmos serviços de acompanhamento que o manga.
+No entanto, a maioria dos serviços de acompanhamento deixa as light novels de fora dos resultados de pesquisa, por isso pode não encontrar a novel que está a ler.
+
 ## Perguntas gerais {#general-questions}
 
 ### Como inicio sessão nos serviços de acompanhamento? {#how-do-i-log-in-to-trackers}

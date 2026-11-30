@@ -15,6 +15,8 @@ Standardmäßig überspringt die App Aktualisierungen für Einträge, die folgen
 * Sie haben den Status „**Abgeschlossen**“
 * Es werden noch keine neuen Kapitel erwartet
 
+Diese Regeln gelten nur für automatische Aktualisierungen, nicht für eine Aktualisierung, die du selbst startest.
+
 Diese Strategie vermeidet unnötige Last, die dazu führen könnte, dass Quellen Maßnahmen gegen **Nekoyomi** ergreifen.
 Für Einträge, die selten oder gar nicht aktualisiert werden, kannst du Kategorien verwenden und diese von Aktualisierungen ausschließen.
 
@@ -28,7 +30,7 @@ Eine übermäßige Serverlast kann dazu führen, dass Quellen Maßnahmen gegen *
 So kannst du dem entgegenwirken:
 
 * Unterteile deine Bibliothek mit Kategorien („Am Schauen“, „Geplant“, „Abgeschlossen“ usw.).
-* Aktualisiere nur die Kategorie „Am Schauen“, indem du zu <nav to="library"> gehst und unter **Globale Aktualisierung** auf **Kategorien** tippst.
+* Aktualisiere nur die Kategorie „Am Schauen“, indem du zu <nav to="library"> gehst und unter **Globale Aktualisierung** auf **Kategorien** (bzw. **Romankategorien** für Romane) tippst.
 * Falls die Warnung bestehen bleibt, erstelle eine neue Kategorie für selten aktualisierte Einträge (etwa monatliche Serien oder pausierte Serien) und richte die globalen Aktualisierungen auf die häufiger aktualisierte Kategorie „Am Schauen“ aus.
 
 ## Warum funktionieren die Aktualisierungen der Bibliothek nicht? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Du kannst deine Bibliothek auch nach **Wie oft geschaut** oder **Wie oft gelesen
 ## Kann ich Episoden oder Kapitel als Raster anzeigen? {#can-i-show-episodes-or-chapters-as-a-grid}
 Ja. Öffne in einem Eintrag das Menü **Filter** der Episoden- oder Kapitelliste, gehe zum Tab **Anzeige** und aktiviere **Rasteransicht (2 Spalten)**.
 
+## Wie oft kann die Bibliothek automatisch aktualisiert werden? {#how-often-can-the-library-update-automatically}
+Lege unter <nav to="library"> im Bereich **Globale Aktualisierung** die Option **Automatische Aktualisierungen** fest.
+Das kürzeste Intervall ist alle 12 Stunden, damit die Quellen nicht zu stark belastet werden.
+
 ## Kann ich festlegen, zu welcher Uhrzeit die Bibliothek aktualisiert wird? {#can-i-choose-what-time-the-library-updates}
 Ja. Lege unter <nav to="library"> im Bereich **Globale Aktualisierung** die Option **Zu einer bestimmten Uhrzeit aktualisieren** fest.
 Sie ist für tägliche und längere Aktualisierungsintervalle verfügbar.
@@ -99,6 +105,7 @@ Wenn bestimmte Episoden einer Serie ohne dein Zutun als ungesehen markiert werde
 
 ## Wie pausiere ich den Wiedergabeverlauf? {#how-do-i-pause-watching-history}
 Aktiviere den **Inkognito-Modus** über <nav to="incognito-mode">.
+Solange er aktiv ist, wird eine Benachrichtigung angezeigt. Tippe darin auf **Inkognito-Modus deaktivieren**, um ihn auszuschalten.
 
 ## Kann ich alten Verlauf automatisch löschen? {#can-i-delete-old-history-automatically}
 Ja. Stelle unter <nav to="data-and-storage"> bei **Verlauf automatisch löschen, wenn älter als** den gewünschten Zeitraum ein.

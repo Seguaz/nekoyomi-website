@@ -19,6 +19,8 @@ Pour l'ajouter à la barre inférieure :
 1. Allez dans <nav to="appearance"> -> **Style de navigation**.
 1. Cochez **Romans** et faites-le glisser à la position souhaitée.
 
+Cela ajoute aussi un sous-onglet **Romans** dans Mises à jour et Historique.
+
 ## Ajouter des sources de romans {#add-novel-sources}
 
 Les sources de romans proviennent de dépôts d'extensions de romans, tout comme les sources de mangas et d'animés.
@@ -69,36 +71,19 @@ Appuyez sur l'écran pour le mettre en pause. Un balayage ne le met en pause qu'
 ## Téléchargements {#downloads}
 
 Les chapitres de romans peuvent être téléchargés comme les chapitres de mangas, et les chapitres téléchargés peuvent être lus hors ligne.
+Ils apparaissent dans l'onglet **Manga** de la file de téléchargement.
 
 ## Romans locaux {#local-novels}
 
 Pour lire vos propres fichiers `.epub`, utilisez la **Source locale de romans** dans l'onglet **Sources de romans**.
-
-### Importer depuis l'application {#importing-from-the-app}
-
-1. Ouvrez la **Source locale de romans**.
-1. Appuyez sur le bouton **Importer** dans la barre d'outils.
-1. Saisissez un titre, puis ajoutez les fichiers `.epub` (ou un dossier entier) et confirmez.
-
-### Ajouter des fichiers manuellement {#adding-files-manually}
-
-Vous pouvez aussi placer des romans dans le dossier `localnovel` de votre emplacement de stockage (par exemple `/Nekoyomi/localnovel/`), avec un dossier par roman :
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Les fichiers EPUB de la source locale de romans sont considérés comme des romans : ils vont dans la bibliothèque, les mises à jour et l'historique des romans, et ils s'ouvrent dans le lecteur de texte.
+Vous pouvez les importer depuis l'application ou les placer dans le dossier `localnovel`. Le [guide de la source locale de romans](/docs/guides/local-novel-source/) explique comment faire.
 
 ## Organiser vos romans {#organizing-your-novels}
 
 - **Catégories :** les catégories de romans sont séparées de celles des mangas. Gérez-les dans <nav to="categories"> -> **Romans**.
 - **Paramètres de la bibliothèque :** les filtres, les filtres par tags, le regroupement, l'épinglage, le nombre de colonnes et les [séries personnalisées](/docs/faq/library#how-do-i-group-several-entries-into-one-series) fonctionnent comme dans la bibliothèque de mangas, mais sont enregistrés séparément.
-- **Mises à jour et historique :** les romans ont leur propre sous-onglet **Romans** dans Mises à jour et Historique.
-- **Mises à jour de la bibliothèque :** actualiser la bibliothèque de romans ne met à jour que les romans. Pour choisir quelles catégories de romans sont incluses dans les mises à jour automatiques ou exclues de celles-ci, allez dans <nav to="library">.
+- **Mises à jour et historique :** les romans ont leur propre sous-onglet **Romans** dans Mises à jour et Historique, affiché quand l'onglet **Romans** est dans votre barre de navigation.
+- **Mises à jour de la bibliothèque :** actualiser la bibliothèque de romans ne met à jour que les romans. Pour choisir quelles catégories de romans sont incluses dans les mises à jour automatiques ou exclues de celles-ci, allez dans <nav to="library"> et appuyez sur **Catégories de romans** sous **Mises à jour**.
 - **Migration :** utilisez l'onglet **Migrer les romans** dans <nav to="main_browse">. Les romans ne sont associés qu'à des sources de romans.
+- **Suivi :** les romans utilisent les mêmes trackers que les mangas. Consultez [Suivi](/docs/guides/tracking#light-novels).
 - **Sauvegardes :** les romans et leurs catégories sont inclus dans vos sauvegardes.

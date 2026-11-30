@@ -11,6 +11,7 @@ Häufig gestellte Fragen zum Stöbern.
 
 ### Wenn sich die Sprache der Erweiterung von der Hauptsprache deines Geräts unterscheidet {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Aktiviere die Sprache der Quelle unter <nav to="sources">, tippe auf **Filter** und schalte dann die Sprache der gewünschten Quelle ein.
+Romanquellen haben im Tab **Romanquellen** einen eigenen **Filter**.
 
 ### Wenn es sich um eine NSFW-Erweiterung handelt {#if-it-s-an-nsfw-extension}
 Gehe zu <nav to="browse"> und aktiviere die Option **In Quellen- und Erweiterungslisten anzeigen**.

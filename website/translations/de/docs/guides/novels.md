@@ -19,6 +19,8 @@ So fügst du ihn der unteren Leiste hinzu:
 1. Gehe zu <nav to="appearance"> -> **Navigationsstil**.
 1. Aktiviere **Romane** und ziehe den Tab an die gewünschte Position.
 
+Dadurch erhalten „Neues“ und „Verlauf“ außerdem einen Unter-Tab **Romane**.
+
 ## Romanquellen hinzufügen {#add-novel-sources}
 
 Romanquellen stammen aus Repositorys für Roman-Erweiterungen, genau wie Manga- und Anime-Quellen.
@@ -69,36 +71,19 @@ Am Ende eines Kapitels geht es mit dem nächsten weiter und stoppt am Ende des l
 ## Downloads {#downloads}
 
 Romankapitel lassen sich wie Mangakapitel herunterladen, und heruntergeladene Kapitel kannst du offline lesen.
+Sie erscheinen im Tab **Manga** der Download-Warteschlange.
 
 ## Lokale Romane {#local-novels}
 
 Um deine eigenen `.epub`-Dateien zu lesen, verwende die **Lokale Romanquelle** im Tab **Romanquellen**.
-
-### Import aus der App {#importing-from-the-app}
-
-1. Öffne die **Lokale Romanquelle**.
-1. Tippe in der Symbolleiste auf die Schaltfläche **Importieren**.
-1. Gib einen Titel ein, füge dann die `.epub`-Dateien (oder einen ganzen Ordner) hinzu und bestätige.
-
-### Dateien manuell hinzufügen {#adding-files-manually}
-
-Du kannst Romane auch im Ordner `localnovel` an deinem Speicherort ablegen (z. B. `/Nekoyomi/localnovel/`), mit einem Ordner pro Roman:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-EPUB-Dateien in der lokalen Romanquelle zählen als Romane: Sie landen in der Romanbibliothek, in „Neues“ und im Verlauf und werden im Textleser geöffnet.
+Du kannst sie aus der App importieren oder im Ordner `localnovel` ablegen. Wie das geht, erklärt die [Anleitung zur lokalen Romanquelle](/docs/guides/local-novel-source/).
 
 ## Deine Romane organisieren {#organizing-your-novels}
 
 - **Kategorien:** Romankategorien sind von den Manga-Kategorien getrennt. Verwalte sie unter <nav to="categories"> -> **Romane**.
 - **Bibliothekseinstellungen:** Filter, Tag-Filter, Gruppierung, Anheften, Spaltenanzahl und [eigene Serien](/docs/faq/library#how-do-i-group-several-entries-into-one-series) funktionieren wie in der Manga-Bibliothek, werden aber separat gespeichert.
-- **Neues und Verlauf:** Romane haben in „Neues“ und „Verlauf“ einen eigenen Unter-Tab **Romane**.
-- **Bibliotheksaktualisierungen:** Beim Aktualisieren der Romanbibliothek werden nur Romane aktualisiert. Unter <nav to="library"> legst du fest, welche Romankategorien bei automatischen Aktualisierungen berücksichtigt oder ausgeschlossen werden.
+- **Neues und Verlauf:** Romane haben in „Neues“ und „Verlauf“ einen eigenen Unter-Tab **Romane**, der angezeigt wird, wenn der Tab **Romane** in deiner Navigationsleiste ist.
+- **Bibliotheksaktualisierungen:** Beim Aktualisieren der Romanbibliothek werden nur Romane aktualisiert. Um festzulegen, welche Romankategorien bei automatischen Aktualisierungen berücksichtigt oder ausgeschlossen werden, gehe zu <nav to="library"> und tippe unter **Globale Aktualisierung** auf **Romankategorien**.
 - **Migration:** Nutze den Tab **Romane migrieren** unter <nav to="main_browse">. Romane werden nur mit Romanquellen abgeglichen.
+- **Tracking:** Romane nutzen dieselben Tracker wie Manga. Siehe [Tracking](/docs/guides/tracking#light-novels).
 - **Backups:** Romane und ihre Kategorien sind in deinen Backups enthalten.

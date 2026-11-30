@@ -35,7 +35,7 @@ You will need to remove these manually with a file manager.
 ### Migrating from Source {#migrating-from-source}
 
 1. Tap into Browse on the bottom navbar.
-1. Press the Migrate tab at the top next to Extensions.
+1. Open the **Migrate Anime**, **Migrate Manga** or **Migrate Novels** tab at the top.
 1. Select the **Source** that you'd like to migrate _from_.
 1. Tap the **Series** you'd like to migrate _from_ the **Source**.
 
@@ -45,12 +45,14 @@ You will need to remove these manually with a file manager.
 
 ### Migrating several series at once {#migrating-several-series-at-once}
 
-1. Tap into Browse on the bottom navbar and open the Migrate tab.
+1. Tap into Browse on the bottom navbar and open the **Migrate Anime**, **Migrate Manga** or **Migrate Novels** tab.
 1. Select the **Source** that you'd like to migrate _from_.
 1. Long-press a **Series** to start selecting, then tap the other series you want to migrate (or use **Select all**).
 1. Tap the **Migrate** arrow in the toolbar. **Nekoyomi** searches your sources for each series and shows the best match it finds.
 1. Review the results. Tap the <nav to="overflow"> menu on any card to pick a different match by hand or to skip that series.
 1. Tap **Migrate all**.
+1. In **Select data to include**, choose what to bring over (such as **Chapters** or **Episodes**, **Categories** and **Custom cover**) and whether to **Delete downloaded** files of the old series.
+1. Tap **Migrate** to replace the old series, or **Copy** to keep both.
 
 ::::
 

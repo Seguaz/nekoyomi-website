@@ -209,7 +209,7 @@ Pokud už máte složku `downloads`, měli byste vybrat její nadřazenou složk
 Všimněte si, že ve výše uvedeném příkladu je `downloads` složka _uvnitř_ nastavovaného umístění a jednotlivé složky zdrojů jsou _uvnitř_ této složky `downloads`.
 :::
 
-Pokud potřebujete změnit umístění úložiště nebo jste přesouvali soubory mimo aplikaci, možná budete muset aplikaci přimět, aby soubory znovu zkontrolovala: přejděte do <nav to="advanced"> a klepněte na **Znovu prohledat stažené**.
+Pokud potřebujete změnit umístění úložiště nebo jste přesouvali soubory mimo aplikaci, možná budete muset aplikaci přimět, aby soubory znovu zkontrolovala: přejděte do <nav to="data-and-storage"> (nebo <nav to="advanced">) a klepněte na **Znovu prohledat stažené**.
 
 # Scoped Storage {#scoped-storage}
 

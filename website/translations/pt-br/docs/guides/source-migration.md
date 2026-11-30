@@ -35,7 +35,7 @@ Você vai precisar removê-los manualmente com um gerenciador de arquivos.
 ### Migrando a partir da fonte {#migrating-from-source}
 
 1. Toque em Navegar na barra de navegação inferior.
-1. Toque na aba Migrar, no topo, ao lado de Extensões.
+1. Abra a aba **Migrar Animes**, **Migrar Mangás** ou **Migrar novels**, no topo.
 1. Selecione a **Fonte** _da_ qual você quer migrar.
 1. Toque na **Série** que você quer migrar _dessa_ **Fonte**.
 
@@ -45,12 +45,14 @@ Você vai precisar removê-los manualmente com um gerenciador de arquivos.
 
 ### Migrando várias séries de uma vez {#migrating-several-series-at-once}
 
-1. Toque em Navegar na barra de navegação inferior e abra a aba Migrar.
+1. Toque em Navegar na barra de navegação inferior e abra a aba **Migrar Animes**, **Migrar Mangás** ou **Migrar novels**.
 1. Selecione a **Fonte** _da_ qual você quer migrar.
 1. Mantenha pressionada uma **Série** para começar a selecionar e depois toque nas outras séries que você quer migrar (ou use **Selecionar tudo**).
 1. Toque na seta **Migrar** na barra de ferramentas. O **Nekoyomi** pesquisa cada série nas suas fontes e mostra a melhor correspondência que encontrar.
 1. Revise os resultados. Toque no menu <nav to="overflow"> de qualquer cartão para escolher manualmente outra correspondência ou para pular essa série.
 1. Toque em **Migrar tudo**.
+1. Em **Selecione os dados para incluir**, escolha o que transferir (como **Capítulos** ou **Episódios**, **Categorias** e **Capa personalizada**) e se quer **Deletar os disponíveis offline** da série antiga.
+1. Toque em **Migrar** para substituir a série antiga, ou em **Copiar** para manter as duas.
 
 ::::
 

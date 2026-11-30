@@ -19,6 +19,8 @@ Da biste je dodali u donju traku:
 1. Idite na <nav to="appearance"> -> **Stil navigacije**.
 1. Označite **Novele** i povucite je na željeno mjesto.
 
+Time se dodaje i podkartica **Novele** u Aktualiziranjima i Povijesti.
+
 ## Dodavanje izvora novela {#add-novel-sources}
 
 Izvori novela dolaze iz repozitorija proširenja za novele, baš kao i izvori mange i animea.
@@ -69,36 +71,19 @@ Kada poglavlje završi, nastavlja se u sljedeće, a zaustavlja se na kraju poslj
 ## Preuzimanja {#downloads}
 
 Poglavlja novela mogu se preuzimati kao i poglavlja mange, a preuzeta poglavlja mogu se čitati izvanmrežno.
+Prikazuju se na kartici **Manga** u redu čekanja za preuzimanje.
 
 ## Lokalne novele {#local-novels}
 
 Da biste čitali vlastite datoteke `.epub`, koristite **Izvor lokalnih novela** na kartici **Izvori novela**.
-
-### Uvoz iz aplikacije {#importing-from-the-app}
-
-1. Otvorite **Izvor lokalnih novela**.
-1. Dodirnite gumb **Uvezi** na alatnoj traci.
-1. Unesite naslov, zatim dodajte datoteke `.epub` (ili cijelu mapu) i potvrdite.
-
-### Ručno dodavanje datoteka {#adding-files-manually}
-
-Novele možete staviti i u mapu `localnovel` unutar lokacije pohrane (npr. `/Nekoyomi/localnovel/`), s po jednom mapom za svaku novelu:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Epub datoteke u izvoru lokalnih novela smatraju se novelama: idu u biblioteku, aktualiziranja i povijest novela te se otvaraju u čitaču teksta.
+Možete ih uvesti iz aplikacije ili staviti u mapu `localnovel`. Kako se to radi, objašnjava [vodič za izvor lokalnih novela](/docs/guides/local-novel-source/).
 
 ## Organiziranje novela {#organizing-your-novels}
 
 - **Kategorije:** kategorije novela odvojene su od kategorija mange. Upravljajte njima u <nav to="categories"> -> **Novele**.
 - **Postavke biblioteke:** filtri, filtri oznaka, grupiranje, prikvačivanje, broj stupaca i [prilagođene serije](/docs/faq/library#how-do-i-group-several-entries-into-one-series) rade isto kao u biblioteci mange, ali se spremaju zasebno.
-- **Aktualiziranja i povijest:** novele imaju vlastitu podkarticu **Novele** u Aktualiziranjima i Povijesti.
-- **Aktualiziranja biblioteke:** osvježavanje biblioteke novela aktualizira samo novele. Da biste odabrali koje su kategorije novela uključene u automatska aktualiziranja ili isključene iz njih, idite na <nav to="library">.
+- **Aktualiziranja i povijest:** novele imaju vlastitu podkarticu **Novele** u Aktualiziranjima i Povijesti, koja se prikazuje kada je kartica **Novele** u vašoj navigacijskoj traci.
+- **Aktualiziranja biblioteke:** osvježavanje biblioteke novela aktualizira samo novele. Da biste odabrali koje su kategorije novela uključene u automatska aktualiziranja ili isključene iz njih, idite na <nav to="library"> i dodirnite **Kategorije novela** pod **Globalno aktualiziranje**.
 - **Migracija:** koristite karticu **Migracija novela** u <nav to="main_browse">. Novele se uparuju samo s izvorima novela.
+- **Praćenje:** novele koriste iste servise za praćenje kao i manga. Pogledajte [Praćenje](/docs/guides/tracking#light-novels).
 - **Sigurnosne kopije:** novele i njihove kategorije uključene su u vaše sigurnosne kopije.

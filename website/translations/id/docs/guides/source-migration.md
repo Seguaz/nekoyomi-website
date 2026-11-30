@@ -35,7 +35,7 @@ Anda perlu menghapusnya secara manual dengan pengelola file.
 ### Bermigrasi dari Sumber {#migrating-from-source}
 
 1. Ketuk Jelajahi di bilah navigasi bawah.
-1. Tekan tab Migrasi di bagian atas, di samping Ekstensi.
+1. Buka tab **Migrasi Anime**, **Migrasi Manga**, atau **Migrasi Novel** di bagian atas.
 1. Pilih **Sumber** _asal_ migrasi.
 1. Ketuk **Serial** yang ingin Anda migrasikan _dari_ **Sumber** tersebut.
 
@@ -45,12 +45,14 @@ Anda perlu menghapusnya secara manual dengan pengelola file.
 
 ### Memigrasikan beberapa serial sekaligus {#migrating-several-series-at-once}
 
-1. Ketuk Jelajahi di bilah navigasi bawah lalu buka tab Migrasi.
+1. Ketuk Jelajahi di bilah navigasi bawah lalu buka tab **Migrasi Anime**, **Migrasi Manga**, atau **Migrasi Novel**.
 1. Pilih **Sumber** _asal_ migrasi.
 1. Tekan lama sebuah **Serial** untuk mulai memilih, lalu ketuk serial lain yang ingin Anda migrasikan (atau gunakan **Pilih semua**).
 1. Ketuk panah **Migrasi** di bilah alat. **Nekoyomi** mencari setiap serial di sumber-sumber Anda dan menampilkan kecocokan terbaik yang ditemukan.
 1. Tinjau hasilnya. Ketuk menu <nav to="overflow"> pada kartu mana pun untuk memilih kecocokan lain secara manual atau untuk melewati serial tersebut.
 1. Ketuk **Migrasikan semua**.
+1. Di **Pilih data yang ikut dipindah**, pilih apa saja yang ingin dibawa (seperti **Bab** atau **Episode**, **Kategori**, dan **Sampul kustom**) serta apakah file unduhan serial lama ikut dihapus (**Hapus unduhan**).
+1. Ketuk **Pindah** untuk mengganti serial lama, atau **Salin** untuk menyimpan keduanya.
 
 ::::
 

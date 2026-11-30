@@ -22,10 +22,12 @@ Evet. Örneğin bir ekran görüntüsü paylaşmadan önce, girdi ayrıntıları
 
 ## Güncellemeler ve Geçmiş'te hangi kısımların görüneceğini seçebilir miyim? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Evet. <nav to="appearance"> bölümünde, ikisini birden göstermek (ve hangisinin önce geleceğini seçmek) ya da yalnızca birini göstermek için **Manga / Anime kısımları** seçeneğini kullanın.
+Gezinme çubuğunuzda **Novel'lar** sekmesi varsa novel'ların kendi **Novel'lar** alt sekmesi olur (**Yalnızca anime** seçiliyken hariç).
 
 ## Uygulama simgesini nasıl değiştiririm? {#how-do-i-change-the-app-icon}
 <nav to="appearance"> -> **Uygulama simgesi** bölümüne gidin ve birini seçin. Bunların birçoğu topluluk tarafından sanat yarışmamızda tasarlandı.
 Android 13 ve sonrasında simge, sistem temanızı da takip edebilir (temalı simgeler).
+Yeni simgenin uygulanması için uygulamanın yeniden başlaması gerekir: **Şimdi yeniden başlat** veya **Daha sonra** seçeneğini seçin.
 
 ## Girdilerin arkasındaki bulanık kapağı nasıl değiştiririm? {#how-do-i-change-the-blurred-cover-behind-entries}
 <nav to="appearance"> bölümünde, **Kapak arka planı** altında opaklığını, bulanıklığını ve karartmasını ayarlayın.

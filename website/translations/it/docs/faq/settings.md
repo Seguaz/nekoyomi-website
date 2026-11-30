@@ -22,10 +22,12 @@ Vai in <nav to="appearance">. Sotto **Barra di navigazione** puoi:
 
 ## Posso scegliere quali sezioni compaiono in Novità e Cronologia? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Sì. In <nav to="appearance">, usa **Sezioni Manga / Anime** per mostrarle entrambe (e scegliere quale viene prima) o solo una delle due.
+I romanzi hanno una propria sottoscheda **Romanzi** quando la scheda **Romanzi** è nella barra di navigazione (tranne con **Solo anime**).
 
 ## Come cambio l'icona dell'app? {#how-do-i-change-the-app-icon}
 Vai in <nav to="appearance"> -> **Icona dell'app** e scegline una. Diverse sono state create dalla community nel nostro concorso artistico.
 Su Android 13 e successivi, l'icona può anche seguire il tema di sistema (icone a tema).
+Per applicare la nuova icona l'app deve riavviarsi: scegli **Riavvia ora** o **Più tardi**.
 
 ## Come cambio la copertina sfocata dietro le voci? {#how-do-i-change-the-blurred-cover-behind-entries}
 In <nav to="appearance">, sotto **Sfondo con copertina**, regola opacità, sfocatura e oscuramento.

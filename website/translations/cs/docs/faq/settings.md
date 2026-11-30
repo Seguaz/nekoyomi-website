@@ -22,10 +22,12 @@ Přejděte do <nav to="appearance">. V části **Navigační panel** můžete:
 
 ## Mohu si vybrat, které sekce se zobrazí v Aktualizacích a Historii? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Ano. V <nav to="appearance"> pomocí **Sekce mangy / anime** zobrazíte obě sekce (a zvolíte, která bude první), nebo jen jednu z nich.
+Novely mají vlastní podkartu **Novely**, pokud je karta **Novely** ve vašem navigačním panelu (kromě volby **Pouze anime**).
 
 ## Jak změnit ikonu aplikace? {#how-do-i-change-the-app-icon}
 Přejděte do <nav to="appearance"> -> **Ikona aplikace** a jednu vyberte. Několik z nich navrhla komunita v rámci naší umělecké soutěže.
 V Androidu 13 a novějším se ikona může také řídit motivem systému (tematické ikony).
+Aby se nová ikona použila, musí se aplikace restartovat: zvolte **Restartovat nyní** nebo **Později**.
 
 ## Jak změnit rozmazaný obal za záznamy? {#how-do-i-change-the-blurred-cover-behind-entries}
 V <nav to="appearance"> v části **Pozadí z obalu** upravte jeho průhlednost, rozmazání a ztmavení.

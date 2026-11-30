@@ -13,7 +13,7 @@ Za sve promjene, verziju po verziju, pogledajte [popise promjena](/changelogs/).
 
 - [Light novele](/docs/guides/novels): treća vrsta sadržaja, s vlastitom bibliotekom, kategorijama, aktualiziranjima i poviješću.
 - [Čitač teksta](/docs/guides/novels#reading): prilagodljiv font, veličina, razmak i margine te automatsko pomicanje koje se nastavlja u sljedeće poglavlje.
-- [Lokalne novele](/docs/guides/novels#local-novels): čitajte vlastite `.epub` datoteke.
+- [Lokalne novele](/docs/guides/local-novel-source/): čitajte vlastite `.epub` datoteke.
 
 ## Biblioteka {#library}
 

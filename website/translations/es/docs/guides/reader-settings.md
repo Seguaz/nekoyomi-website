@@ -13,6 +13,7 @@ Esta sección trata sobre la experiencia de lectura en la app y el uso del visor
 ### Sentido de lectura normal <Badge type="info" text="Por páginas, de derecha a izquierda" /> {#default-reading-mode}
 
 Este ajuste establece la dirección predeterminada del visor cuando abres una serie.
+Una categoría puede tener su propio modo de lectura predeterminado (consulta [Opciones de categoría](/docs/guides/categories#category-options)), y las novelas siempre se abren en el [lector de texto](/docs/guides/novels#reading).
 
 ::: tabs
 == Por páginas, de derecha a izquierda
@@ -273,9 +274,10 @@ Próximamente.
 
 ### Desplazamiento automático {#auto-scroll}
 
-Toca el botón ▶ **Desplazamiento automático** en el menú del visor para desplazarte sin usar las manos.
+En los modos de lectura tipo webtoon, toca el botón ▶ **Desplazamiento automático** en el menú del visor para desplazarte sin usar las manos.
 Cambia la velocidad con **Velocidad del desplazamiento** en el menú de ajustes del visor.
-El desplazamiento automático continúa aunque deslices manualmente, y la pantalla se mantiene encendida mientras está en marcha.
+Toca la pantalla para pausarlo. El desplazamiento automático continúa aunque deslices manualmente, y la pantalla se mantiene encendida mientras está en marcha.
+Las novelas tienen su propio [desplazamiento automático](/docs/guides/novels#auto-scroll) en el lector de texto.
 
 ## Navegación {#navigation}
 Próximamente.

@@ -31,11 +31,13 @@ Leia ou assista a conteúdos armazenados localmente no seu dispositivo.
 Confira os guias de fonte local para ver as instruções:
 - [Mangá](/docs/guides/local-manga-source/)
 - [Anime](/docs/guides/local-anime-source/)
+- [Novels](/docs/guides/local-novel-source/)
 
 == Repositórios externos
-Repositórios externos adicionam mais fontes ao **Nekoyomi**. Você pode adicionar repositórios externos acessando <nav to="browse"> e tocando em **Repositório de extensões de anime/mangás**.
+Repositórios externos adicionam mais fontes ao **Nekoyomi**. Você pode adicionar repositórios externos acessando <nav to="browse"> e tocando em **Repositório de extensões de anime** ou **Repositório de extensões de mangás**.
 
-Lá, você pode adicionar repositórios inserindo URLs que terminem em `index.min.json`.
+Lá, você pode adicionar um repositório inserindo a URL dele (normalmente ela termina em `index.min.json`).
+Os repositórios de novels são adicionados em **Repositório de extensões de novels**, como explicado no [guia de light novels](/docs/guides/novels#add-novel-sources).
 
 ::: danger Cuidado
 O Nekoyomi não fornecerá recursos para nenhum repositório não oficial. Saiba que qualquer repositório ou extensão de terceiros terá acesso total ao app e pode conter malware.
@@ -57,7 +59,7 @@ O Nekoyomi não fornecerá recursos para nenhuma extensão não oficial. Saiba q
 
 ### Adicionando séries à sua biblioteca {#adding-series-to-your-library}
 
-Depois de instalar a extensão desejada, você a encontrará na aba **Fontes de Mangá/Anime**.
+Depois de instalar a extensão desejada, você a encontrará na aba **Fontes de Anime**, **Fontes de Mangá** ou **Fontes de novels**.
 
 Veja como adicionar séries à sua biblioteca:
 
@@ -75,8 +77,10 @@ Se quiser pesquisar séries em todas as suas fontes, você pode usar o recurso d
 Siga estes passos:
 
 1. Vá até a seção "**Navegar**".
-2. Certifique-se de que está na aba "**Fontes**", localizada no canto superior direito.
+2. Abra a aba **Fontes de Anime**, **Fontes de Mangá** ou **Fontes de novels**. A pesquisa abrange as fontes dessa aba.
 3. Use o ícone de pesquisa na barra de ferramentas para encontrar séries em todas as fontes disponíveis.
+
+Nos resultados, escolha **Fixado** para pesquisar apenas nas suas fontes fixadas, ou **Todas**. O **Nekoyomi** lembra a sua escolha.
 
 ### Dificuldade para encontrar uma série específica? {#trouble-finding-a-specific-series}
 

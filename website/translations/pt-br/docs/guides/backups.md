@@ -20,9 +20,10 @@ Os backups do **Nekoyomi** são compatíveis entre diferentes versões do app.
 ## Informações gerais sobre backups {#general-backup-details}
 
 ### O que está incluído em um backup? {#what-s-included-in-a-backup}
-- **Títulos**
-- **Categorias**
+- **Títulos** (anime, mangá e novels)
+- **Categorias**, incluindo as categorias de novels
 - **Episódios assistidos / capítulos lidos** dos títulos na biblioteca
+- Contadores de **Vezes assistido / Vezes lido**
 - **Configurações de monitoramento**
 - **Histórico de visualização/leitura**
 - **Informações das séries**
@@ -88,5 +89,6 @@ Além disso, alguns forks têm limitações específicas na restauração de bac
 
 - Todos os forks têm configurações e alterações próprias que podem ser salvas nos backups.
   Essas configurações não são restauradas no **Nekoyomi** e serão perdidas ao criar um novo backup.
+- As novels e as categorias de novels são um recurso do **Nekoyomi**, então outros apps não conseguem restaurá-las como novels.
 
 Tenha essas limitações em mente ao lidar com backups em diferentes forks do **Aniyomi** e do **Mihon**.

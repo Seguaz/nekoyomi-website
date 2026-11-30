@@ -19,6 +19,8 @@ Per aggiungerla alla barra inferiore:
 1. Vai in <nav to="appearance"> -> **Stile di navigazione**.
 1. Seleziona **Romanzi** e trascinala nella posizione che preferisci.
 
+In questo modo si aggiunge anche una sottoscheda **Romanzi** in Novità e Cronologia.
+
 ## Aggiungere fonti di romanzi {#add-novel-sources}
 
 Le fonti di romanzi provengono dai repository di estensioni per romanzi, proprio come le fonti di manga e anime.
@@ -69,36 +71,19 @@ Quando un capitolo finisce, prosegue nel successivo e si ferma alla fine dell'ul
 ## Download {#downloads}
 
 I capitoli dei romanzi possono essere scaricati come quelli dei manga, e i capitoli scaricati si possono leggere offline.
+Compaiono nella scheda **Manga** della coda dei download.
 
 ## Romanzi locali {#local-novels}
 
 Per leggere i tuoi file `.epub`, usa la **Sorgente romanzi locali** nella scheda **Fonti Romanzi**.
-
-### Importare dall'app {#importing-from-the-app}
-
-1. Apri la **Sorgente romanzi locali**.
-1. Tocca il pulsante **Importa** nella barra degli strumenti.
-1. Inserisci un titolo, poi aggiungi i file `.epub` (o un'intera cartella) e conferma.
-
-### Aggiungere file manualmente {#adding-files-manually}
-
-Puoi anche mettere i romanzi nella cartella `localnovel` all'interno della tua posizione di archiviazione (ad es. `/Nekoyomi/localnovel/`), con una cartella per ogni romanzo:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Gli epub nella Sorgente romanzi locali contano come romanzi: finiscono nella libreria, nelle novità e nella cronologia dei romanzi, e si aprono nel lettore di testo.
+Puoi importarli dall'app o metterli nella cartella `localnovel`. La [guida alla fonte locale per romanzi](/docs/guides/local-novel-source/) spiega come fare.
 
 ## Organizzare i tuoi romanzi {#organizing-your-novels}
 
 - **Categorie:** le categorie dei romanzi sono separate da quelle dei manga. Gestiscile in <nav to="categories"> -> **Romanzi**.
 - **Impostazioni della libreria:** filtri, filtri per tag, raggruppamento, voci fissate, numero di colonne e [serie personalizzate](/docs/faq/library#how-do-i-group-several-entries-into-one-series) funzionano come nella libreria dei manga, ma vengono salvati separatamente.
-- **Novità e cronologia:** i romanzi hanno una propria sottoscheda **Romanzi** in Novità e Cronologia.
-- **Aggiornamenti della libreria:** aggiornando la libreria dei romanzi si aggiornano solo i romanzi. Per scegliere quali categorie di romanzi includere o escludere dagli aggiornamenti automatici, vai in <nav to="library">.
+- **Novità e cronologia:** i romanzi hanno una propria sottoscheda **Romanzi** in Novità e Cronologia, visibile quando la scheda **Romanzi** è nella barra di navigazione.
+- **Aggiornamenti della libreria:** aggiornando la libreria dei romanzi si aggiornano solo i romanzi. Per scegliere quali categorie di romanzi includere o escludere dagli aggiornamenti automatici, vai in <nav to="library"> e tocca **Categorie dei romanzi** sotto **Aggiornamenti globali**.
 - **Migrazione:** usa la scheda **Migra Romanzi** in <nav to="main_browse">. I romanzi vengono abbinati solo a fonti di romanzi.
+- **Tracciamento:** i romanzi usano gli stessi tracker dei manga. Consulta [Tracciamento](/docs/guides/tracking#light-novels).
 - **Backup:** i romanzi e le loro categorie sono inclusi nei tuoi backup.

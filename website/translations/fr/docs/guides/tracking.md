@@ -37,6 +37,11 @@ Le suivi vous permet d'envoyer automatiquement les chapitres lus aux trackers pr
 > Découvrez comment le configurer sur le site web de [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light novels {#light-novels}
+
+Les romans ont eux aussi le bouton **Suivi**, et ils utilisent les mêmes trackers que les mangas.
+Cependant, la plupart des trackers excluent les light novels de leurs résultats de recherche, il se peut donc que vous ne trouviez pas le roman que vous lisez.
+
 ## Questions générales {#general-questions}
 
 ### Comment me connecter aux trackers ? {#how-do-i-log-in-to-trackers}

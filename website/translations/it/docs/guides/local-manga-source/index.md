@@ -43,7 +43,8 @@ Per i romanzi di testo in formato `.epub`, usa invece la **Sorgente romanzi loca
 
 Se aggiungi altri capitoli, dovrai aggiornare manualmente l'elenco dei capitoli (trascinandolo verso il basso).
 
-I formati di capitolo supportati sono cartelle contenenti immagini (come `.jpg`, `.png`, ecc.) o file di archivio (`ZIP`/`CBZ`, `RAR`/`CBR` ed `EPUB`).
+I formati di capitolo supportati sono cartelle contenenti immagini (come `.jpg`, `.png`, ecc.) o file di archivio (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` ed `EPUB`).
+Per leggere le light novel in `.epub` come testo, usa invece la [Sorgente romanzi locali](/docs/guides/local-novel-source/).
 Le prestazioni migliori si ottengono però con le cartelle e con i file `ZIP`/`CBZ`.
 
 Tieni presente che una singola cartella o un singolo file di archivio viene trattato come un unico capitolo. Ad esempio, Nekoyomi non dividerà automaticamente un file `EPUB` che contiene più capitoli in capitoli separati all'interno dell'app.

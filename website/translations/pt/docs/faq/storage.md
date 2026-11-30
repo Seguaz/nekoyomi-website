@@ -209,7 +209,7 @@ Se já tiver uma pasta `downloads`, deve selecionar a respetiva pasta principal 
 Repare no exemplo ilustrado acima, em que `downloads` é uma pasta _dentro_ do local que está a ser definido e as pastas de cada fonte estão _dentro_ dessa pasta `downloads`.
 :::
 
-Se precisar de mudar o local de armazenamento ou se tiver movido ficheiros fora da aplicação, poderá ter de obrigar a aplicação a verificar novamente os ficheiros: vá a <nav to="advanced"> e, depois, a **Reindexar descargas**.
+Se precisar de mudar o local de armazenamento ou se tiver movido ficheiros fora da aplicação, poderá ter de obrigar a aplicação a verificar novamente os ficheiros: vá a <nav to="data-and-storage"> (ou a <nav to="advanced">) e toque em **Reindexar descargas**.
 
 # Armazenamento delimitado (Scoped Storage) {#scoped-storage}
 

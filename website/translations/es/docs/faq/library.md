@@ -15,6 +15,8 @@ Por defecto, la app no actualiza las entradas que cumplen alguno de estos criter
 * Tienen el estado "**Completado**"
 * Todavía no se espera que tengan capítulos nuevos
 
+Estas reglas solo se aplican a las actualizaciones automáticas, no a las que inicias tú.
+
 Esta estrategia evita una carga innecesaria que podría llevar a las fuentes a tomar medidas contra **Nekoyomi**.
 Para gestionar las entradas que se actualizan poco o nunca, plantéate usar categorías y excluirlas de las actualizaciones.
 
@@ -28,7 +30,7 @@ Una carga excesiva en los servidores puede hacer que las fuentes tomen medidas c
 Para reducir estos problemas:
 
 * Usa categorías para dividir tu biblioteca ("Viendo", "Pendiente", "Completado", etc.).
-* Actualiza solo la categoría "Viendo": ve a <nav to="library"> y toca **Categorías** en **Actualización global**.
+* Actualiza solo la categoría "Viendo": ve a <nav to="library"> y toca **Categorías** en **Actualización global** (o **Categorías de las novelas** para las novelas).
 * Si el aviso sigue apareciendo, crea una categoría nueva para las entradas que se actualizan poco (como series mensuales o en pausa) y haz que la actualización global se centre en la categoría "Viendo", que se actualiza con más frecuencia.
 
 ## ¿Por qué no funcionan las actualizaciones de la biblioteca? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ También puedes ordenar tu biblioteca por **Veces visto** o **Veces leído**.
 ## ¿Puedo mostrar los episodios o capítulos en cuadrícula? {#can-i-show-episodes-or-chapters-as-a-grid}
 Sí. En una entrada, abre el menú **Filtrar** de la lista de episodios o capítulos, ve a la pestaña **Apariencia** y activa **Vista en cuadrícula (2 columnas)**.
 
+## ¿Con qué frecuencia puede actualizarse la biblioteca automáticamente? {#how-often-can-the-library-update-automatically}
+En <nav to="library">, configura **Actualizaciones automáticas** en **Actualización global**.
+El intervalo más corto es cada 12 horas, para no sobrecargar las fuentes.
+
 ## ¿Puedo elegir a qué hora se actualiza la biblioteca? {#can-i-choose-what-time-the-library-updates}
 Sí. En <nav to="library">, configura **Actualizar a una hora concreta** en **Actualización global**.
 Está disponible para intervalos de actualización diarios o más largos.
@@ -99,6 +105,7 @@ Si algunos episodios de una serie se marcan como no vistos sin que hayas hecho n
 
 ## ¿Cómo pauso el historial de visionado? {#how-do-i-pause-watching-history}
 Activa el **Modo incógnito** desde <nav to="incognito-mode">.
+Mientras está activado, se muestra una notificación. Toca **Desactivar el modo incógnito** en ella para desactivarlo.
 
 ## ¿Puedo borrar el historial antiguo automáticamente? {#can-i-delete-old-history-automatically}
 Sí. En <nav to="data-and-storage">, ajusta **Borrar automáticamente el historial anterior a** al periodo que quieras.

@@ -13,6 +13,7 @@ Esta seção trata da experiência de leitura no app e da navegação pelo leito
 ### Modo de leitura padrão <Badge type="info" text="Paginado (direita para esquerda)" /> {#default-reading-mode}
 
 Esta configuração define a direção padrão do leitor ao abrir uma série.
+Uma categoria pode ter o seu próprio modo de leitura padrão (veja [Opções de categoria](/docs/guides/categories#category-options)), e as novels sempre abrem no [leitor de texto](/docs/guides/novels#reading).
 
 ::: tabs
 == Paginado (direita para esquerda)
@@ -273,9 +274,10 @@ Em breve
 
 ### Rolagem automática {#auto-scroll}
 
-Toque no botão ▶ **Rolagem automática** no menu do leitor para rolar sem usar as mãos.
+Nos modos de leitura de tira longa (webtoon), toque no botão ▶ **Rolagem automática** no menu do leitor para rolar sem usar as mãos.
 Mude a velocidade em **Velocidade da rolagem automática**, no menu de configurações do leitor.
-A rolagem automática continua depois que você desliza manualmente, e a tela fica ligada enquanto ela está ativa.
+Toque na tela para pausá-la. A rolagem automática continua depois que você desliza manualmente, e a tela fica ligada enquanto ela está ativa.
+As novels têm a sua própria [rolagem automática](/docs/guides/novels#auto-scroll) no leitor de texto.
 
 ## Navegação {#navigation}
 Em breve

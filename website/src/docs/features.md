@@ -13,7 +13,7 @@ For every change, version by version, see the [changelogs](/changelogs/).
 
 - [Light novels](/docs/guides/novels): a third content type, with its own library, categories, updates and history.
 - [Text reader](/docs/guides/novels#reading): adjustable font, size, spacing and margins, and auto-scroll that continues into the next chapter.
-- [Local novels](/docs/guides/novels#local-novels): read your own `.epub` files.
+- [Local novels](/docs/guides/local-novel-source/): read your own `.epub` files.
 
 ## Library {#library}
 

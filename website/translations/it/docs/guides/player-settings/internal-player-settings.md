@@ -111,7 +111,7 @@ Si spiega da sé.
 
 ### Cambio automatico della fonte <Badge text="Disattivo" type="info" /> {#automatic-source-fallback}
 
-Quando una fonte non ha un video funzionante per un episodio, **Nekoyomi** cerca lo stesso episodio nelle altre fonti installate e passa alla prima che riesce a riprodurlo.
+Quando una fonte non ha un video funzionante per un episodio, restituisce un errore (ad esempio per i limiti di richieste o per Cloudflare) o il suo video non viene riprodotto, **Nekoyomi** cerca lo stesso episodio nelle altre fonti installate e passa alla prima che riesce a riprodurlo.
 Durante la ricerca, il player mostra *"Source has no video, trying another…"*.
 
 ::: warning Sperimentale

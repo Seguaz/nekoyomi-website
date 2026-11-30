@@ -11,6 +11,7 @@ description: Často kladené otázky o procházení.
 
 ### Pokud se jazyk rozšíření liší od hlavního jazyka vašeho zařízení {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Povolte jazyk zdroje v <nav to="sources">: klepněte na **Filtr** a zapněte jazyk požadovaného zdroje.
+Zdroje novel mají vlastní **Filtr** na kartě **Zdroje novel**.
 
 ### Pokud jde o rozšíření NSFW {#if-it-s-an-nsfw-extension}
 Přejděte do <nav to="browse"> a zaškrtněte možnost **Zobrazovat v seznamu zdrojů a rozšíření**.

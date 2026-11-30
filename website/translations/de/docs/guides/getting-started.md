@@ -31,11 +31,13 @@ Lies oder schau dir Inhalte an, die lokal auf deinem Gerät gespeichert sind.
 Anleitungen findest du in den Guides zu lokalen Quellen:
 - [Manga](/docs/guides/local-manga-source/)
 - [Anime](/docs/guides/local-anime-source/)
+- [Romane](/docs/guides/local-novel-source/)
 
 == Externe Repositorys
-Externe Repositorys fügen **Nekoyomi** zusätzliche Quellen hinzu. Du kannst externe Repositorys hinzufügen, indem du zu <nav to="browse"> gehst und auf **Anime-/Manga-Erweiterungs-Bibliotheken** tippst.
+Externe Repositorys fügen **Nekoyomi** zusätzliche Quellen hinzu. Du kannst externe Repositorys hinzufügen, indem du zu <nav to="browse"> gehst und auf **Anime-Erweiterungs-Bibliotheken** oder **Manga-Erweiterungs-Bibliotheken** tippst.
 
-Dort kannst du Repositorys hinzufügen, indem du URLs eingibst, die auf `index.min.json` enden.
+Dort kannst du ein Repository hinzufügen, indem du seine URL eingibst (sie endet meist auf `index.min.json`).
+Roman-Repositorys werden unter **Roman-Erweiterungs-Bibliotheken** hinzugefügt, wie in der [Anleitung zu Light Novels](/docs/guides/novels#add-novel-sources) erklärt.
 
 ::: danger Vorsicht
 Nekoyomi stellt keine Ressourcen für inoffizielle Repositorys bereit. Beachte, dass Repositorys oder Erweiterungen von Drittanbietern vollen Zugriff auf die App haben und Malware enthalten können.
@@ -57,7 +59,7 @@ Nekoyomi stellt keine Ressourcen für inoffizielle Erweiterungen bereit. Beachte
 
 ### Serien zur Bibliothek hinzufügen {#adding-series-to-your-library}
 
-Nachdem du die gewünschte Erweiterung installiert hast, findest du sie im Tab **Manga-/Anime-Quellen**.
+Nachdem du die gewünschte Erweiterung installiert hast, findest du sie im Tab **Anime-Quellen**, **Manga-Quellen** oder **Romanquellen**.
 
 So fügst du Serien zu deiner Bibliothek hinzu:
 
@@ -75,8 +77,10 @@ Wenn du in all deinen Quellen nach Serien suchen möchtest, kannst du die Funkti
 Folge diesen Schritten:
 
 1. Gehe zum Bereich „**Stöbern**“.
-2. Stelle sicher, dass du dich im Tab „**Quellen**“ oben rechts befindest.
+2. Öffne den Tab **Anime-Quellen**, **Manga-Quellen** oder **Romanquellen**. Die Suche umfasst die Quellen dieses Tabs.
 3. Nutze das Suchsymbol in der Symbolleiste, um Serien in allen verfügbaren Quellen zu finden.
+
+Wähle in den Ergebnissen **Angeheftet**, um nur in deinen angehefteten Quellen zu suchen, oder **Alle**. **Nekoyomi** merkt sich deine Auswahl.
 
 ### Probleme, eine bestimmte Serie zu finden? {#trouble-finding-a-specific-series}
 

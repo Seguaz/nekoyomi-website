@@ -19,6 +19,8 @@ Alt çubuğa eklemek için:
 1. <nav to="appearance"> -> **Gezinme stili** bölümüne gidin.
 1. **Novel'lar** seçeneğini işaretleyin ve istediğiniz konuma sürükleyin.
 
+Bu, Güncellemeler ve Geçmiş'e de bir **Novel'lar** alt sekmesi ekler.
+
 ## Novel kaynakları ekleme {#add-novel-sources}
 
 Novel kaynakları, tıpkı manga ve anime kaynakları gibi novel uzantı depolarından gelir.
@@ -69,36 +71,19 @@ Bir bölüm bittiğinde sonrakine geçer ve son bölümün sonunda durur.
 ## İndirmeler {#downloads}
 
 Novel bölümleri manga bölümleri gibi indirilebilir ve indirilen bölümler çevrimdışı okunabilir.
+İndirme sırasının **Manga** sekmesinde görünürler.
 
 ## Yerel novel'lar {#local-novels}
 
 Kendi `.epub` dosyalarınızı okumak için **Novel kaynakları** sekmesindeki **Yerel novel kaynağı**'nı kullanın.
-
-### Uygulamadan içe aktarma {#importing-from-the-app}
-
-1. **Yerel novel kaynağı**'nı açın.
-1. Araç çubuğundaki **İçe aktar** düğmesine dokunun.
-1. Bir başlık girin, ardından `.epub` dosyalarını (veya bütün bir klasörü) ekleyip onaylayın.
-
-### Dosyaları elle ekleme {#adding-files-manually}
-
-Novel'ları, her novel için bir klasör olacak şekilde depolama konumunuzdaki `localnovel` klasörüne de koyabilirsiniz (ör. `/Nekoyomi/localnovel/`):
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Yerel novel kaynağındaki epub'lar novel sayılır: novel kitaplığına, güncellemelerine ve geçmişine gider ve metin okuyucuda açılırlar.
+Bunları uygulamadan içe aktarabilir veya `localnovel` klasörüne koyabilirsiniz. Nasıl yapılacağı [Yerel novel kaynağı kılavuzunda](/docs/guides/local-novel-source/) açıklanmıştır.
 
 ## Novel'larınızı düzenleme {#organizing-your-novels}
 
 - **Kategoriler:** novel kategorileri manga kategorilerinden ayrıdır. Bunları <nav to="categories"> -> **Novel'lar** bölümünden yönetin.
 - **Kitaplık ayarları:** filtreler, etiket filtreleri, gruplandırma, sabitleme, sütun sayısı ve [özel seriler](/docs/faq/library#how-do-i-group-several-entries-into-one-series) manga kitaplığındakiyle aynı şekilde çalışır, ancak ayrı olarak kaydedilir.
-- **Güncellemeler ve geçmiş:** novel'ların Güncellemeler ve Geçmiş'te kendi **Novel'lar** alt sekmesi vardır.
-- **Kitaplık güncellemeleri:** novel kitaplığını yenilemek yalnızca novel'ları günceller. Hangi novel kategorilerinin otomatik güncellemelere dahil edileceğini veya hariç tutulacağını seçmek için <nav to="library"> bölümüne gidin.
+- **Güncellemeler ve geçmiş:** novel'ların Güncellemeler ve Geçmiş'te kendi **Novel'lar** alt sekmesi vardır; bu sekme, gezinme çubuğunuzda **Novel'lar** sekmesi olduğunda gösterilir.
+- **Kitaplık güncellemeleri:** novel kitaplığını yenilemek yalnızca novel'ları günceller. Hangi novel kategorilerinin otomatik güncellemelere dahil edileceğini veya hariç tutulacağını seçmek için <nav to="library"> bölümüne gidin ve **Genel güncelleme** altındaki **Novel kategorileri** seçeneğine dokunun.
 - **Taşıma:** <nav to="main_browse"> bölümündeki **Novel'ları taşı** sekmesini kullanın. Novel'lar yalnızca novel kaynaklarıyla eşleştirilir.
+- **İzleme:** novel'lar manga ile aynı izleyicileri kullanır. [İzleme](/docs/guides/tracking#light-novels) sayfasına bakın.
 - **Yedekler:** novel'lar ve kategorileri yedeklerinize dahil edilir.

@@ -13,5 +13,7 @@ Nekoyomi trabaja de forma inteligente para reducir el número de series de una a
 3. **Capítulos/episodios completados**: la serie **no tiene capítulos sin leer** ni **episodios sin ver**; has leído todos los capítulos o visto todos los episodios que ya tienes.
 4. **Tiempo transcurrido**: ha pasado suficiente tiempo desde la última actualización de la serie como para que **la app prevea que hay un nuevo capítulo/episodio disponible**.
 
+Estas condiciones solo se aplican a las actualizaciones automáticas, no a las que inicias tú.
+
 Puedes ver cada cuánto prevé la app que sale un nuevo capítulo/episodio de una serie **mirando el reloj de arena**.
 Pasados esos días, la app permitirá que esa serie busque actualizaciones.

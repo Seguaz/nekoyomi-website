@@ -15,6 +15,8 @@ Secara bawaan, aplikasi ini melewati pembaruan untuk entri yang memenuhi kriteri
 * Berstatus "**Selesai**"
 * Belum diperkirakan memiliki bab baru
 
+Aturan ini hanya berlaku untuk pembaruan otomatis, bukan untuk pemuatan ulang yang Anda mulai sendiri.
+
 Strategi ini mencegah beban yang tidak perlu, yang dapat membuat sumber menerapkan tindakan terhadap **Nekoyomi**.
 Untuk mengelola entri yang jarang atau tidak pernah diperbarui, pertimbangkan untuk menggunakan kategori dan mengecualikannya dari pembaruan.
 
@@ -28,7 +30,7 @@ Beban server yang berlebihan dapat memicu tindakan anti-**Nekoyomi** dari sumber
 Untuk mengurangi masalah ini:
 
 * Gunakan kategori untuk membagi pustaka Anda ("Menonton", "Rencana Ditonton", "Selesai", dll.).
-* Perbarui hanya kategori "Menonton" dengan membuka <nav to="library">, lalu ketuk **Kategori** di bawah **Pembaruan**.
+* Perbarui hanya kategori "Menonton" dengan membuka <nav to="library">, lalu ketuk **Kategori** di bawah **Pembaruan** (atau **Kategori novel** untuk novel).
 * Jika peringatan masih muncul, buat kategori baru untuk entri yang jarang diperbarui (seperti serial bulanan atau yang sedang hiatus) dan atur pembaruan global agar menargetkan kategori "Menonton" yang lebih sering diperbarui.
 
 ## Mengapa pembaruan pustaka tidak berjalan? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Anda juga dapat mengurutkan pustaka Anda berdasarkan **Jumlah ditonton** atau **
 ## Bisakah saya menampilkan episode atau bab dalam bentuk kisi? {#can-i-show-episodes-or-chapters-as-a-grid}
 Ya. Di sebuah entri, buka menu **Filter** pada daftar episode atau bab, masuk ke tab **Tampilan**, lalu aktifkan **Tampilan kisi (2 kolom)**.
 
+## Seberapa sering pustaka dapat diperbarui secara otomatis? {#how-often-can-the-library-update-automatically}
+Di <nav to="library">, atur **Pembaruan otomatis** di bawah **Pembaruan**.
+Interval terpendek adalah setiap 12 jam, agar sumber tidak terbebani secara berlebihan.
+
 ## Bisakah saya memilih jam pembaruan pustaka? {#can-i-choose-what-time-the-library-updates}
 Ya. Di <nav to="library">, atur **Perbarui pada waktu tertentu** di bawah **Pembaruan**.
 Opsi ini tersedia untuk interval pembaruan harian dan yang lebih lama.
@@ -99,6 +105,7 @@ Jika episode tertentu dari sebuah serial ditandai sebagai belum ditonton tanpa t
 
 ## Bagaimana cara menjeda riwayat tontonan? {#how-do-i-pause-watching-history}
 Aktifkan **Mode penyamaran** melalui <nav to="incognito-mode">.
+Selama mode ini aktif, sebuah notifikasi akan ditampilkan. Ketuk **Matikan mode penyamaran** di notifikasi tersebut untuk menonaktifkannya.
 
 ## Bisakah saya menghapus riwayat lama secara otomatis? {#can-i-delete-old-history-automatically}
 Ya. Di <nav to="data-and-storage">, atur **Hapus otomatis riwayat yang lebih lama dari** ke periode yang Anda inginkan.

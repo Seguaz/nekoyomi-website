@@ -111,7 +111,7 @@ Samo po sebi razumljivo.
 
 ### Automatski prelazak na drugi izvor <Badge text="Isključeno" type="info" /> {#automatic-source-fallback}
 
-Kada izvor nema video koji radi za neku epizodu, **Nekoyomi** traži istu epizodu u vašim ostalim instaliranim izvorima i prebacuje se na prvi koji je može reproducirati.
+Kada izvor nema video koji radi za neku epizodu, vrati pogrešku (primjerice zbog ograničenja broja zahtjeva ili zaštite Cloudflare) ili se njegov video ne reproducira, **Nekoyomi** traži istu epizodu u vašim ostalim instaliranim izvorima i prebacuje se na prvi koji je može reproducirati.
 Tijekom pretraživanja player prikazuje *"Izvor nema video, pokušavam drugi…"*.
 
 ::: warning Eksperimentalno

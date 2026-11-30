@@ -15,6 +15,8 @@ Por padrão, o app pula a atualização das entradas que atendem aos seguintes c
 * Têm o status "**Concluído**"
 * Ainda não devem ter novos capítulos
 
+Essas regras se aplicam apenas às atualizações automáticas, não a uma atualização que você inicia por conta própria.
+
 Essa estratégia evita carga desnecessária, que pode levar as fontes a adotar medidas contra o **Nekoyomi**.
 Para gerenciar entradas com atualizações raras ou inexistentes, considere usar categorias e excluí-las das atualizações.
 
@@ -28,7 +30,7 @@ Uma carga excessiva nos servidores pode fazer as fontes adotarem medidas contra 
 Para reduzir esses problemas:
 
 * Use categorias para dividir sua biblioteca ("Assistindo", "Planejo assistir", "Concluído" etc.).
-* Atualize apenas a categoria "Assistindo" acessando <nav to="library"> e tocando em **Categorias** em **Atualização global**.
+* Atualize apenas a categoria "Assistindo" acessando <nav to="library"> e tocando em **Categorias** em **Atualização global** (ou em **Categorias de novels**, no caso das novels).
 * Se o aviso continuar, crie uma nova categoria para as entradas atualizadas com pouca frequência (como séries mensais ou em hiato) e configure a atualização global para incluir a categoria "Assistindo", que é atualizada com mais frequência.
 
 ## Por que as atualizações da biblioteca não estão funcionando? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Você também pode ordenar sua biblioteca por **Vezes assistido** ou **Vezes lid
 ## Posso mostrar episódios ou capítulos em grade? {#can-i-show-episodes-or-chapters-as-a-grid}
 Sim. Em uma entrada, abra o menu **Filtrar** da lista de episódios ou capítulos, vá até a aba **Visualizar** e ative **Visualização em grade (2 colunas)**.
 
+## Com que frequência a biblioteca pode ser atualizada automaticamente? {#how-often-can-the-library-update-automatically}
+Em <nav to="library">, defina **Atualizações automáticas** em **Atualização global**.
+O intervalo mais curto é a cada 12 horas, para não sobrecarregar as fontes.
+
 ## Posso escolher o horário em que a biblioteca é atualizada? {#can-i-choose-what-time-the-library-updates}
 Sim. Em <nav to="library">, defina **Atualizar em um horário específico** em **Atualização global**.
 A opção está disponível para intervalos de atualização diários ou maiores.
@@ -99,6 +105,7 @@ O **Nekoyomi** detecta essas mudanças e interpreta os episódios como novos.
 
 ## Como pauso o histórico de visualização? {#how-do-i-pause-watching-history}
 Ative o **Modo anônimo** em <nav to="incognito-mode">.
+Enquanto ele estiver ativo, uma notificação é exibida. Toque em **Desabilitar o modo anônimo** nela para desativá-lo.
 
 ## Posso excluir o histórico antigo automaticamente? {#can-i-delete-old-history-automatically}
 Sim. Em <nav to="data-and-storage">, defina **Excluir automaticamente o histórico com mais de** para o período que você quiser.

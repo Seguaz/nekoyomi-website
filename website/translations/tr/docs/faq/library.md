@@ -15,6 +15,8 @@ Uygulama varsayılan olarak aşağıdaki koşulları karşılayan girdilerin gü
 * "**Tamamlandı**" durumunda olanlar
 * Henüz yeni bölüm gelmesi beklenmeyenler
 
+Bu kurallar yalnızca otomatik güncellemeler için geçerlidir, kendi başlattığınız bir yenileme için geçerli değildir.
+
 Bu yaklaşım, kaynakların **Nekoyomi**'ye karşı önlem almasına yol açabilecek gereksiz yükü önler.
 Seyrek güncellenen veya hiç güncellenmeyen girdileri yönetmek için kategorileri kullanmayı ve bunları güncellemelerin dışında bırakmayı düşünebilirsiniz.
 
@@ -28,7 +30,7 @@ Aşırı sunucu yükü, kaynakların **Nekoyomi**'ye karşı önlem almasına ne
 Bu sorunları azaltmak için:
 
 * Kitaplığınızı kategorilere ayırın ("İzleniyor", "İzlenecek", "Tamamlandı" vb.).
-* <nav to="library"> bölümüne gidip **Genel güncelleme** altındaki **Kategoriler** seçeneğine dokunarak yalnızca "İzleniyor" kategorisini güncelleyin.
+* <nav to="library"> bölümüne gidip **Genel güncelleme** altındaki **Kategoriler** (novel'lar için **Novel kategorileri**) seçeneğine dokunarak yalnızca "İzleniyor" kategorisini güncelleyin.
 * Uyarı devam ederse seyrek güncellenen girdiler için (aylık seriler veya ara verilmiş olanlar gibi) yeni bir kategori oluşturun ve genel güncellemeleri daha sık güncellenen "İzleniyor" kategorisini hedefleyecek şekilde ayarlayın.
 
 ## Kitaplık güncellemeleri neden çalışmıyor? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Kitaplığınızı **İzlenme sayısı** veya **Okunma sayısı**'na göre de s�
 ## Bölümleri ızgara olarak gösterebilir miyim? {#can-i-show-episodes-or-chapters-as-a-grid}
 Evet. Bir girdide, bölüm listesinin **Filtrele** menüsünü açın, **Görüntüleme** sekmesine gidin ve **Izgara görünümü (2 sütun)** seçeneğini açın.
 
+## Kitaplık ne sıklıkla otomatik olarak güncellenebilir? {#how-often-can-the-library-update-automatically}
+<nav to="library"> bölümünde, **Genel güncelleme** altındaki **Otomatik güncellemeler** seçeneğini ayarlayın.
+Kaynaklara fazla yük bindirmemek için en kısa aralık 12 saattir.
+
 ## Kitaplığın hangi saatte güncelleneceğini seçebilir miyim? {#can-i-choose-what-time-the-library-updates}
 Evet. <nav to="library"> bölümünde, **Genel güncelleme** altındaki **Belirli bir saatte güncelle** seçeneğini ayarlayın.
 Bu seçenek günlük ve daha uzun güncelleme aralıkları için kullanılabilir.
@@ -99,6 +105,7 @@ Bazı serilerin bölümleri siz bir şey yapmadan izlenmemiş olarak işaretlend
 
 ## İzleme geçmişini nasıl duraklatırım? {#how-do-i-pause-watching-history}
 <nav to="incognito-mode"> üzerinden **Gizli mod**'u etkinleştirin.
+Açıkken bir bildirim gösterilir. Kapatmak için bildirimdeki **Gizli modu devre dışı bırak** seçeneğine dokunun.
 
 ## Eski geçmişi otomatik olarak silebilir miyim? {#can-i-delete-old-history-automatically}
 Evet. <nav to="data-and-storage"> bölümünde **Şundan eski geçmişi otomatik sil** seçeneğini istediğiniz süreye ayarlayın.

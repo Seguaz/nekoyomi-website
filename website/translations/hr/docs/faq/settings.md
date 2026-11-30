@@ -22,10 +22,12 @@ Idite na <nav to="appearance">. Pod **Navigacijska traka** možete:
 
 ## Mogu li odabrati koji se odjeljci prikazuju u Aktualiziranjima i Povijesti? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Da. U <nav to="appearance"> pomoću opcije **Odjeljci Manga / Anime** prikažite oba odjeljka (i odaberite koji je prvi) ili samo jedan od njih.
+Novele dobivaju vlastitu podkarticu **Novele** kada je kartica **Novele** u vašoj navigacijskoj traci (osim uz opciju **Samo anime**).
 
 ## Kako promijeniti ikonu aplikacije? {#how-do-i-change-the-app-icon}
 Idite na <nav to="appearance"> -> **Ikona aplikacije** i odaberite jednu. Nekoliko ih je dizajnirala zajednica u našem likovnom natječaju.
 Na Androidu 13 i novijim verzijama ikona može pratiti i temu sustava (tematske ikone).
+Aplikacija se mora ponovno pokrenuti da bi primijenila novu ikonu: odaberite **Ponovno pokreni sada** ili **Kasnije**.
 
 ## Kako promijeniti zamućenu naslovnicu iza unosa? {#how-do-i-change-the-blurred-cover-behind-entries}
 U <nav to="appearance">, pod **Pozadina s naslovnicom**, prilagodite njezinu prozirnost, zamućenje i zatamnjenje.

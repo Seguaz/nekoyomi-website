@@ -31,11 +31,13 @@ Cihazınızda yerel olarak depolanan içeriği okuyun veya izleyin.
 Talimatlar için yerel kaynak kılavuzlarına bakın:
 - [Manga](/docs/guides/local-manga-source/)
 - [Anime](/docs/guides/local-anime-source/)
+- [Novel'lar](/docs/guides/local-novel-source/)
 
 == Harici depolar
-Harici depolar **Nekoyomi**'ye ek kaynaklar ekler. Harici depoları <nav to="browse"> bölümüne gidip **Anime/Manga uzantı depoları** seçeneğine dokunarak ekleyebilirsiniz.
+Harici depolar **Nekoyomi**'ye ek kaynaklar ekler. Harici depoları <nav to="browse"> bölümüne gidip **Anime uzantı depoları** veya **Manga uzantı depoları** seçeneğine dokunarak ekleyebilirsiniz.
 
-Orada, `index.min.json` ile biten URL'ler girerek depo ekleyebilirsiniz.
+Orada, bir deponun URL'sini girerek onu ekleyebilirsiniz (URL genellikle `index.min.json` ile biter).
+Novel depoları, [light novel kılavuzunda](/docs/guides/novels#add-novel-sources) açıklandığı gibi **Novel uzantı depoları** bölümünden eklenir.
 
 ::: danger Dikkat
 Nekoyomi, resmi olmayan hiçbir depo için destek kaynağı sağlamaz. Üçüncü taraf depoların ve uzantıların uygulamaya tam erişimi olacağını ve kötü amaçlı yazılım içerebileceğini unutmayın.
@@ -57,7 +59,7 @@ Nekoyomi, resmi olmayan hiçbir uzantı için destek kaynağı sağlamaz. Üçü
 
 ### Kitaplığınıza seri ekleme {#adding-series-to-your-library}
 
-İstediğiniz uzantıyı yükledikten sonra onu **Manga/Anime Kaynakları** sekmesinde bulacaksınız.
+İstediğiniz uzantıyı yükledikten sonra onu **Anime Kaynakları**, **Manga Kaynakları** veya **Novel kaynakları** sekmesinde bulacaksınız.
 
 Kitaplığınıza şu şekilde seri ekleyebilirsiniz:
 
@@ -75,8 +77,10 @@ Tüm kaynaklarınızda seri aramak istiyorsanız Genel arama özelliğini kullan
 Şu adımları izleyin:
 
 1. "**Göz At**" bölümüne gidin.
-2. Sağ üst köşede bulunan "**Kaynaklar**" sekmesinde olduğunuzdan emin olun.
+2. **Anime Kaynakları**, **Manga Kaynakları** veya **Novel kaynakları** sekmesini açın. Arama, o sekmedeki kaynakları kapsar.
 3. Mevcut tüm kaynaklarda seri bulmak için araç çubuğundaki Arama simgesini kullanın.
+
+Sonuçlarda, yalnızca sabitlenmiş kaynaklarınızda aramak için **Sabitlenmiş** seçeneğini ya da **Tümü** seçeneğini seçin. **Nekoyomi** seçiminizi hatırlar.
 
 ### Belirli bir seriyi bulmakta zorlanıyor musunuz? {#trouble-finding-a-specific-series}
 

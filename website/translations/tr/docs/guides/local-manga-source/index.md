@@ -43,7 +43,8 @@ Aynı başlığı daha sonra tekrar içe aktarırsanız sıfırdan başlar.
 
 Daha fazla bölüm eklerseniz bölüm listesini elle yenilemeniz gerekir (listeyi aşağı çekerek).
 
-Desteklenen bölüm biçimleri, içinde resimler bulunan klasörler (`.jpg`, `.png` vb.) veya arşiv dosyalarıdır (`ZIP`/`CBZ`, `RAR`/`CBR` ve `EPUB`).
+Desteklenen bölüm biçimleri, içinde resimler bulunan klasörler (`.jpg`, `.png` vb.) veya arşiv dosyalarıdır (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` ve `EPUB`).
+`.epub` biçimindeki light novel'ları metin olarak okumak için bunun yerine [Yerel novel kaynağı](/docs/guides/local-novel-source/)'nı kullanın.
 Ancak klasörler ve `ZIP`/`CBZ` ile daha iyi performans bekleyebilirsiniz.
 
 Tek bir klasörün veya arşiv dosyasının tek bir bölüm olarak değerlendirildiğini unutmayın. Örneğin Nekoyomi, birden fazla bölüm içeren bir `EPUB` dosyasını uygulama içinde otomatik olarak ayrı bölümlere bölmez.

@@ -43,7 +43,8 @@ Para novels de texto no formato `.epub`, use antes a **Fonte local de novels**. 
 
 Se adicionar mais capítulos, terá de atualizar manualmente a lista de capítulos (deslizando a lista para baixo).
 
-Os formatos de capítulo suportados são pastas com imagens (como `.jpg`, `.png`, etc.) ou ficheiros de arquivo (`ZIP`/`CBZ`, `RAR`/`CBR` e `EPUB`).
+Os formatos de capítulo suportados são pastas com imagens (como `.jpg`, `.png`, etc.) ou ficheiros de arquivo (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` e `EPUB`).
+Para ler light novels em `.epub` como texto, use antes a [Fonte local de novels](/docs/guides/local-novel-source/).
 No entanto, conte com um melhor desempenho com pastas e com `ZIP`/`CBZ`.
 
 Tenha em conta que uma única pasta ou ficheiro de arquivo é tratado como um único capítulo. Por exemplo, o Nekoyomi não divide automaticamente um ficheiro `EPUB` com vários capítulos em capítulos separados dentro da aplicação.

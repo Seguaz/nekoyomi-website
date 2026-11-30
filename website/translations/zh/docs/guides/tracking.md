@@ -37,6 +37,11 @@ description: 进度记录可以帮助你通过各种在线服务记录书架进�
 > 请前往 [Suwayomi](https://suwayomi.org/) 网站了解如何设置。
 ::::
 
+## 轻小说 {#light-novels}
+
+小说同样有**进度记录**按钮，并且使用与漫画相同的进度记录服务。
+不过，大多数进度记录服务的搜索结果中都不包含轻小说，因此你可能找不到正在阅读的小说。
+
 ## 常见问题 {#general-questions}
 
 ### 如何登录进度记录服务？ {#how-do-i-log-in-to-trackers}

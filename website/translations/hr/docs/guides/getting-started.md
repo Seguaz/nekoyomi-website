@@ -31,11 +31,13 @@ Nakon što instalirate **Nekoyomi** na uređaj, možete dodati vlastiti sadržaj
 Upute potražite u vodičima za lokalni izvor:
 - [Manga](/docs/guides/local-manga-source/)
 - [Anime](/docs/guides/local-anime-source/)
+- [Novele](/docs/guides/local-novel-source/)
 
 == Vanjski repozitoriji
-Vanjski repozitoriji dodaju nove izvore u **Nekoyomi**. Vanjske repozitorije možete dodati tako da odete na <nav to="browse"> i dodirnete **Repozitoriji Anime/Manga proširenja**.
+Vanjski repozitoriji dodaju nove izvore u **Nekoyomi**. Vanjske repozitorije možete dodati tako da odete na <nav to="browse"> i dodirnete **Repozitoriji Anime proširenja** ili **Repozitoriji Manga proširenja**.
 
-Ondje možete dodati repozitorije unosom URL-ova koji završavaju s `index.min.json`.
+Ondje možete dodati repozitorij unosom njegova URL-a (obično završava s `index.min.json`).
+Repozitoriji novela dodaju se u **Repozitoriji proširenja za novele**, kao što je objašnjeno u [vodiču za light novele](/docs/guides/novels#add-novel-sources).
 
 ::: danger Oprez
 Nekoyomi neće pružati resurse ni za kakve neslužbene repozitorije. Imajte na umu da će svi repozitoriji ili proširenja trećih strana imati potpuni pristup aplikaciji i mogu sadržavati zlonamjerni softver.
@@ -57,7 +59,7 @@ Nekoyomi neće pružati resurse ni za kakva neslužbena proširenja. Imajte na u
 
 ### Dodavanje serija u biblioteku {#adding-series-to-your-library}
 
-Nakon što instalirate željeno proširenje, pronaći ćete ga na kartici **Manga/Anime izvori**.
+Nakon što instalirate željeno proširenje, pronaći ćete ga na kartici **Anime izvori**, **Manga izvori** ili **Izvori novela**.
 
 Evo kako možete dodati serije u biblioteku:
 
@@ -75,8 +77,10 @@ Ako želite pretraživati serije u svim svojim izvorima, možete koristiti znač
 Slijedite ove korake:
 
 1. Idite na odjeljak "**Pretraži**".
-2. Provjerite jeste li na kartici "**Izvori**" koja se nalazi u gornjem desnom kutu.
+2. Otvorite karticu **Anime izvori**, **Manga izvori** ili **Izvori novela**. Pretraga obuhvaća izvore te kartice.
 3. Pomoću ikone za pretraživanje na alatnoj traci pronađite serije u svim dostupnim izvorima.
+
+U rezultatima odaberite **Označeni** da biste pretraživali samo svoje prikvačene izvore ili **Sve**. **Nekoyomi** pamti vaš odabir.
 
 ### Ne možete pronaći određenu seriju? {#trouble-finding-a-specific-series}
 

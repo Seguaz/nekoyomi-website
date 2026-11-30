@@ -15,6 +15,8 @@ Aplikace ve výchozím stavu přeskakuje aktualizace záznamů, které splňují
 * Mají stav „**Dokončeno**“
 * Zatím se u nich neočekávají nové kapitoly
 
+Tato pravidla platí pouze pro automatické aktualizace, ne pro obnovení, které spustíte sami.
+
 Tento postup zabraňuje zbytečné zátěži, která by mohla vést k tomu, že zdroje zavedou opatření proti **Nekoyomi**.
 Záznamy, které se aktualizují zřídka nebo vůbec, můžete spravovat pomocí kategorií a vyloučit je z aktualizací.
 
@@ -28,7 +30,7 @@ Nadměrná zátěž serverů může u zdrojů vyvolat opatření proti **Nekoyom
 Jak tyto problémy omezit:
 
 * Rozdělte si knihovnu pomocí kategorií („Sleduji“, „Plánuji sledovat“, „Dokončeno“ atd.).
-* Aktualizujte pouze kategorii „Sleduji“: přejděte do <nav to="library"> a klepněte na **Kategorie** v části **Globální aktualizace**.
+* Aktualizujte pouze kategorii „Sleduji“: přejděte do <nav to="library"> a klepněte na **Kategorie** v části **Globální aktualizace** (u novel na **Kategorie novel**).
 * Pokud se varování stále zobrazuje, vytvořte novou kategorii pro záznamy, které se aktualizují zřídka (například měsíční série nebo série s přestávkou), a nastavte globální aktualizace jen na častěji aktualizovanou kategorii „Sleduji“.
 
 ## Proč nefungují aktualizace knihovny? {#why-aren-t-library-updates-working}
@@ -69,6 +71,10 @@ Knihovnu můžete také řadit podle možnosti **Počet zhlédnutí** nebo **Po�
 ## Mohu zobrazit epizody nebo kapitoly jako mřížku? {#can-i-show-episodes-or-chapters-as-a-grid}
 Ano. V záznamu otevřete nabídku **Filtr** seznamu epizod nebo kapitol, přejděte na kartu **Zobrazení** a zapněte **Zobrazení mřížky (2 sloupce)**.
 
+## Jak často se knihovna může automaticky aktualizovat? {#how-often-can-the-library-update-automatically}
+V <nav to="library"> nastavte **Automatické aktualizace** v části **Globální aktualizace**.
+Nejkratší interval je každých 12 hodin, aby zdroje nebyly příliš zatěžovány.
+
 ## Mohu si zvolit, v kolik hodin se knihovna aktualizuje? {#can-i-choose-what-time-the-library-updates}
 Ano. V <nav to="library"> nastavte **Aktualizovat v určený čas** v části **Globální aktualizace**.
 Tato možnost je k dispozici pro denní a delší intervaly aktualizací.
@@ -99,6 +105,7 @@ Pokud se některé epizody sérií označí jako nezhlédnuté bez vašeho zása
 
 ## Jak pozastavit historii sledování? {#how-do-i-pause-watching-history}
 Zapněte **Anonymní režim** v <nav to="incognito-mode">.
+Když je zapnutý, zobrazuje se oznámení. Vypnete ho klepnutím na **Zakázat anonymní režim** v tomto oznámení.
 
 ## Mohu automaticky mazat starou historii? {#can-i-delete-old-history-automatically}
 Ano. V <nav to="data-and-storage"> nastavte u možnosti **Automaticky mazat historii starší než** požadované období.

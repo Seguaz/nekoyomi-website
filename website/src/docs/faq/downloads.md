@@ -31,6 +31,12 @@ Downloads might not be detected due to multiple factors:
   > Rename the source's folder to match the new name.
 * Series title modified by the source.
   > Adjust the folder title to the updated name.
+* The app hasn't noticed files you moved yourself.
+  > Go to <nav to="data-and-storage"> and tap **Reindex downloads**.
+
+## Can I download novels? {#can-i-download-novels}
+Yes. Novel chapters from extensions can be downloaded and read offline in the text reader.
+They show up in the **Manga** tab of the download queue. They're saved as text, so **Save as CBZ archive** doesn't apply to them.
 
 ## How do I manage what's downloading? {#how-do-i-manage-what-s-downloading}
 Navigate to <nav to="download-queue"> to interact with queued downloads.

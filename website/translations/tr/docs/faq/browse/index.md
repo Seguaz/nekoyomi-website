@@ -11,6 +11,7 @@ Göz At hakkında Sıkça Sorulan Sorular.
 
 ### Uzantının dili cihazınızın ana dilinden farklıysa {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Kaynağın dilini <nav to="sources"> bölümünden etkinleştirin: **Filtrele** seçeneğine dokunun, ardından istediğiniz kaynağın dilini açın.
+Novel kaynaklarının, **Novel kaynakları** sekmesinde kendi **Filtrele** seçeneği vardır.
 
 ### NSFW bir uzantıysa {#if-it-s-an-nsfw-extension}
 <nav to="browse"> bölümüne gidin ve **Kaynaklar ve uzantılar listelerinde göster** seçeneğini işaretleyin.

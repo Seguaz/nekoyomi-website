@@ -1,14 +1,14 @@
 ---
-title: Fonte local de anime/manga
+title: Fontes locais
 titleTemplate: Navegar - Perguntas frequentes
-description: Perguntas frequentes sobre a fonte local de anime/manga.
+description: Perguntas frequentes sobre as fontes locais de anime, manga e novels.
 ---
 
-# Fonte local de anime/manga {#local-anime-manga-source}
-Perguntas frequentes sobre a fonte local de anime/manga.
+# Fontes locais {#local-anime-manga-source}
+Perguntas frequentes sobre as fontes locais de anime, manga e novels.
 
 ## Como posso importar as minhas séries transferidas? {#how-can-i-import-my-downloaded-series}
-Para um processo passo a passo, recomendamos que consulte [este guia da fonte local de manga](/docs/guides/local-manga-source/) ou [este guia da fonte local de anime](/docs/guides/local-anime-source/).
+Para um processo passo a passo, recomendamos que consulte os guias da [fonte local de manga](/docs/guides/local-manga-source/), da [fonte local de anime](/docs/guides/local-anime-source/) e da [fonte local de novels](/docs/guides/local-novel-source/).
 
 ## O que devo fazer se não encontrar a pasta do Nekoyomi? {#what-should-i-do-if-i-can-t-find-the-nekoyomi-folder}
 Se a pasta do **Nekoyomi** não estiver visível, crie uma com um gestor de ficheiros.
@@ -22,7 +22,7 @@ Por vezes, as imagens de capa das séries locais podem não aparecer.
 1. Faça uma captura de ecrã dos episódios vistos/capítulos lidos e, em seguida, remova a série da sua biblioteca.
 1. Vá a <nav to="advanced"> e toque em **Limpar base de dados**.
    * Esta ação só afeta as séries que não estão na sua biblioteca.
-2. Volte a <nav to="sources">, entre em **Fonte local de anime** ou **Fonte local de mangá** e localize a série.
+2. Volte a <nav to="sources">, entre em **Fonte local de anime**, **Fonte local de mangá** ou **Fonte local de novels** e localize a série.
    * O problema da capa deverá estar resolvido.
    * Adicione novamente a série à sua biblioteca, marque os episódios vistos/capítulos lidos e volte a ativar o acompanhamento, se necessário.
 

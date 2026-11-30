@@ -31,6 +31,12 @@ Bağlantınız koparsa indirmeler duraklar ve bağlantı geri geldiğinde kendil
   > Kaynağın klasörünü yeni adla eşleşecek şekilde yeniden adlandırın.
 * Seri başlığı kaynak tarafından değiştirildi.
   > Klasör adını güncellenmiş başlığa göre düzenleyin.
+* Uygulama, kendiniz taşıdığınız dosyaları fark etmedi.
+  > <nav to="data-and-storage"> bölümüne gidin ve **İndirmeleri tekrar kontrol et** seçeneğine dokunun.
+
+## Novel indirebilir miyim? {#can-i-download-novels}
+Evet. Uzantılardan gelen novel bölümleri indirilebilir ve metin okuyucuda çevrimdışı okunabilir.
+İndirme sırasının **Manga** sekmesinde görünürler. Metin olarak kaydedildikleri için **CBZ arşivi olarak kaydet** onlar için geçerli değildir.
 
 ## İndirilenleri nasıl yönetirim? {#how-do-i-manage-what-s-downloading}
 Sıradaki indirmeleri yönetmek için <nav to="download-queue"> bölümüne gidin.

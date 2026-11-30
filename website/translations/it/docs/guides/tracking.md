@@ -37,6 +37,11 @@ Il tracciamento ti aiuta a inviare automaticamente i capitoli letti ai tracker s
 > Scopri come configurarlo sul sito di [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Light novel {#light-novels}
+
+Anche i romanzi hanno il pulsante **Tracciamento** e usano gli stessi tracker dei manga.
+Tuttavia, la maggior parte dei tracker esclude le light novel dai risultati di ricerca, quindi potresti non trovare il romanzo che stai leggendo.
+
 ## Domande generali {#general-questions}
 
 ### Come accedo ai tracker? {#how-do-i-log-in-to-trackers}

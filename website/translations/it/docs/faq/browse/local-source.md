@@ -1,14 +1,14 @@
 ---
-title: Fonte locale per anime/manga
+title: Fonti locali
 titleTemplate: Sfoglia - Domande frequenti
-description: Domande frequenti sulla fonte locale per anime/manga.
+description: Domande frequenti sulle fonti locali per anime, manga e romanzi.
 ---
 
-# Fonte locale per anime/manga {#local-anime-manga-source}
-Domande frequenti sulla fonte locale per anime/manga.
+# Fonti locali {#local-anime-manga-source}
+Domande frequenti sulle fonti locali per anime, manga e romanzi.
 
 ## Come posso importare le serie che ho scaricato? {#how-can-i-import-my-downloaded-series}
-Per una procedura passo passo, ti consigliamo di consultare [questa guida sulla fonte locale per manga](/docs/guides/local-manga-source/) o [questa guida sulla fonte locale per anime](/docs/guides/local-anime-source/).
+Per una procedura passo passo, ti consigliamo di consultare le guide sulla [fonte locale per manga](/docs/guides/local-manga-source/), sulla [fonte locale per anime](/docs/guides/local-anime-source/) e sulla [fonte locale per romanzi](/docs/guides/local-novel-source/).
 
 ## Cosa devo fare se non trovo la cartella di Nekoyomi? {#what-should-i-do-if-i-can-t-find-the-nekoyomi-folder}
 Se la cartella **Nekoyomi** non è visibile, creala con un file manager.
@@ -22,7 +22,7 @@ A volte le copertine delle serie locali potrebbero non comparire.
 1. Fai uno screenshot degli episodi visti/capitoli letti, poi rimuovi la serie dalla libreria.
 1. Vai in <nav to="advanced"> e tocca **Pulisci database**.
    * Questa operazione riguarda solo le serie che non sono nella tua libreria.
-2. Torna in <nav to="sources">, apri **Sorgente anime locali** o **Sorgente manga locali** e trova la serie.
+2. Torna in <nav to="sources">, apri **Sorgente anime locali**, **Sorgente manga locali** o **Sorgente romanzi locali** e trova la serie.
    * Il problema della copertina dovrebbe essere risolto.
    * Aggiungi di nuovo la serie alla libreria, segna gli episodi visti/capitoli letti e riattiva il tracciamento se necessario.
 

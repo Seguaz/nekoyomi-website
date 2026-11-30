@@ -13,5 +13,7 @@ Nekoyomi verringert auf intelligente Weise die Anzahl der Serien in einer global
 3. **Kapitel/Episoden abgeschlossen**: Die Serie hat **keine ungelesenen Kapitel** bzw. **keine ungesehenen Episoden**, du hast also alle vorhandenen Kapitel gelesen bzw. alle vorhandenen Episoden geschaut,
 4. **Verstrichene Zeit**: Seit der letzten Aktualisierung der Serie ist genug Zeit vergangen, dass **die App ein neues Kapitel bzw. eine neue Episode erwartet**.
 
+Diese Bedingungen gelten nur für automatische Aktualisierungen, nicht für eine Aktualisierung, die du selbst startest.
+
 Wie oft die App ein neues Kapitel bzw. eine neue Episode für eine Serie erwartet, siehst du **an der Sanduhr**.
 Nach so vielen Tagen lässt die App die Serie nach Aktualisierungen suchen.

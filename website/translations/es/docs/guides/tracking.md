@@ -37,6 +37,11 @@ El seguimiento te ayuda a enviar automáticamente los capítulos leídos a los s
 > Aprende a configurarlo en el sitio web de [Suwayomi](https://suwayomi.org/).
 ::::
 
+## Novelas ligeras {#light-novels}
+
+Las novelas también tienen el botón **Seguimiento**, y usan los mismos servicios de seguimiento que el manga.
+Sin embargo, la mayoría de los servicios de seguimiento excluyen las novelas ligeras de sus resultados de búsqueda, así que puede que no encuentres la novela que estás leyendo.
+
 ## Preguntas generales {#general-questions}
 
 ### ¿Cómo inicio sesión en los servicios de seguimiento? {#how-do-i-log-in-to-trackers}

@@ -111,7 +111,7 @@ Vysvětluje se samo.
 
 ### Automatické přepnutí zdroje <Badge text="Vypnuto" type="info" /> {#automatic-source-fallback}
 
-Když zdroj nemá pro epizodu žádné funkční video, **Nekoyomi** vyhledá stejnou epizodu v ostatních nainstalovaných zdrojích a přepne na první, který jde přehrát.
+Když zdroj nemá pro epizodu žádné funkční video, vrátí chybu (například kvůli omezení počtu požadavků nebo Cloudflare) nebo se jeho video nepřehraje, **Nekoyomi** vyhledá stejnou epizodu v ostatních nainstalovaných zdrojích a přepne na první, který jde přehrát.
 Během hledání přehrávač zobrazuje *„Zdroj nemá video, zkouším jiný…“*.
 
 ::: warning Experimentální

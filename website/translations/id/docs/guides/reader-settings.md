@@ -13,6 +13,7 @@ Bagian ini berkaitan dengan pengalaman membaca di aplikasi dan cara menggunakan 
 ### Mode baca bawaan <Badge type="info" text="Halaman (kanan ke kiri)" /> {#default-reading-mode}
 
 Pengaturan ini menentukan arah bawaan pembaca saat Anda membuka sebuah serial.
+Sebuah kategori dapat memiliki mode baca bawaannya sendiri (lihat [Opsi kategori](/docs/guides/categories#category-options)), dan novel selalu dibuka di [pembaca teks](/docs/guides/novels#reading).
 
 ::: tabs
 == Halaman (kanan ke kiri)
@@ -273,9 +274,10 @@ Akan ditambahkan
 
 ### Gulir otomatis {#auto-scroll}
 
-Ketuk tombol ▶ **Gulir otomatis** di menu pembaca untuk menggulir tanpa menyentuh layar.
+Dalam mode baca webtoon, ketuk tombol ▶ **Gulir otomatis** di menu pembaca untuk menggulir tanpa menyentuh layar.
 Ubah kecepatannya melalui **Kecepatan gulir otomatis** di lembar pengaturan pembaca.
-Gulir otomatis tetap berjalan setelah Anda menggeser secara manual, dan layar tetap menyala selama fitur ini berjalan.
+Ketuk layar untuk menjedanya. Gulir otomatis tetap berjalan setelah Anda menggeser secara manual, dan layar tetap menyala selama fitur ini berjalan.
+Novel memiliki [gulir otomatis](/docs/guides/novels#auto-scroll) sendiri di pembaca teks.
 
 ## Navigasi {#navigation}
 Akan ditambahkan

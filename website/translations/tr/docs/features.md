@@ -13,7 +13,7 @@ Sürüm sürüm tüm değişiklikler için [değişiklik günlüklerine](/change
 
 - [Light novel'lar](/docs/guides/novels): kendi kitaplığı, kategorileri, güncellemeleri ve geçmişi olan üçüncü bir içerik türü.
 - [Metin okuyucu](/docs/guides/novels#reading): ayarlanabilir yazı tipi, boyut, aralık ve kenar boşlukları; ayrıca sonraki bölüme de devam eden otomatik kaydırma.
-- [Yerel light novel'lar](/docs/guides/novels#local-novels): kendi `.epub` dosyalarınızı okuyun.
+- [Yerel light novel'lar](/docs/guides/local-novel-source/): kendi `.epub` dosyalarınızı okuyun.
 
 ## Kitaplık {#library}
 

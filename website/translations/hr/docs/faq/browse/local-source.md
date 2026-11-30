@@ -1,14 +1,14 @@
 ---
-title: Lokalni izvor animea/mange
+title: Lokalni izvori
 titleTemplate: Pretraži - Često postavljana pitanja
-description: Često postavljana pitanja o lokalnom izvoru animea/mange.
+description: Često postavljana pitanja o lokalnim izvorima animea, mange i novela.
 ---
 
-# Lokalni izvor animea/mange {#local-anime-manga-source}
-Često postavljana pitanja o lokalnom izvoru animea/mange.
+# Lokalni izvori {#local-anime-manga-source}
+Često postavljana pitanja o lokalnim izvorima animea, mange i novela.
 
 ## Kako uvesti svoje preuzete serije? {#how-can-i-import-my-downloaded-series}
-Za postupak korak po korak preporučujemo da pogledate [ovaj vodič za lokalni izvor mange](/docs/guides/local-manga-source/) ili [ovaj vodič za lokalni izvor animea](/docs/guides/local-anime-source/).
+Za postupak korak po korak preporučujemo da pogledate vodiče za [lokalni izvor mange](/docs/guides/local-manga-source/), [lokalni izvor animea](/docs/guides/local-anime-source/) i [lokalni izvor novela](/docs/guides/local-novel-source/).
 
 ## Što učiniti ako ne mogu pronaći mapu Nekoyomi? {#what-should-i-do-if-i-can-t-find-the-nekoyomi-folder}
 Ako mapa **Nekoyomi** nije vidljiva, stvorite je pomoću upravitelja datoteka.
@@ -22,7 +22,7 @@ Ponekad se naslovnice lokalnih serija možda neće prikazati.
 1. Napravite snimku zaslona pogledanih epizoda/pročitanih poglavlja, a zatim uklonite seriju iz biblioteke.
 1. Idite na <nav to="advanced"> i dodirnite **Isprazni bazu podataka**.
    * Ova radnja utječe samo na serije koje nisu u vašoj biblioteci.
-2. Vratite se na <nav to="sources">, otvorite **Izvor lokalnog animea** ili **Izvor lokalnog manga** i pronađite seriju.
+2. Vratite se na <nav to="sources">, otvorite **Izvor lokalnog animea**, **Izvor lokalnog manga** ili **Izvor lokalnih novela** i pronađite seriju.
    * Problem s naslovnicom sada bi trebao biti riješen.
    * Ponovno dodajte seriju u biblioteku, označite pogledane epizode/pročitana poglavlja i po potrebi ponovno omogućite praćenje.
 

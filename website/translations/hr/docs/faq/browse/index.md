@@ -11,6 +11,7 @@ description: Često postavljana pitanja o odjeljku Pretraži.
 
 ### Ako se jezik proširenja razlikuje od primarnog jezika vašeg uređaja {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Omogućite jezik izvora u <nav to="sources">: dodirnite **Filtar**, a zatim uključite jezik željenog izvora.
+Izvori novela imaju vlastiti **Filtar** na kartici **Izvori novela**.
 
 ### Ako je riječ o NSFW proširenju {#if-it-s-an-nsfw-extension}
 Idite na <nav to="browse"> i označite opciju **Prikaži u popisu izvora i proširenja**.

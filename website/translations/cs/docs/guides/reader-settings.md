@@ -13,6 +13,7 @@ Tato sekce se týká čtení v aplikaci a ovládání čtečky.
 ### Výchozí režim čtení <Badge type="info" text="Stránkované (zprava doleva)" /> {#default-reading-mode}
 
 Toto nastavení určuje výchozí směr čtečky při otevření série.
+Kategorie může mít vlastní výchozí režim čtení (viz [Možnosti kategorií](/docs/guides/categories#category-options)) a novely se vždy otevírají v [textové čtečce](/docs/guides/novels#reading).
 
 ::: tabs
 == Stránkované (zprava doleva)
@@ -273,9 +274,10 @@ Bude doplněno
 
 ### Automatické posouvání {#auto-scroll}
 
-Klepnutím na tlačítko ▶ **Automatické posouvání** v nabídce čtečky spustíte posouvání bez použití rukou.
+V režimech čtení pro webtoony spustíte posouvání bez použití rukou klepnutím na tlačítko ▶ **Automatické posouvání** v nabídce čtečky.
 Rychlost změníte pomocí možnosti **Rychlost automatického posouvání** v nabídce nastavení čtečky.
-Automatické posouvání pokračuje i poté, co ručně přejedete prstem, a obrazovka během něj zůstává zapnutá.
+Klepnutím na obrazovku ho pozastavíte. Automatické posouvání pokračuje i poté, co ručně přejedete prstem, a obrazovka během něj zůstává zapnutá.
+Novely mají v textové čtečce vlastní [automatické posouvání](/docs/guides/novels#auto-scroll).
 
 ## Navigování {#navigation}
 Bude doplněno

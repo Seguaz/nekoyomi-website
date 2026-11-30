@@ -22,10 +22,12 @@ Allez dans <nav to="appearance">. Sous **Barre de navigation**, vous pouvez :
 
 ## Puis-je choisir les sections qui apparaissent dans Mises à jour et Historique ? {#can-i-choose-which-sections-appear-in-updates-and-history}
 Oui. Dans <nav to="appearance">, utilisez **Sections Manga / Animé** pour afficher les deux (et choisir laquelle apparaît en premier), ou une seule d'entre elles.
+Les romans ont leur propre sous-onglet **Romans** lorsque l'onglet **Romans** est dans votre barre de navigation (sauf avec **Animé uniquement**).
 
 ## Comment changer l'icône de l'application ? {#how-do-i-change-the-app-icon}
 Allez dans <nav to="appearance"> -> **Icône de l'application** et choisissez-en une. Plusieurs d'entre elles ont été conçues par la communauté lors de notre concours artistique.
 Sur Android 13 et versions ultérieures, l'icône peut aussi suivre le thème de votre système (icônes à thème).
+L'application doit redémarrer pour appliquer la nouvelle icône : choisissez **Redémarrer maintenant** ou **Plus tard**.
 
 ## Comment modifier la couverture floutée derrière les entrées ? {#how-do-i-change-the-blurred-cover-behind-entries}
 Dans <nav to="appearance">, sous **Couverture en arrière-plan**, réglez son opacité, son flou et son assombrissement.

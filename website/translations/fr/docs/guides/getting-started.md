@@ -31,11 +31,13 @@ Lisez ou regardez du contenu stocké localement sur votre appareil.
 Consultez les guides des sources locales pour les instructions :
 - [Manga](/docs/guides/local-manga-source/)
 - [Animé](/docs/guides/local-anime-source/)
+- [Romans](/docs/guides/local-novel-source/)
 
 == Dépôts externes
-Les dépôts externes ajoutent des sources supplémentaires à **Nekoyomi**. Vous pouvez ajouter des dépôts externes en allant dans <nav to="browse"> et en appuyant sur **Repos d'extensions d'anime/de manga**.
+Les dépôts externes ajoutent des sources supplémentaires à **Nekoyomi**. Vous pouvez ajouter des dépôts externes en allant dans <nav to="browse"> et en appuyant sur **Repos d'extensions d'anime** ou **Repos d'extensions de manga**.
 
-Une fois sur place, vous pouvez ajouter des dépôts en saisissant des URL se terminant par `index.min.json`.
+Une fois sur place, vous pouvez ajouter un dépôt en saisissant son URL (elle se termine généralement par `index.min.json`).
+Les dépôts de romans s'ajoutent dans **Repos d'extensions de romans**, comme expliqué dans le [guide des light novels](/docs/guides/novels#add-novel-sources).
 
 ::: danger Attention
 Nekoyomi ne fournira aucune ressource pour les dépôts non officiels. Sachez que tout dépôt ou extension tiers aura un accès complet à l'application et peut contenir des logiciels malveillants.
@@ -57,7 +59,7 @@ Nekoyomi ne fournira aucune ressource pour les extensions non officielles. Sache
 
 ### Ajouter des séries à votre bibliothèque {#adding-series-to-your-library}
 
-Après avoir installé l'extension souhaitée, vous la trouverez dans l'onglet **Sources des mangas**/**Sources d'animés**.
+Après avoir installé l'extension souhaitée, vous la trouverez dans l'onglet **Sources d'animés**, **Sources des mangas** ou **Sources de romans**.
 
 Voici comment ajouter des séries à votre bibliothèque :
 
@@ -75,8 +77,10 @@ Si vous voulez rechercher des séries dans toutes vos sources, vous pouvez utili
 Suivez ces étapes :
 
 1. Allez dans la section « **Explorer** ».
-2. Assurez-vous d'être sur l'onglet « **Sources** » situé en haut à droite.
+2. Ouvrez l'onglet **Sources d'animés**, **Sources des mangas** ou **Sources de romans**. La recherche porte sur les sources de cet onglet.
 3. Utilisez l'icône de recherche dans la barre d'outils pour trouver des séries dans toutes les sources disponibles.
+
+Dans les résultats, choisissez **Épinglé** pour ne rechercher que dans vos sources épinglées, ou **Tout**. **Nekoyomi** mémorise votre choix.
 
 ### Vous ne trouvez pas une série précise ? {#trouble-finding-a-specific-series}
 

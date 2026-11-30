@@ -209,7 +209,7 @@ Ako imate postojeću mapu `downloads`, trebali biste odabrati njezinu nadređenu
 Obratite pozornost na gornji primjer, u kojem je `downloads` mapa _unutar_ lokacije koja se postavlja, a pojedinačne mape izvora nalaze se _unutar_ te mape `downloads`.
 :::
 
-Ako trebate promijeniti lokaciju pohrane ili ste premještali datoteke izvan aplikacije, možda ćete morati prisiliti aplikaciju da ponovno provjeri datoteke tako da odete na <nav to="advanced">, a zatim dodirnete **Ponovo indeksiraj preuzimanja**.
+Ako trebate promijeniti lokaciju pohrane ili ste premještali datoteke izvan aplikacije, možda ćete morati prisiliti aplikaciju da ponovno provjeri datoteke tako da odete na <nav to="data-and-storage"> (ili <nav to="advanced">) i dodirnete **Ponovo indeksiraj preuzimanja**.
 
 # Ograničena pohrana (Scoped Storage) {#scoped-storage}
 

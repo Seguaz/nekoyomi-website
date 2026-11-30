@@ -11,6 +11,7 @@ Perguntas frequentes sobre Navegar.
 
 ### Se o idioma da extensão for diferente do idioma principal do dispositivo {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Ative o idioma da fonte em <nav to="sources">, toque em **Filtrar** e depois ative o idioma da fonte desejada.
+As fontes de novels têm o seu próprio **Filtrar** na aba **Fontes de novels**.
 
 ### Se for uma extensão NSFW {#if-it-s-an-nsfw-extension}
 Vá até <nav to="browse"> e marque a opção **Mostrar na lista de fontes e extensões**.

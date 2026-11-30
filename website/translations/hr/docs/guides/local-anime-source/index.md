@@ -39,7 +39,7 @@ Ako kasnije ponovno uvezete isti naslov, kreće se ispočetka.
 
 Ako dodate još epizoda, morat ćete ručno osvježiti popis epizoda (povlačenjem popisa prema dolje).
 
-Podržani formati epizoda su videodatoteke `.mp4` i `.mkv`.
+Podržani formati epizoda su videodatoteke `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv` i `.flv`.
 
 ### Struktura mapa {#folder-structure}
 

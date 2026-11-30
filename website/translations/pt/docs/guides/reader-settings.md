@@ -13,6 +13,7 @@ Esta secção diz respeito à experiência de leitura na aplicação e à navega
 ### Modo de leitura padrão <Badge type="info" text="Paginado (da direita para a esquerda)" /> {#default-reading-mode}
 
 Esta definição estabelece a direção predefinida do leitor quando abre uma série.
+Uma categoria pode ter o seu próprio modo de leitura predefinido (consulte [Opções de categoria](/docs/guides/categories#category-options)), e as novels abrem sempre no [leitor de texto](/docs/guides/novels#reading).
 
 ::: tabs
 == Paginado (da direita para a esquerda)
@@ -273,9 +274,10 @@ Em breve
 
 ### Deslocamento automático {#auto-scroll}
 
-Toque no botão ▶ **Deslocamento automático** no menu do leitor para percorrer a página sem usar as mãos.
+Nos modos de leitura webtoon, toque no botão ▶ **Deslocamento automático** no menu do leitor para percorrer a página sem usar as mãos.
 Altere a velocidade em **Velocidade do deslocamento automático** no menu de definições do leitor.
-O deslocamento automático continua depois de deslizar manualmente, e o ecrã mantém-se ligado enquanto está ativo.
+Toque no ecrã para o pausar. O deslocamento automático continua depois de deslizar manualmente, e o ecrã mantém-se ligado enquanto está ativo.
+As novels têm o seu próprio [deslocamento automático](/docs/guides/novels#auto-scroll) no leitor de texto.
 
 ## Navegação {#navigation}
 Em breve

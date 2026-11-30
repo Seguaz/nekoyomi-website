@@ -43,7 +43,8 @@ Für Textromane im Format `.epub` verwendest du stattdessen die **Lokale Romanqu
 
 Wenn du weitere Kapitel hinzufügst, musst du die Kapitelliste manuell aktualisieren (indem du die Liste nach unten ziehst).
 
-Unterstützte Kapitelformate sind Ordner mit Bildern darin (etwa `.jpg`, `.png` usw.) oder Archivdateien (`ZIP`/`CBZ`, `RAR`/`CBR` und `EPUB`).
+Unterstützte Kapitelformate sind Ordner mit Bildern darin (etwa `.jpg`, `.png` usw.) oder Archivdateien (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` und `EPUB`).
+Um Light Novels im Format `.epub` als Text zu lesen, verwende stattdessen die [Lokale Romanquelle](/docs/guides/local-novel-source/).
 Die beste Leistung erzielst du jedoch mit Verzeichnissen und `ZIP`/`CBZ`.
 
 Beachte, dass ein einzelner Ordner bzw. eine einzelne Archivdatei als ein einziges Kapitel behandelt wird. Nekoyomi teilt zum Beispiel eine `EPUB`-Datei mit mehreren Kapiteln in der App nicht automatisch in einzelne Kapitel auf.

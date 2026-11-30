@@ -11,6 +11,7 @@ Domande frequenti sulla sezione Sfoglia.
 
 ### Se la lingua dell'estensione è diversa dalla lingua principale del dispositivo {#if-the-extension-language-differs-from-your-device-s-primary-language}
 Abilita la lingua della fonte in <nav to="sources">: tocca **Filtro**, poi attiva la lingua della fonte che ti interessa.
+Le fonti di romanzi hanno un proprio **Filtro** nella scheda **Fonti Romanzi**.
 
 ### Se è un'estensione NSFW {#if-it-s-an-nsfw-extension}
 Vai in <nav to="browse"> e seleziona l'opzione **Mostra nelle liste delle fonti e delle estensioni**.

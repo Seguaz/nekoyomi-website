@@ -19,6 +19,8 @@ Para o adicionar à barra inferior:
 1. Vá a <nav to="appearance"> -> **Estilo de navegação**.
 1. Marque **Novels** e arraste-o para a posição que pretende.
 
+Isto também adiciona um subseparador **Novels** a Atualizações e Histórico.
+
 ## Adicionar fontes de novels {#add-novel-sources}
 
 As fontes de novels vêm de repositórios de extensões de novels, tal como as fontes de manga e anime.
@@ -69,36 +71,19 @@ Quando um capítulo termina, continua para o seguinte e para no fim do último c
 ## Transferências {#downloads}
 
 Os capítulos de novels podem ser transferidos tal como os capítulos de manga, e os capítulos transferidos podem ser lidos offline.
+Aparecem no separador **Manga** da fila de transferências.
 
 ## Novels locais {#local-novels}
 
 Para ler os seus próprios ficheiros `.epub`, use a **Fonte local de novels** no separador **Fontes de novels**.
-
-### Importar a partir da aplicação {#importing-from-the-app}
-
-1. Abra a **Fonte local de novels**.
-1. Toque no botão **Importar** na barra de ferramentas.
-1. Introduza um título, adicione os ficheiros `.epub` (ou uma pasta inteira) e confirme.
-
-### Adicionar ficheiros manualmente {#adding-files-manually}
-
-Também pode colocar novels na pasta `localnovel` dentro do seu local de armazenamento (por exemplo, `/Nekoyomi/localnovel/`), com uma pasta por novel:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Os ficheiros EPUB na fonte local de novels contam como novels: vão para a biblioteca, as atualizações e o histórico de novels, e abrem no leitor de texto.
+Pode importá-los a partir da aplicação ou colocá-los na pasta `localnovel`. O [guia da fonte local de novels](/docs/guides/local-novel-source/) explica como.
 
 ## Organizar as suas novels {#organizing-your-novels}
 
 - **Categorias:** as categorias de novels são independentes das de manga. Faça a gestão delas em <nav to="categories"> -> **Novels**.
 - **Definições da biblioteca:** os filtros, os filtros por etiquetas, o agrupamento, a fixação, o número de colunas e as [séries personalizadas](/docs/faq/library#how-do-i-group-several-entries-into-one-series) funcionam da mesma forma que na biblioteca de manga, mas são guardados separadamente.
-- **Atualizações e histórico:** as novels têm o seu próprio subseparador **Novels** em Atualizações e Histórico.
-- **Atualizações da biblioteca:** atualizar a biblioteca de novels só atualiza novels. Para escolher que categorias de novels são incluídas ou excluídas das atualizações automáticas, vá a <nav to="library">.
+- **Atualizações e histórico:** as novels têm o seu próprio subseparador **Novels** em Atualizações e Histórico, que aparece quando o separador **Novels** está na sua barra de navegação.
+- **Atualizações da biblioteca:** atualizar a biblioteca de novels só atualiza novels. Para escolher que categorias de novels são incluídas ou excluídas das atualizações automáticas, vá a <nav to="library"> e toque em **Categorias de novels**, em **Atualização global**.
 - **Migração:** use o separador **Migrar novels** em <nav to="main_browse">. As novels só são associadas a fontes de novels.
+- **Acompanhamento:** as novels usam os mesmos serviços de acompanhamento que o manga. Consulte [Acompanhamento](/docs/guides/tracking#light-novels).
 - **Cópias de segurança:** as novels e as respetivas categorias são incluídas nas suas cópias de segurança.

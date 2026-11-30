@@ -13,6 +13,7 @@ Cette section concerne l'expérience de lecture dans l'application et la navigat
 ### Mode de lecture par défaut <Badge type="info" text="De droite à gauche" /> {#default-reading-mode}
 
 Ce paramètre définit le sens de lecture par défaut du lecteur lorsque vous ouvrez une série.
+Une catégorie peut avoir son propre mode de lecture par défaut (voir [Options de catégorie](/docs/guides/categories#category-options)), et les romans s'ouvrent toujours dans le [lecteur de texte](/docs/guides/novels#reading).
 
 ::: tabs
 == De droite à gauche
@@ -273,9 +274,10 @@ Aucune zone tactile d'aide à la navigation ne sera active.
 
 ### Défilement automatique {#auto-scroll}
 
-Appuyez sur le bouton ▶ **Défilement automatique** dans le menu du lecteur pour faire défiler les pages sans les mains.
+Dans les modes de lecture webtoon, appuyez sur le bouton ▶ **Défilement automatique** dans le menu du lecteur pour faire défiler les pages sans les mains.
 Changez la vitesse avec **Vitesse de défilement automatique** dans la feuille de paramètres du lecteur.
-Le défilement automatique continue après un balayage manuel, et l'écran reste allumé tant qu'il est actif.
+Appuyez sur l'écran pour le mettre en pause. Le défilement automatique continue après un balayage manuel, et l'écran reste allumé tant qu'il est actif.
+Les romans ont leur propre [défilement automatique](/docs/guides/novels#auto-scroll) dans le lecteur de texte.
 
 ## Navigation {#navigation}
 À venir

@@ -13,7 +13,7 @@ Alle Änderungen, Version für Version, findest du in den [Änderungsprotokollen
 
 - [Light Novels](/docs/guides/novels): ein dritter Inhaltstyp mit eigener Bibliothek, eigenen Kategorien, Aktualisierungen und eigenem Verlauf.
 - [Textleser](/docs/guides/novels#reading): anpassbare Schriftart, Größe, Abstände und Ränder sowie automatisches Scrollen, das im nächsten Kapitel weiterläuft.
-- [Lokale Romane](/docs/guides/novels#local-novels): lies deine eigenen `.epub`-Dateien.
+- [Lokale Romane](/docs/guides/local-novel-source/): lies deine eigenen `.epub`-Dateien.
 
 ## Bibliothek {#library}
 

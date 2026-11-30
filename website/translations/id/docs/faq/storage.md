@@ -209,7 +209,7 @@ Jika Anda sudah memiliki folder `downloads`, Anda harus memilih folder induknya 
 Perhatikan contoh ilustrasi di atas, di mana `downloads` adalah folder _di dalam_ lokasi yang sedang diatur, dan folder masing-masing sumber berada _di dalam_ folder `downloads` tersebut.
 :::
 
-Jika Anda perlu mengubah lokasi penyimpanan atau telah memindahkan file dari luar aplikasi, Anda mungkin perlu memaksa aplikasi untuk memeriksa ulang file-file tersebut dengan membuka <nav to="advanced"> lalu **Mengindeks ulang unduhan**.
+Jika Anda perlu mengubah lokasi penyimpanan atau telah memindahkan file dari luar aplikasi, Anda mungkin perlu memaksa aplikasi untuk memeriksa ulang file-file tersebut dengan membuka <nav to="data-and-storage"> (atau <nav to="advanced">) lalu mengetuk **Mengindeks ulang unduhan**.
 
 # Scoped Storage {#scoped-storage}
 

@@ -13,6 +13,7 @@ Ovaj se odjeljak odnosi na čitanje u aplikaciji i snalaženje u čitaču.
 ### Standardni modus čitanja <Badge type="info" text="Stranica (s desna na lijevo)" /> {#default-reading-mode}
 
 Ova postavka određuje standardni smjer čitača kada otvorite seriju.
+Kategorija može imati vlastiti standardni modus čitanja (pogledajte [Opcije kategorija](/docs/guides/categories#category-options)), a novele se uvijek otvaraju u [čitaču teksta](/docs/guides/novels#reading).
 
 ::: tabs
 == Stranica (s desna na lijevo)
@@ -273,9 +274,10 @@ Uskoro.
 
 ### Automatsko pomicanje {#auto-scroll}
 
-Dodirnite gumb ▶ **Automatsko pomicanje** u izborniku čitača za čitanje bez ruku.
+U modusima čitanja duge trake (webtoon) dodirnite gumb ▶ **Automatsko pomicanje** u izborniku čitača za čitanje bez ruku.
 Brzinu promijenite opcijom **Brzina automatskog pomicanja** na listu postavki čitača.
-Automatsko pomicanje nastavlja se i nakon što ručno povučete prstom, a zaslon ostaje uključen dok traje.
+Dodirnite zaslon da biste ga pauzirali. Automatsko pomicanje nastavlja se i nakon što ručno povučete prstom, a zaslon ostaje uključen dok traje.
+Novele imaju vlastito [automatsko pomicanje](/docs/guides/novels#auto-scroll) u čitaču teksta.
 
 ## Navigacija {#navigation}
 Uskoro.

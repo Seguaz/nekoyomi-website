@@ -13,5 +13,7 @@ Nekoyomi s'efforce intelligemment de réduire le nombre de séries incluses dans
 3. **Chapitres/épisodes terminés** : la série n'a **aucun chapitre non lu** ou **aucun épisode non vu** ; vous avez lu tous les chapitres ou regardé tous les épisodes dont vous disposez déjà.
 4. **Temps écoulé** : suffisamment de temps s'est écoulé depuis la dernière mise à jour de la série pour que **l'application prévoie qu'un nouveau chapitre/épisode est disponible**.
 
+Ces conditions ne s'appliquent qu'aux mises à jour automatiques, pas à une actualisation que vous lancez vous-même.
+
 Vous pouvez voir à quelle fréquence l'application prévoit un nouveau chapitre/épisode pour une série **en regardant le sablier**.
 Une fois ce nombre de jours écoulé, l'application autorise la recherche de mises à jour pour cette série.

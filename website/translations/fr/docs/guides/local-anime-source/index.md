@@ -39,7 +39,7 @@ Si vous importez à nouveau le même titre plus tard, il repart de zéro.
 
 Si vous ajoutez d'autres épisodes, vous devrez actualiser manuellement la liste des épisodes (en tirant la liste vers le bas).
 
-Les formats d'épisode pris en charge sont les fichiers vidéo `.mp4` et `.mkv`.
+Les formats d'épisode pris en charge sont les fichiers vidéo `.mp4`, `.mkv`, `.webm`, `.avi`, `.mov`, `.wmv` et `.flv`.
 
 ### Structure des dossiers {#folder-structure}
 

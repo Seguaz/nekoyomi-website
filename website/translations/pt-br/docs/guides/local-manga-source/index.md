@@ -43,7 +43,8 @@ Para novels em texto no formato `.epub`, use a **Fonte local de novels**. Veja o
 
 Se você adicionar mais capítulos, precisará atualizar manualmente a lista de capítulos (puxando a lista para baixo).
 
-Os formatos de capítulo compatíveis são pastas com imagens dentro (como `.jpg`, `.png` etc.) ou arquivos compactados (`ZIP`/`CBZ`, `RAR`/`CBR` e `EPUB`).
+Os formatos de capítulo compatíveis são pastas com imagens dentro (como `.jpg`, `.png` etc.) ou arquivos compactados (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` e `EPUB`).
+Para ler light novels em `.epub` como texto, use a [Fonte local de novels](/docs/guides/local-novel-source/).
 Mas espere um desempenho melhor com pastas e com `ZIP`/`CBZ`.
 
 Observe que uma única pasta ou um único arquivo compactado é tratado como um único capítulo. Por exemplo, o Nekoyomi não divide automaticamente um arquivo `EPUB` com vários capítulos em capítulos separados dentro do app.

@@ -35,7 +35,7 @@ Ty pak budete muset odstranit ručně pomocí správce souborů.
 ### Migrace ze zdroje {#migrating-from-source}
 
 1. Klepněte na Procházet na spodním navigačním panelu.
-1. Stiskněte kartu Přesunout nahoře vedle karty Rozšíření.
+1. Otevřete nahoře kartu **Přenést anime**, **Přenést manga** nebo **Přesunout novely**.
 1. Vyberte **zdroj**, _ze_ kterého chcete migrovat.
 1. Klepněte na **sérii**, kterou chcete _ze_ **zdroje** migrovat.
 
@@ -45,12 +45,14 @@ Ty pak budete muset odstranit ručně pomocí správce souborů.
 
 ### Migrace několika sérií najednou {#migrating-several-series-at-once}
 
-1. Klepněte na Procházet na spodním navigačním panelu a otevřete kartu Přesunout.
+1. Klepněte na Procházet na spodním navigačním panelu a otevřete kartu **Přenést anime**, **Přenést manga** nebo **Přesunout novely**.
 1. Vyberte **zdroj**, _ze_ kterého chcete migrovat.
 1. Podržením **série** zahájíte výběr, pak klepněte na další série, které chcete migrovat (nebo použijte **Vybrat vše**).
 1. Klepněte na šipku **Přesunout** na panelu nástrojů. **Nekoyomi** pro každou sérii prohledá vaše zdroje a zobrazí nejlepší nalezenou shodu.
 1. Zkontrolujte výsledky. Klepnutím na nabídku <nav to="overflow"> na kterékoli kartě můžete ručně vybrat jinou shodu nebo danou sérii přeskočit.
 1. Klepněte na **Přesunout vše**.
+1. V okně **Vyberte data, která chcete zahrnout** zvolte, co se má přenést (například **Kapitoly** nebo **Epizody**, **Kategorie** a **Vlastní obal**), a zda se mají **Odstranit stažené** soubory staré série.
+1. Klepnutím na **Přesunout** starou sérii nahradíte, klepnutím na **Kopírovat** ponecháte obě.
 
 ::::
 

@@ -19,6 +19,8 @@ Para añadirla a la barra inferior:
 1. Ve a <nav to="appearance"> -> **Estilo de navegación**.
 1. Marca **Novelas** y arrástrala a la posición que quieras.
 
+Esto también añade una subpestaña **Novelas** en Actualizaciones e Historial.
+
 ## Añadir fuentes de novelas {#add-novel-sources}
 
 Las fuentes de novelas provienen de repositorios de extensiones de novelas, igual que las fuentes de manga y anime.
@@ -69,36 +71,19 @@ Cuando termina un capítulo, sigue con el siguiente, y se detiene al final del �
 ## Descargas {#downloads}
 
 Los capítulos de novelas se pueden descargar como los capítulos de manga, y los capítulos descargados se pueden leer sin conexión.
+Aparecen en la pestaña **Manga** de la cola de descargas.
 
 ## Novelas locales {#local-novels}
 
 Para leer tus propios archivos `.epub`, usa la **Fuente local de novelas** de la pestaña **Fuentes de novela**.
-
-### Importar desde la app {#importing-from-the-app}
-
-1. Abre la **Fuente local de novelas**.
-1. Toca el botón **Importar** de la barra de herramientas.
-1. Escribe un título, añade los archivos `.epub` (o una carpeta entera) y confirma.
-
-### Añadir archivos manualmente {#adding-files-manually}
-
-También puedes colocar las novelas en la carpeta `localnovel` dentro de tu ubicación de almacenamiento (por ejemplo, `/Nekoyomi/localnovel/`), con una carpeta por novela:
-
-```
-Nekoyomi/
-└── localnovel/
-    └── Novel title/
-        ├── Volume 1.epub
-        └── Volume 2.epub
-```
-
-Los epub de la fuente local de novelas cuentan como novelas: van a la biblioteca, las actualizaciones y el historial de novelas, y se abren en el lector de texto.
+Puedes importarlos desde la app o colocarlos en la carpeta `localnovel`. La [guía de la fuente local de novelas](/docs/guides/local-novel-source/) explica cómo hacerlo.
 
 ## Organizar tus novelas {#organizing-your-novels}
 
 - **Categorías:** las categorías de novelas son independientes de las de manga. Gestiónalas en <nav to="categories"> -> **Novelas**.
 - **Ajustes de la biblioteca:** los filtros, los filtros por etiquetas, la agrupación, las fijaciones, el número de columnas y las [series personalizadas](/docs/faq/library#how-do-i-group-several-entries-into-one-series) funcionan igual que en la biblioteca de manga, pero se guardan por separado.
-- **Actualizaciones e historial:** las novelas tienen su propia subpestaña **Novelas** en Actualizaciones e Historial.
-- **Actualizaciones de la biblioteca:** al actualizar la biblioteca de novelas solo se actualizan las novelas. Para elegir qué categorías de novelas se incluyen o se excluyen de las actualizaciones automáticas, ve a <nav to="library">.
+- **Actualizaciones e historial:** las novelas tienen su propia subpestaña **Novelas** en Actualizaciones e Historial, que se muestra cuando la pestaña **Novelas** está en tu barra de navegación.
+- **Actualizaciones de la biblioteca:** al actualizar la biblioteca de novelas solo se actualizan las novelas. Para elegir qué categorías de novelas se incluyen o se excluyen de las actualizaciones automáticas, ve a <nav to="library"> y toca **Categorías de las novelas** en **Actualización global**.
 - **Migración:** usa la pestaña **Migrar novelas** en <nav to="main_browse">. Las novelas solo se emparejan con fuentes de novelas.
+- **Seguimiento:** las novelas usan los mismos servicios de seguimiento que el manga. Consulta [Seguimiento](/docs/guides/tracking#light-novels).
 - **Copias de seguridad:** las novelas y sus categorías se incluyen en tus copias de seguridad.

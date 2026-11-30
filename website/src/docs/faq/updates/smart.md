@@ -13,5 +13,7 @@ Nekoyomi intelligently works to reduce the number of series in a global update t
 3. **Chapter/Episode Completion**: The series has **no unread chapters** or **no unwatched episodes**, you've read all the chapters or watched all the episode you already have,
 4. **Time Elapsed**: There's been enough time since the last update for the series that **the app predicts a new chapter/episode is available**.
 
+These conditions only apply to automatic updates, not to a refresh you start yourself.
+
 You can see how often the app predicts a new chapter/episode for a series **by looking at the hourglass**.
 After that many days, the app will allow that series to check for updates.

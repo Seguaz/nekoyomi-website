@@ -31,6 +31,12 @@ Os downloads podem não ser detectados por vários motivos:
   > Renomeie a pasta da fonte para que corresponda ao novo nome.
 * O título da série foi alterado pela fonte.
   > Ajuste o nome da pasta para o título atualizado.
+* O app não percebeu arquivos que você moveu por conta própria.
+  > Vá até <nav to="data-and-storage"> e toque em **Invalidar o índice de downloads**.
+
+## Posso baixar novels? {#can-i-download-novels}
+Sim. Os capítulos de novels das extensões podem ser baixados e lidos offline no leitor de texto.
+Eles aparecem na aba **Mangá** da fila de downloads. Como são salvos em texto, **Salvar como arquivo CBZ** não se aplica a eles.
 
 ## Como gerencio o que está sendo baixado? {#how-do-i-manage-what-s-downloading}
 Vá até <nav to="download-queue"> para interagir com os downloads na fila.

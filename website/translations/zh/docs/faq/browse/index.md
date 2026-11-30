@@ -11,6 +11,7 @@ description: 关于浏览的常见问题。
 
 ### 如果插件语言与设备的主要语言不同 {#if-the-extension-language-differs-from-your-device-s-primary-language}
 前往 <nav to="sources">，点击**筛选**，然后开启所需图源的语言。
+小说图源在**小说源**标签页中有单独的**筛选**。
 
 ### 如果是 NSFW 插件 {#if-it-s-an-nsfw-extension}
 前往 <nav to="browse">，勾选**在图源和插件列表中显示**选项。

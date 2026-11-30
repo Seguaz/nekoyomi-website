@@ -209,7 +209,7 @@ Se você já tem uma pasta `downloads`, deve selecionar a pasta que a contém (s
 Observe, no exemplo ilustrado acima, que `downloads` é uma pasta _dentro_ do local que está sendo definido, e que as pastas de cada fonte ficam _dentro_ dessa pasta `downloads`.
 :::
 
-Se você precisar mudar o local de armazenamento ou tiver movido arquivos por fora do app, talvez seja necessário forçar o app a verificar os arquivos novamente acessando <nav to="advanced"> e depois **Invalidar o índice de downloads**.
+Se você precisar mudar o local de armazenamento ou tiver movido arquivos por fora do app, talvez seja necessário forçar o app a verificar os arquivos novamente acessando <nav to="data-and-storage"> (ou <nav to="advanced">) e tocando em **Invalidar o índice de downloads**.
 
 # Armazenamento com escopo {#scoped-storage}
 

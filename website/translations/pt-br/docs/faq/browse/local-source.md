@@ -1,14 +1,14 @@
 ---
-title: Fonte local de anime/mangá
+title: Fontes locais
 titleTemplate: Navegar - Perguntas frequentes
-description: Perguntas frequentes sobre a fonte local de anime/mangá.
+description: Perguntas frequentes sobre as fontes locais de anime, mangá e novels.
 ---
 
-# Fonte local de anime/mangá {#local-anime-manga-source}
-Perguntas frequentes sobre a fonte local de anime/mangá.
+# Fontes locais {#local-anime-manga-source}
+Perguntas frequentes sobre as fontes locais de anime, mangá e novels.
 
 ## Como posso importar minhas séries baixadas? {#how-can-i-import-my-downloaded-series}
-Para um passo a passo, recomendamos consultar [este guia da fonte local de mangá](/docs/guides/local-manga-source/) ou [este guia da fonte local de anime](/docs/guides/local-anime-source/).
+Para um passo a passo, recomendamos consultar os guias da [fonte local de mangá](/docs/guides/local-manga-source/), da [fonte local de anime](/docs/guides/local-anime-source/) e da [fonte local de novels](/docs/guides/local-novel-source/).
 
 ## O que fazer se eu não encontrar a pasta do Nekoyomi? {#what-should-i-do-if-i-can-t-find-the-nekoyomi-folder}
 Se a pasta **Nekoyomi** não estiver visível, crie uma usando um gerenciador de arquivos.
@@ -22,7 +22,7 @@ De vez em quando, as imagens de capa das séries locais podem não aparecer.
 1. Tire uma captura de tela dos episódios assistidos/capítulos lidos e depois remova a série da sua biblioteca.
 1. Vá até <nav to="advanced"> e toque em **Limpar o banco de dados**.
    * Essa ação afeta apenas as séries que não estão na sua biblioteca.
-2. Volte para <nav to="sources">, entre em **Fonte local de anime** ou **Fonte local de mangá** e localize a série.
+2. Volte para <nav to="sources">, entre em **Fonte local de anime**, **Fonte local de mangá** ou **Fonte local de novels** e localize a série.
    * O problema da capa deve estar resolvido.
    * Adicione a série novamente à sua biblioteca, marque os episódios assistidos/capítulos lidos e reative o monitoramento, se necessário.
 

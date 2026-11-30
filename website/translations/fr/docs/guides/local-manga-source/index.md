@@ -43,7 +43,8 @@ Pour les romans en texte au format `.epub`, utilisez plutôt la **Source locale 
 
 Si vous ajoutez d'autres chapitres, vous devrez actualiser manuellement la liste des chapitres (en tirant la liste vers le bas).
 
-Les formats de chapitre pris en charge sont les dossiers contenant des images (comme `.jpg`, `.png`, etc.) ou les fichiers d'archive (`ZIP`/`CBZ`, `RAR`/`CBR` et `EPUB`).
+Les formats de chapitre pris en charge sont les dossiers contenant des images (comme `.jpg`, `.png`, etc.) ou les fichiers d'archive (`ZIP`/`CBZ`, `RAR`/`CBR`, `7Z`/`CB7`, `TAR`/`CBT` et `EPUB`).
+Pour lire des light novels au format `.epub` sous forme de texte, utilisez plutôt la [Source locale de romans](/docs/guides/local-novel-source/).
 Attendez-vous toutefois à de meilleures performances avec les dossiers et les fichiers `ZIP`/`CBZ`.
 
 Notez qu'un dossier ou un fichier d'archive unique est traité comme un seul chapitre. Par exemple, Nekoyomi ne divisera pas automatiquement un fichier `EPUB` contenant plusieurs chapitres en chapitres distincts dans l'application.

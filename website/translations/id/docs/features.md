@@ -13,7 +13,7 @@ Untuk setiap perubahan, versi demi versi, lihat [catatan perubahan](/changelogs/
 
 - [Light novel](/docs/guides/novels): jenis konten ketiga, dengan pustaka, kategori, pembaruan, dan riwayatnya sendiri.
 - [Pembaca teks](/docs/guides/novels#reading): font, ukuran, spasi, dan margin yang dapat disesuaikan, serta gulir otomatis yang berlanjut ke bab berikutnya.
-- [Novel lokal](/docs/guides/novels#local-novels): baca file `.epub` milik Anda sendiri.
+- [Novel lokal](/docs/guides/local-novel-source/): baca file `.epub` milik Anda sendiri.
 
 ## Pustaka {#library}
 
