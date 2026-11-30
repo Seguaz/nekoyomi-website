@@ -4,11 +4,11 @@ titleTemplate: Frequently Asked Questions
 description: Frequently Asked Questions about the Player.
 ---
 
-# Player
+# Player {#player}
 Frequently Asked Questions about the Player.
 
-## Why are some episodes not displayed?
+## Why are some episodes not displayed? {#why-are-some-episodes-not-displayed}
 Aside from network issues, sometimes Nekoyomi does not register the video as existing, exit and re-enter the player to fix this.
 
-## What do all the settings do?
+## What do all the settings do? {#what-do-all-the-settings-do}
 For detailed instructions, please consult the guides section on the website [here](/docs/guides/player-settings/).

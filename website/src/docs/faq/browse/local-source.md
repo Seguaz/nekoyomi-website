@@ -4,16 +4,16 @@ titleTemplate: Browse - Frequently Asked Questions
 description: Frequently Asked Questions about the Local anime/manga source.
 ---
 
-# Local anime/manga source
+# Local anime/manga source {#local-anime-manga-source}
 Frequently Asked Questions about the Local anime/manga source.
 
-## How can I import my downloaded series?
+## How can I import my downloaded series? {#how-can-i-import-my-downloaded-series}
 For a step-by-step process, we recommend referring to [this guide for local manga source](/docs/guides/local-manga-source/) or [this guide for local anime source](/docs/guides/local-anime-source/).
 
-## What should I do if I can't find the Nekoyomi folder?
+## What should I do if I can't find the Nekoyomi folder? {#what-should-i-do-if-i-can-t-find-the-nekoyomi-folder}
 In case the **Nekoyomi** folder is not visible, create one using a file manager.
 
-## How can I resolve empty/blank covers?
+## How can I resolve empty/blank covers? {#how-can-i-resolve-empty-blank-covers}
 Occasionally, cover images for local series might not appear.
 
 1. Confirm that you've organized the folder structure correctly.

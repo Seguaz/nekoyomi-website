@@ -13,7 +13,7 @@ import ReleaseDate from "@theme/components/ReleaseDate.vue";
 import Changelog from "@theme/components/Changelog.vue";
 </script>
 
-# Télécharger
+# Télécharger {#download}
 
 La dernière version de **Nekoyomi** est sortie **<ReleaseDate type="stable" />**.
 

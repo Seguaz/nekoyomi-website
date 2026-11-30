@@ -4,7 +4,7 @@ titleTemplate: الأسئلة الشائعة
 description: الأسئلة الشائعة
 ---
 
-# عام
+# عام {#general}
 الأسئلة الشائعة
 
 ## ما هو Nekoyomi؟ {#what-is-nekoyomi}

@@ -4,7 +4,7 @@ titleTemplate: Часті запитання
 description: Часті запитання
 ---
 
-# Загальне
+# Загальне {#general}
 Часті запитання
 
 ## Що таке Nekoyomi? {#what-is-nekoyomi}

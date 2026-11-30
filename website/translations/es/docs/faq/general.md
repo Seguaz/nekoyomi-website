@@ -4,7 +4,7 @@ titleTemplate: Preguntas frecuentes
 description: Preguntas frecuentes
 ---
 
-# General
+# General {#general}
 Preguntas frecuentes
 
 ## ¿Qué es Nekoyomi? {#what-is-nekoyomi}

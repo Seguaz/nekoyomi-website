@@ -4,7 +4,7 @@ description: Como o Nekoyomi e este site tratam seus dados.
 editLink: false
 ---
 
-# Política de privacidade
+# Política de privacidade {#privacy-policy}
 
 O Nekoyomi é um app gratuito e de código aberto.
 Ele é oferecido sem nenhum custo e se destina a ser usado como está.

@@ -4,7 +4,7 @@ titleTemplate: Frequently Asked Questions
 description: Understanding Storage Permissions.
 ---
 
-# Storage location
+# Storage location {#storage-location}
 
 Nekoyomi manages several things within a selected storage location, including automatic backups, chapter downloads, and the Local source.
 
@@ -199,7 +199,7 @@ The following illustrates the folder structure:
 
 Backup file name prefixes are unique for the app to avoid potential collisions between forks.
 
-## Migrating from v0.14.x or earlier
+## Migrating from v0.14.x or earlier {#migrating-from-v0-14-x-or-earlier}
 
 If you were using the default locations before, then simply select the existing `Nekoyomi` folder.
 
@@ -211,7 +211,7 @@ Note the illustrated example above where `downloads` is a folder _within_ the lo
 
 If you need to change your storage location or have moved files around from outside the app, you may need to force the app to recheck for the files by going to <nav to="advanced"> then **Invalidate downloads index**.
 
-# Scoped Storage
+# Scoped Storage {#scoped-storage}
 
 Since Android 11, most apps are enforced to use [Scoped Storage](https://developer.android.com/about/versions/11/privacy/storage) for better security for users so that apps cannot read everything on the device.
 

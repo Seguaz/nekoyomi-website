@@ -3,7 +3,7 @@ title: Features
 description: The highlights of what Nekoyomi adds on top of Aniyomi.
 ---
 
-# Features
+# Features {#features}
 
 **Nekoyomi** keeps everything [Aniyomi](https://github.com/aniyomiorg/aniyomi) does and adds a lot on top of it.
 These are the highlights, each with a link to where it's explained.

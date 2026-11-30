@@ -4,7 +4,7 @@ description: Nekoyomi 及本网站如何处理你的数据。
 editLink: false
 ---
 
-# 隐私政策
+# 隐私政策 {#privacy-policy}
 
 Nekoyomi 是一款免费、开源的应用。
 它免费提供，并按原样供你使用。

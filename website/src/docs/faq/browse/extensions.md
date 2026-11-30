@@ -4,17 +4,17 @@ titleTemplate: Browse - Frequently Asked Questions
 description: Frequently Asked Questions about Extensions.
 ---
 
-# Extensions
+# Extensions {#extensions}
 Frequently Asked Questions about Extensions.
 
-## What are some recommended extensions and sources?
+## What are some recommended extensions and sources? {#what-are-some-recommended-extensions-and-sources}
 Nekoyomi is bring-your-own-content and does not offer anything.
 
 ::: info Disclaimer
 **Nekoyomi** isn't responsible for slow, down, missing chapters/episodes, or subpar image/video quality of sources as it doesn't host content.
 :::
 
-## Enabling third-party installations
+## Enabling third-party installations {#enabling-third-party-installations}
 ::::tabs
 == Android 8.0 and higher
 When prompted while installing your first extension, allow unknown apps installation from that source. For newer Androids, enable per-app in **Install unknown apps**.
@@ -38,22 +38,22 @@ When prompted while installing your first extension, allow unknown apps installa
 :::
 ::::
 
-## Which repositories can I add?
+## Which repositories can I add? {#which-repositories-can-i-add}
 **Nekoyomi** works with Aniyomi and Mihon extension repositories, including those using the newer manga extension format (tachiyomix 1.6), such as Keiyoushi.
 You can add a repository by its base URL or by any of its index files (`index.min.json`, `index.json` or `index.pb`).
 Each installed extension shows which repository it came from.
 
 For novel repositories, see the [light novels guide](/docs/guides/novels#add-novel-sources).
 
-## Can I install several extensions at once?
+## Can I install several extensions at once? {#can-i-install-several-extensions-at-once}
 Yes. Extensions are queued and installed one at a time, so the system install prompts don't stack up.
 Extensions waiting their turn show **Queued**.
 
-## Why can't I update an extension?
+## Why can't I update an extension? {#why-can-t-i-update-an-extension}
 If the new version is signed with a different certificate (usually because it comes from another repository), Android won't let it replace the installed one.
 **Nekoyomi** shows a message when this happens: uninstall the extension first, then install it again.
 
-## How do I uninstall an extension?
+## How do I uninstall an extension? {#how-do-i-uninstall-an-extension}
 Uninstall extensions like regular apps: through device settings or in **Nekoyomi**.
 
 ::: tip Uninstalling an extension

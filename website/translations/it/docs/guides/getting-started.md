@@ -8,7 +8,7 @@ description: Informazioni essenziali per configurare Nekoyomi.
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Primi passi
+# Primi passi {#getting-started}
 
 Informazioni essenziali per configurare Nekoyomi.
 

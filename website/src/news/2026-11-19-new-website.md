@@ -5,7 +5,7 @@ date: 2026-11-19
 type: article
 ---
 
-# Welcome to the Nekoyomi website
+# Welcome to the Nekoyomi website {#welcome-to-the-nekoyomi-website}
 
 **Nekoyomi** now has its own website!
 

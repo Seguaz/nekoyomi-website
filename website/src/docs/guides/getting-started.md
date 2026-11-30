@@ -8,7 +8,7 @@ description: Essential information to help you get set up with Nekoyomi.
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Getting started
+# Getting started {#getting-started}
 
 Essential information to help you get set up with Nekoyomi.
 

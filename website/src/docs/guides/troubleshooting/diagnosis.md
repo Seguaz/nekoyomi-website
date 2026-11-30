@@ -4,12 +4,12 @@ titleTemplate: Troubleshooting - Guides
 description: Facing issues with a source or the app? Follow these steps to troubleshoot and find solutions.
 ---
 
-# Diagnosis
+# Diagnosis {#diagnosis}
 
 Facing issues with a source or the app?
 Follow these steps to troubleshoot and find solutions.
 
-## Primary diagnosis
+## Primary diagnosis {#primary-diagnosis}
 
 1. **Update Extensions**: Check <nav to="extensions"> for updates, no pending updates should be present.
 1. **Update App**: Go to <nav to="about"> and tap **Check for updates**.
@@ -42,7 +42,7 @@ Wait or check for an extension update if you have not already.
 There are no ETAs for updates.
 :::
 
-## Personalized issue
+## Personalized issue {#personalized-issue}
 If you're the only one facing a problem, you might be encountering [Cloudflare](/docs/guides/troubleshooting/#cloudflare) protection, an IP ban, or other countermeasures set by website owners against programs like **Nekoyomi**.
 
 **To minimize future issues:**
@@ -53,7 +53,7 @@ If you're the only one facing a problem, you might be encountering [Cloudflare](
 These are general guidelines as each site has its specific undisclosed limits and triggers.
 :::
 
-## Widespread issue
+## Widespread issue {#widespread-issue}
 When everyone experiences a problem, it could be with the extension or app:
 
 1. Check [open issues](https://github.com/Seguaz/Nekoyomi/issues)

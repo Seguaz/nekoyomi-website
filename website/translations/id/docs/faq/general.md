@@ -4,7 +4,7 @@ titleTemplate: Pertanyaan yang Sering Diajukan
 description: Pertanyaan yang Sering Diajukan
 ---
 
-# Umum
+# Umum {#general}
 Pertanyaan yang Sering Diajukan
 
 ## Apa itu Nekoyomi? {#what-is-nekoyomi}

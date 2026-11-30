@@ -8,7 +8,7 @@ description: Informasi penting untuk membantu Anda menyiapkan Nekoyomi.
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Memulai
+# Memulai {#getting-started}
 
 Informasi penting untuk membantu Anda menyiapkan Nekoyomi.
 

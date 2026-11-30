@@ -3,7 +3,7 @@ title: Можливості
 description: Головне, що Nekoyomi додає до Aniyomi.
 ---
 
-# Можливості
+# Можливості {#features}
 
 **Nekoyomi** вміє все, що вміє [Aniyomi](https://github.com/aniyomiorg/aniyomi), і додає до цього багато нового.
 Нижче зібрано найголовніше, і кожен пункт має посилання на докладний опис.

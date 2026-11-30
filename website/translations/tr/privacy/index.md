@@ -4,7 +4,7 @@ description: Nekoyomi'nin ve bu web sitesinin verilerinizi nasıl işlediği.
 editLink: false
 ---
 
-# Gizlilik politikası
+# Gizlilik politikası {#privacy-policy}
 
 Nekoyomi ücretsiz ve açık kaynaklı bir uygulamadır.
 Hiçbir ücret alınmadan sunulur ve olduğu gibi kullanılmak üzere tasarlanmıştır.

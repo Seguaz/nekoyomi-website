@@ -4,7 +4,7 @@ titleTemplate: Često postavljana pitanja
 description: Često postavljana pitanja
 ---
 
-# Općenito
+# Općenito {#general}
 Često postavljana pitanja
 
 ## Što je Nekoyomi? {#what-is-nekoyomi}

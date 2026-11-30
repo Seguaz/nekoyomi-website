@@ -12,7 +12,7 @@ import News from "@theme/components/News.vue";
 import RssLink from "@theme/components/RssLink.vue";
 </script>
 
-# News
+# News {#news}
 
 Collection of news and announcements about Nekoyomi.
 

@@ -3,7 +3,7 @@ title: Funciones
 description: Lo más destacado de lo que Nekoyomi añade a Aniyomi.
 ---
 
-# Funciones
+# Funciones {#features}
 
 **Nekoyomi** conserva todo lo que hace [Aniyomi](https://github.com/aniyomiorg/aniyomi) y añade mucho más.
 Estas son las novedades más destacadas, cada una con un enlace a donde se explica.

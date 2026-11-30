@@ -3,7 +3,7 @@ title: الميزات
 description: أبرز ما يضيفه Nekoyomi إلى Aniyomi.
 ---
 
-# الميزات
+# الميزات {#features}
 
 يحتفظ **Nekoyomi** بكل ما يقدّمه [Aniyomi](https://github.com/aniyomiorg/aniyomi) ويضيف إليه الكثير.
 إليك أبرز الميزات، ولكلٍّ منها رابط إلى المكان الذي تُشرح فيه.

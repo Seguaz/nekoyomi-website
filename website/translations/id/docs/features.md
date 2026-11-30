@@ -3,7 +3,7 @@ title: Fitur
 description: Sorotan tambahan yang dihadirkan Nekoyomi di atas Aniyomi.
 ---
 
-# Fitur
+# Fitur {#features}
 
 **Nekoyomi** mempertahankan semua yang dimiliki [Aniyomi](https://github.com/aniyomiorg/aniyomi) dan menambahkan banyak hal di atasnya.
 Berikut sorotannya, masing-masing dengan tautan ke halaman yang menjelaskannya.

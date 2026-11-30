@@ -8,7 +8,7 @@ description: Osnovne informacije koje će vam pomoći da postavite Nekoyomi.
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Prvi koraci
+# Prvi koraci {#getting-started}
 
 Osnovne informacije koje će vam pomoći da postavite Nekoyomi.
 

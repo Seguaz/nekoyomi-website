@@ -4,7 +4,7 @@ description: Wie Nekoyomi und diese Website mit deinen Daten umgehen.
 editLink: false
 ---
 
-# Datenschutzerklärung
+# Datenschutzerklärung {#privacy-policy}
 
 Nekoyomi ist eine kostenlose Open-Source-App.
 Sie wird unentgeltlich bereitgestellt und ist zur Nutzung im vorliegenden Zustand gedacht.

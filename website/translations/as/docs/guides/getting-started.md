@@ -8,7 +8,7 @@ description: Nekoyomi ছেট আপ কৰাত আপোনাক সহা
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# আৰম্ভণি
+# আৰম্ভণি {#getting-started}
 
 Nekoyomi ছেট আপ কৰাত আপোনাক সহায় কৰিবলৈ প্ৰয়োজনীয় তথ্য।
 

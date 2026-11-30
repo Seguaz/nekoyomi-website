@@ -8,7 +8,7 @@ description: Grundlegende Informationen, die dir bei der Einrichtung von Nekoyom
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Erste Schritte
+# Erste Schritte {#getting-started}
 
 Grundlegende Informationen, die dir bei der Einrichtung von Nekoyomi helfen.
 

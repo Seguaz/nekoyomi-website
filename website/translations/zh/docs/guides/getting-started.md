@@ -8,7 +8,7 @@ description: 帮助你完成 Nekoyomi 设置的基本信息。
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# 快速上手
+# 快速上手 {#getting-started}
 
 帮助你完成 Nekoyomi 设置的基本信息。
 

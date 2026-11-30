@@ -4,7 +4,7 @@ titleTemplate: Guides
 description: Migration is the process of moving series between sources without losing progress.
 ---
 
-# Source migration
+# Source migration {#source-migration}
 Migration is the process of moving series between sources without losing progress. This is most often used when a source is no longer accessible or another source is more up-to-date.
 
 ::: warning
@@ -18,11 +18,11 @@ Migrations with downloaded episode(s)/chapter(s) may leave the download behind.
 You will need to remove these manually with a file manager.
 :::
 
-## Migration guide
+## Migration guide {#migration-guide}
 
 ::::tabs
 ==Nekoyomi
-### Migrating from Series
+### Migrating from Series {#migrating-from-series}
 
 1. Tap into a **Series** in your Library.
 1. Tap **Overflow** -> **Migrate**.
@@ -32,7 +32,7 @@ You will need to remove these manually with a file manager.
 
     > If a series is not found, or is wrong you can manually search it by pressing Overflow -> **Search manually**
 
-### Migrating from Source
+### Migrating from Source {#migrating-from-source}
 
 1. Tap into Browse on the bottom navbar.
 1. Press the Migrate tab at the top next to Extensions.
@@ -43,7 +43,7 @@ You will need to remove these manually with a file manager.
 1. Select the **Source** you'd like to migrate _to_ by tapping the **Series** thumbnail.
 1. Choose which data you want to transfer over, and you're done.
 
-### Migrating several series at once
+### Migrating several series at once {#migrating-several-series-at-once}
 
 1. Tap into Browse on the bottom navbar and open the Migrate tab.
 1. Select the **Source** that you'd like to migrate _from_.
@@ -54,7 +54,7 @@ You will need to remove these manually with a file manager.
 
 ::::
 
-## Source priority
+## Source priority {#source-priority}
 
 You can choose the order in which sources are searched when migrating.
 

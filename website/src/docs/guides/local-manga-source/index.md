@@ -4,7 +4,7 @@ titleTemplate: Guides
 description: For users who would like to download and organize their own media.
 ---
 
-# Local source
+# Local source {#local-source}
 
 If you like to download and organize your media, then you want to know how to manage your own series in Nekoyomi.
 
@@ -12,7 +12,7 @@ If you like to download and organize your media, then you want to know how to ma
 This page explores some advanced features.
 :::
 
-## Importing from the app
+## Importing from the app {#importing-from-the-app}
 
 The easiest way to add series is to import them from **Nekoyomi** itself, without a file manager.
 
@@ -33,7 +33,7 @@ If you import the same title again later, it starts fresh.
 For text novels in `.epub` format, use the **Local novel source** instead. See the [light novels guide](/docs/guides/novels#local-novels).
 :::
 
-## Creating local series
+## Creating local series {#creating-local-series}
 
 1. In the location you specified as your storage location (e.g., `/Nekoyomi/`), there should be a `local` folder. Place correctly structured series inside that (e.g. `/Nekoyomi/local/`).
 
@@ -48,7 +48,7 @@ But expect better performance with directories and `ZIP`/`CBZ`.
 
 Note that a single folder or archive file is treated as a single chapter. For example, Nekoyomi will not automatically split an `EPUB` file containing multiple chapters into separate chapters within the app.
 
-### Folder structure
+### Folder structure {#folder-structure}
 
 Nekoyomi requires a specific folder structure for local series to be correctly processed.
 Local series will be read from the `local` folder.
@@ -103,7 +103,7 @@ You can refer to the following example:
 Nekoyomi will see three chapters in a single series.
 The path to the folder with images must contain both the series title and the chapter name (as seen above).
 
-### Archive files
+### Archive files {#archive-files}
 
 Archive files such as `ZIP`/`CBZ` are supported but the folder structure inside is not.
 Any folders inside the archive file are ignored.

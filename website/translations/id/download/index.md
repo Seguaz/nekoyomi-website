@@ -13,7 +13,7 @@ import ReleaseDate from "@theme/components/ReleaseDate.vue";
 import Changelog from "@theme/components/Changelog.vue";
 </script>
 
-# Unduh
+# Unduh {#download}
 
 Versi terbaru **Nekoyomi** dirilis **<ReleaseDate type="stable" />**.
 

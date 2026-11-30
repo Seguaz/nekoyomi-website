@@ -3,7 +3,7 @@ title: Recursos
 description: Os destaques do que o Nekoyomi adiciona ao Aniyomi.
 ---
 
-# Recursos
+# Recursos {#features}
 
 O **Nekoyomi** mantém tudo o que o [Aniyomi](https://github.com/aniyomiorg/aniyomi) faz e adiciona muito mais.
 Estes são os destaques, cada um com um link para onde é explicado.

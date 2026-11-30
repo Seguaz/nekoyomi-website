@@ -4,7 +4,7 @@ description: Jak Nekoyomi a tento web nakládají s vašimi daty.
 editLink: false
 ---
 
-# Zásady ochrany osobních údajů
+# Zásady ochrany osobních údajů {#privacy-policy}
 
 Nekoyomi je bezplatná aplikace s otevřeným zdrojovým kódem.
 Je poskytována zdarma a je určena k používání v takovém stavu, v jakém je.

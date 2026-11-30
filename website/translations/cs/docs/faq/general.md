@@ -4,7 +4,7 @@ titleTemplate: Často kladené otázky
 description: Často kladené otázky
 ---
 
-# Obecné
+# Obecné {#general}
 Často kladené otázky
 
 ## Co je Nekoyomi? {#what-is-nekoyomi}

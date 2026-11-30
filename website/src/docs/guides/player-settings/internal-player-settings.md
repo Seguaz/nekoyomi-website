@@ -4,23 +4,23 @@ titleTemplate: Player settings
 description: Internal player settings for the video player.
 ---
 
-# Internal player
+# Internal player {#internal-player}
 
 This section deals with settings for controls, display, picture-in-picture, and other settings that don't fit into any other categories.
 
-## Options
+## Options {#options}
 
-### At what point to mark the episode as seen <Badge type="info" text="85%" />
+### At what point to mark the episode as seen <Badge type="info" text="85%" /> {#at-what-point-to-mark-the-episode-as-seen}
 
 This setting lets you configure after watching how much percentage of episode should it be automatically marked as seen.
 
-#### 70% - 100% (5% increments)
+#### 70% - 100% (5% increments) {#_70-100-5-increments}
 - This option will mark the episode as seen after you watched the first 70% - 100% of the episode.
 
-### Preserve watch position on seen episodes <Badge text="On" type="info" />
+### Preserve watch position on seen episodes <Badge text="On" type="info" /> {#preserve-watch-position-on-seen-episodes}
 This option will preserve the watch position on episodes even after it's marked as seen.
 
-### Orientation <Badge type="info" text="Sensor landscape" />
+### Orientation <Badge type="info" text="Sensor landscape" /> {#orientation}
 
 This option lets you choose the default orientation of the player.
 - **Free** - The player will rotate depending on orientation of the device.
@@ -31,31 +31,31 @@ This option lets you choose the default orientation of the player.
 - **Reverse Landscape** - The player will always be in reverse landscape mode.
 - **Sensor Landscape** - The player will rotate between landscape and reverse landscape mode depending on the orientation of the device.
 
-## Controls
+## Controls {#controls}
 
-### Allow gesture in panels <Badge text="Off" type="info" />
+### Allow gesture in panels <Badge text="Off" type="info" /> {#allow-gesture-in-panels}
 
 Option to allow gestures while a panel is shown.
 
-### Show loading circle <Badge text="On" type="info" />
+### Show loading circle <Badge text="On" type="info" /> {#show-loading-circle}
 
 Option to show a loading circle while the video and tracks are being loaded.
 
-### Show current chapter indicator <Badge text="On" type="info" />
+### Show current chapter indicator <Badge text="On" type="info" /> {#show-current-chapter-indicator}
 
 Option to show the [Current chapter indicator](/docs/guides/video-player/#chapter).
 
-### Remember and switch to the last used brightness <Badge text="Off" type="info" />
+### Remember and switch to the last used brightness <Badge text="Off" type="info" /> {#remember-and-switch-to-the-last-used-brightness}
 
 This option toggles the ability to remember the last used brightness level.
 
-### Remember and switch to the last used volume <Badge text="Off" type="info" />
+### Remember and switch to the last used volume <Badge text="Off" type="info" /> {#remember-and-switch-to-the-last-used-volume}
 
 This option toggles the ability to remember the last used volume level.
 
-## Display
+## Display {#display}
 
-### Show content in display cutout <Badge text="On" type="info" />
+### Show content in display cutout <Badge text="On" type="info" /> {#show-content-in-display-cutout}
 This option toggles the margin to the left side of player so that phones with notches won't obstruct the player UI.
 
 ::: tabs
@@ -65,49 +65,49 @@ This option toggles the margin to the left side of player so that phones with no
 ![Display cutout turned off](/docs/guides/player-settings/display-cutout-off.webp =512x788)
 :::
 
-### Hide player controls when opening the player <Badge text="Off" type="info" />
+### Hide player controls when opening the player <Badge text="Off" type="info" /> {#hide-player-controls-when-opening-the-player}
 
 This option toggles the visibility of player controls while the player is opening.
 
-### Display volume as percentage <Badge text="On" type="info" />
+### Display volume as percentage <Badge text="On" type="info" /> {#display-volume-as-percentage}
 
 Option to display the volume as a percentage or as system volume.
 
-### Show system status bar with controls <Badge text="Off" type="info" />
+### Show system status bar with controls <Badge text="Off" type="info" /> {#show-system-status-bar-with-controls}
 
 Option to display the system bar alongside the player controls.
 
-### Reduce player animation <Badge text="Off" type="info" />
+### Reduce player animation <Badge text="Off" type="info" /> {#reduce-player-animation}
 
 Option to fade in and out the main player controls instead of sliding it in horizontally.
 
-### Hide player controls time <Badge type="info" text="4000 ms" />
+### Hide player controls time <Badge type="info" text="4000 ms" /> {#hide-player-controls-time}
 
 Time taken before the controls hides if nothing is pressed.
 
-### Panel opacity <Badge type="info" text="60%" />
+### Panel opacity <Badge type="info" text="60%" /> {#panel-opacity}
 
 Opacity of player [Panels](/docs/guides/video-player/panels).
 
-## Picture-in-Picture (PiP)
+## Picture-in-Picture (PiP) {#picture-in-picture-pip}
 
-### Enable the use of PiP mode <Badge text="Off" type="info" />
+### Enable the use of PiP mode <Badge text="Off" type="info" /> {#enable-the-use-of-pip-mode}
 
 This option toggles the Picture-In-Picture mode, allowing you to watch the video in a floating window while using other apps.
 
-### Show episode toasts when switching episodes in PiP mode <Badge text="On" type="info" />
+### Show episode toasts when switching episodes in PiP mode <Badge text="On" type="info" /> {#show-episode-toasts-when-switching-episodes-in-pip-mode}
 
 This option toggles the episode toasts that appear whenever a new episode starts playing while in PiP.
 
-### Automatically switch to PiP mode on exiting the player <Badge text="Off" type="info" />
+### Automatically switch to PiP mode on exiting the player <Badge text="Off" type="info" /> {#automatically-switch-to-pip-mode-on-exiting-the-player}
 
 This option toggles the automatic entry into PiP mode when exiting the player.
 
-### Replaces the "Skip 10 seconds option" with "Previous episode" <Badge text="Off" type="info" />
+### Replaces the "Skip 10 seconds option" with "Previous episode" <Badge text="Off" type="info" /> {#replaces-the-skip-10-seconds-option-with-previous-episode}
 
 Self-explanatory.
 
-## Hosters
+## Hosters {#hosters}
 
 ### Automatic source fallback <Badge text="Off" type="info" /> {#automatic-source-fallback}
 
@@ -118,19 +118,19 @@ While it searches, the player shows *"Source has no video, trying another…"*.
 This feature is still being tested and refined. Feedback is welcome on [Discord](https://discord.gg/ZAUadQD5EM).
 :::
 
-### Source priority
+### Source priority {#source-priority}
 
 The order in which sources are tried. It is shared with [migration](/docs/guides/source-migration#source-priority).
 
-## External player
+## External player {#external-player}
 
-### Always use external player <Badge text="Off" type="info" />
+### Always use external player <Badge text="Off" type="info" /> {#always-use-external-player}
 For those people who want to use external players like MX Player, VLC or MPV as a default player can toggle this option on.
 
-### External player preference <Badge text="None" type="info" />
+### External player preference <Badge text="None" type="info" /> {#external-player-preference}
 Shows you a list of players currently installed on your phone which are supported by Nekoyomi as an external player and lets you select your preferred one.
 
-#### None
+#### None {#none}
 - If the 'None' option is selected then Nekoyomi will present you with all the supported external players available on your phone when you tap on an episode to play it.
 
 ::: tip

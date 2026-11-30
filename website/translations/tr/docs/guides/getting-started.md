@@ -8,7 +8,7 @@ description: Nekoyomi'yi kurmanıza yardımcı olacak temel bilgiler.
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Başlarken
+# Başlarken {#getting-started}
 
 Nekoyomi'yi kurmanıza yardımcı olacak temel bilgiler.
 

@@ -107,6 +107,9 @@ const localeKeys = new Set(locales.map(l => l.key))
 
 const shortcodes = {
   nav: {
+    // Inline: a line that starts with <nav> (common in languages that put the verb last) stays a normal
+    // paragraph, instead of an HTML block that would drop the rest of the line.
+    inline: true,
     render({ to, lang }, env) {
       // Localized pages live in src/<locale>/; `lang="en"` keeps English names next to English text.
       const firstSegment = String(env?.relativePath ?? '').split('/')[0]

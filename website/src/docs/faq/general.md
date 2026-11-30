@@ -4,7 +4,7 @@ titleTemplate: Frequently Asked Questions
 description: Frequently Asked Questions
 ---
 
-# General
+# General {#general}
 Frequently Asked Questions
 
 ## What is Nekoyomi? {#what-is-nekoyomi}

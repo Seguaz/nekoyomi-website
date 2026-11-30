@@ -3,7 +3,7 @@ title: Funktionen
 description: Die Highlights dessen, was Nekoyomi zusätzlich zu Aniyomi bietet.
 ---
 
-# Funktionen
+# Funktionen {#features}
 
 **Nekoyomi** behält alles bei, was [Aniyomi](https://github.com/aniyomiorg/aniyomi) kann, und bringt noch vieles mehr mit.
 Hier sind die Highlights, jeweils mit einem Link zur passenden Erklärung.

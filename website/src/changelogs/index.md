@@ -11,7 +11,7 @@ next: false
 import ChangelogsList from "@theme/components/ChangelogsList.vue";
 </script>
 
-# Changelogs
+# Changelogs {#changelogs}
 
 Changelogs of all Nekoyomi stable releases, which are also available [on GitHub](https://github.com/Seguaz/Nekoyomi/releases).
 

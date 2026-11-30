@@ -13,7 +13,7 @@ import ReleaseDate from "@theme/components/ReleaseDate.vue";
 import Changelog from "@theme/components/Changelog.vue";
 </script>
 
-# ডাউনলোড
+# ডাউনলোড {#download}
 
 **Nekoyomi**-ৰ শেহতীয়া সংস্কৰণটো **<ReleaseDate type="stable" />** মুকলি কৰা হৈছিল।
 

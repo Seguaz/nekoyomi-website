@@ -3,7 +3,7 @@ title: Fonctionnalités
 description: Les points forts de ce que Nekoyomi ajoute à Aniyomi.
 ---
 
-# Fonctionnalités
+# Fonctionnalités {#features}
 
 **Nekoyomi** conserve tout ce que fait [Aniyomi](https://github.com/aniyomiorg/aniyomi) et y ajoute bien davantage.
 Voici les points forts, chacun avec un lien vers l'endroit où il est expliqué.

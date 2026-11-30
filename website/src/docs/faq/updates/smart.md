@@ -4,7 +4,7 @@ titleTemplate: Updates - Frequently Asked Questions
 description: Nekoyomi intelligently manages series updates to reduce the load on sources.
 ---
 
-# Smart updates
+# Smart updates {#smart-updates}
 
 Nekoyomi intelligently works to reduce the number of series in a global update to reduce the load on sources. To be updated, a series has to meet the following conditions:
 

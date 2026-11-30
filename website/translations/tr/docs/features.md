@@ -3,7 +3,7 @@ title: Özellikler
 description: Nekoyomi'nin Aniyomi'ye eklediği öne çıkan özellikler.
 ---
 
-# Özellikler
+# Özellikler {#features}
 
 **Nekoyomi**, [Aniyomi](https://github.com/aniyomiorg/aniyomi)'nin yaptığı her şeyi korur ve üzerine çok daha fazlasını ekler.
 Öne çıkanları aşağıda bulabilirsiniz; her birinde açıklandığı yerin bağlantısı var.

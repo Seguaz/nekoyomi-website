@@ -4,7 +4,7 @@ titleTemplate: Sıkça Sorulan Sorular
 description: Sıkça Sorulan Sorular
 ---
 
-# Genel
+# Genel {#general}
 Sıkça Sorulan Sorular
 
 ## Nekoyomi nedir? {#what-is-nekoyomi}

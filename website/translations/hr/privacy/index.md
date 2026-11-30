@@ -4,7 +4,7 @@ description: Kako Nekoyomi i ova web-stranica postupaju s vašim podacima.
 editLink: false
 ---
 
-# Pravila o privatnosti
+# Pravila o privatnosti {#privacy-policy}
 
 Nekoyomi je besplatna aplikacija otvorenog koda.
 Pruža se bez naknade i namijenjena je korištenju u postojećem obliku.

@@ -4,10 +4,10 @@ titleTemplate: Local source - Guides
 description: Advanced local series metadata editing for enhanced library organization.
 ---
 
-# Advanced editing
+# Advanced editing {#advanced-editing}
 Advanced local series metadata editing for enhanced library organization.
 
-## Editing local series details
+## Editing local series details {#editing-local-series-details}
 
 It is possible to add details to local series.
 Like series from other sources, you add information about the series such as the `author`, `artist`, `description`, and `genre` tags.
@@ -35,7 +35,7 @@ You can copy the following example and edit the details as needed:
 If you don't want to create the `details.json` file manually, you can use the android app [Koguma](https://github.com/ghostbear/koguma/releases/latest) or [this website](https://aniyomi-local.netlify.app/manga)
 :::
 
-## Editing chapter details
+## Editing chapter details {#editing-chapter-details}
 
 Similarly, the details of each chapter can be customized with a JSON file.
 
@@ -64,7 +64,7 @@ An example is as follows:
 As Nekoyomi will use the `chapter_number` key to match the chapters, the order of the JSON objects in the list does not matter.
 :::
 
-## Using a custom cover image
+## Using a custom cover image {#using-a-custom-cover-image}
 
 It is also possible to use a custom image as a cover for each local series.
 

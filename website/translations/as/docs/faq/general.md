@@ -4,7 +4,7 @@ titleTemplate: সঘনাই সোধা প্ৰশ্ন
 description: সঘনাই সোধা প্ৰশ্ন
 ---
 
-# সাধাৰণ
+# সাধাৰণ {#general}
 সঘনাই সোধা প্ৰশ্ন
 
 ## Nekoyomi কি? {#what-is-nekoyomi}

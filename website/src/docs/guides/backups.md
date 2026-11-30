@@ -4,7 +4,7 @@ titleTemplate: Guides
 description: Backups helps you prevent losing your library if something happens.
 ---
 
-# Backups
+# Backups {#backups}
 
 Backups in **Nekoyomi** are compatible between different versions of the app.
 
@@ -17,9 +17,9 @@ Backups in **Nekoyomi** are compatible between different versions of the app.
 ![Backup and Restore](/docs/guides/backups/backup.dark.webp#dark =414x194)
 :::
 
-## General backup details
+## General backup details {#general-backup-details}
 
-### What's included in a backup?
+### What's included in a backup? {#what-s-included-in-a-backup}
 - **Titles**
 - **Categories**
 - **Watched episodes / Read chapters** for titles in Library
@@ -30,12 +30,12 @@ Backups in **Nekoyomi** are compatible between different versions of the app.
 - **Extensions** used
 - **Settings** including app settings and source-specific settings
 
-### What's NOT included in a backup?
+### What's NOT included in a backup? {#what-s-not-included-in-a-backup}
 - **Watching/Reading history** of titles NOT in library
 - **Downloaded** episodes/chapters including [local source](/docs/faq/browse/local-source.md) episodes/chapters
 - **Custom covers**
 
-## Restoring a backup
+## Restoring a backup {#restoring-a-backup}
 Restoring a backup can be done through the "Data and storage" settings.
 
 To ensure a smooth restoration process, remember to:
@@ -45,13 +45,13 @@ To ensure a smooth restoration process, remember to:
 
 Before starting to import the selected backup, the app will remind the user of these.
 
-### Transferring downloads to a new installation
+### Transferring downloads to a new installation {#transferring-downloads-to-a-new-installation}
 You can transfer downloaded series episodes/chapters from one version of **Nekoyomi** to another
 by correctly specifying the Download Location.
 
-## Suggestions for backups
+## Suggestions for backups {#suggestions-for-backups}
 
-### Enabling automatic backups
+### Enabling automatic backups {#enabling-automatic-backups}
 It is highly recommended to enable automatic backups to ensure you can recover in case of any issues.
 
 ::: tip How to enable automatic backups
@@ -64,7 +64,7 @@ This way, you can recover from catastrophic failures.
 ![Automatic Backups](/docs/guides/backups/automatic_backups.dark.webp#dark =414x402)
 :::
 
-### Syncing backups with external cloud services
+### Syncing backups with external cloud services {#syncing-backups-with-external-cloud-services}
 Cross device sync in **Nekoyomi** is not currently available, but users can use
 [Autosync for Google Drive](https://play.google.com/store/apps/details?id=com.ttxapps.drivesync)
 in order to sync backup files to Drive automatically with the following steps:
@@ -76,7 +76,7 @@ in order to sync backup files to Drive automatically with the following steps:
 Users who are familiar with [FolderSync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite)
 or [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) can setup auto sync of their backups similarly.
 
-## Additional information for forks
+## Additional information for forks {#additional-information-for-forks}
 
 ::: warning
 This section explores some extra details regarding forks (alternative versions of the app).

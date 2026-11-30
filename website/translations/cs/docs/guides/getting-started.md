@@ -8,7 +8,7 @@ description: Základní informace, které vám pomohou s nastavením Nekoyomi.
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Začínáme
+# Začínáme {#getting-started}
 
 Základní informace, které vám pomohou s nastavením Nekoyomi.
 

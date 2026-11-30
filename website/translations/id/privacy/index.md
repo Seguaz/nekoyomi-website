@@ -4,7 +4,7 @@ description: Cara Nekoyomi dan situs web ini menangani data Anda.
 editLink: false
 ---
 
-# Kebijakan privasi
+# Kebijakan privasi {#privacy-policy}
 
 Nekoyomi adalah aplikasi gratis dan sumber terbuka.
 Aplikasi ini disediakan tanpa biaya dan dimaksudkan untuk digunakan apa adanya.

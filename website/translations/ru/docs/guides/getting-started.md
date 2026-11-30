@@ -8,7 +8,7 @@ description: Основная информация, которая поможе�
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# Начало работы
+# Начало работы {#getting-started}
 
 Основная информация, которая поможет вам настроить Nekoyomi.
 

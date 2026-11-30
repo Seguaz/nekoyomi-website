@@ -4,7 +4,7 @@ titleTemplate: Guides
 description: For users who would like to download and organize their own media.
 ---
 
-# Local anime source
+# Local anime source {#local-anime-source}
 
 If you like to download and organize your media, then you want to know how to manage your own anime in Nekoyomi.
 
@@ -12,7 +12,7 @@ If you like to download and organize your media, then you want to know how to ma
 This page explores some advanced features.
 :::
 
-## Importing from the app
+## Importing from the app {#importing-from-the-app}
 
 The easiest way to add anime is to import them from **Nekoyomi** itself, without a file manager.
 
@@ -29,7 +29,7 @@ Long-press an anime in the Local anime source and choose **Delete from local** t
 If you import the same title again later, it starts fresh.
 :::
 
-## Creating local series
+## Creating local series {#creating-local-series}
 
 1. In the location you specified as your storage location (e.g., `/Nekoyomi/`), there should be a `localanime` folder. Place correctly structured series inside that (e.g. `/Nekoyomi/localanime/`).
 
@@ -41,7 +41,7 @@ If you add more episodes then you'll have to manually refresh the episode list (
 
 Supported episode formats are `.mp4` and `.mkv` video files.
 
-### Folder structure
+### Folder structure {#folder-structure}
 
 Nekoyomi requires a specific folder structure for local series to be correctly processed.
 Local anime will be read from the `localanime` folder.

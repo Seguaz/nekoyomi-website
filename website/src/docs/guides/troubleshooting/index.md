@@ -4,15 +4,15 @@ titleTemplate: Guides
 description: Facing source or app issues? Here's how to troubleshoot.
 ---
 
-# Troubleshooting
+# Troubleshooting {#troubleshooting}
 
 Facing source or app issues? Here's how to troubleshoot.
 
 Be sure to check the [Frequently Asked Questions](/docs/faq/general) for how to address common issues too.
 
-## WebView
+## WebView {#webview}
 
-### Accessing websites via WebView
+### Accessing websites via WebView {#accessing-websites-via-webview}
 Once you've entered a source/series, go to <nav to="webview">, or simply press the <nav to="webview-single"> icon directly inside a series.
 
 ::: tabs
@@ -29,14 +29,14 @@ Once you've entered a source/series, go to <nav to="webview">, or simply press t
 4. Close by tapping `X` at the top-left.
 :::
 
-### Clearing cookies and WebView data
+### Clearing cookies and WebView data {#clearing-cookies-and-webview-data}
 This resets your **WebView** to a clean state, including any login states.
 
 1. Navigate to <nav to="advanced">.
 1. Tap **Clear cookies**.
 1. Tap **Clear WebView data**.
 
-### WebView update
+### WebView update {#webview-update}
 To update **WebView**, you need to find what **WebView** implementation is used on your device.
 
 Typical default implementation depends on the Android version as follows:
@@ -60,16 +60,16 @@ Using non-standard **WebView** (like **Firefox**) might cause **Nekoyomi** to ma
 It's best to use the standard [Android System WebView](https://play.google.com/store/apps/details?id=com.google.android.webview) or [Google Chrome](https://play.google.com/store/apps/details?id=com.android.chrome).
 :::
 
-## Cloudflare
+## Cloudflare {#cloudflare}
 
 **Cloudflare**, an anti-bot mechanism, is used by some sources.
 Some sources intentionally have higher **Cloudflare** protection to deter apps like **Nekoyomi**.
 
-### Dealing with Cloudflare looping
+### Dealing with Cloudflare looping {#dealing-with-cloudflare-looping}
 Certain sources may employ more advanced **Cloudflare** protection, leading to **WebView** continuously reloading when bypassing using the above solution.
 If this occurs, try [Accessing the Website via WebView](#accessing-websites-via-webview).
 
-### Changing your user agent
+### Changing your user agent {#changing-your-user-agent}
 A user agent string shares requester information with websites, potentially affecting **Cloudflare**'s bot detection.
 While some sources have specific user agent strings, most rely on the app's default.
 
@@ -86,17 +86,17 @@ While some sources have specific user agent strings, most rely on the app's defa
 Wait for the source to lower its protection or switch to different sources.
 :::
 
-## General
+## General {#general}
 
-### Obtaining crash/error logs
+### Obtaining crash/error logs {#obtaining-crash-error-logs}
 For crash investigations, navigate to <nav to="advanced"> and tap **Dump crash logs**.
 
 ![Dump crashlogs](/docs/guides/troubleshooting/dump-crash-logs.dark.webp =512x386)
 
-### Obtaining more logs
+### Obtaining more logs {#obtaining-more-logs}
 To diagnose abnormal app behavior, record device logs using a [Logcat Reader](https://play.google.com/store/apps/details?id=com.dp.logcatapp).
 
-### App or extension installation issues
+### App or extension installation issues {#app-or-extension-installation-issues}
 Encountering problems while trying to install app or extension `.apk` files?
 Follow these steps:
 

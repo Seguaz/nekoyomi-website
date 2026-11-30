@@ -3,7 +3,7 @@ title: Funzionalità
 description: I punti salienti di ciò che Nekoyomi aggiunge ad Aniyomi.
 ---
 
-# Funzionalità
+# Funzionalità {#features}
 
 **Nekoyomi** mantiene tutto ciò che fa [Aniyomi](https://github.com/aniyomiorg/aniyomi) e ci aggiunge molto altro.
 Ecco i punti salienti, ognuno con un link alla pagina in cui viene spiegato.

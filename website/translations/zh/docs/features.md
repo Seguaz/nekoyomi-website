@@ -3,7 +3,7 @@ title: 功能
 description: Nekoyomi 在 Aniyomi 基础上新增功能的亮点。
 ---
 
-# 功能
+# 功能 {#features}
 
 **Nekoyomi** 保留了 [Aniyomi](https://github.com/aniyomiorg/aniyomi) 的全部功能，并在此基础上新增了许多内容。
 以下是其中的亮点，每一项都附有详细说明的链接。

@@ -8,7 +8,7 @@ description: معلومات أساسية لمساعدتك على إعداد Neko
 import { data as release } from "@theme/data/release.data"
 </script>
 
-# البدء
+# البدء {#getting-started}
 
 معلومات أساسية لمساعدتك على إعداد Nekoyomi.
 

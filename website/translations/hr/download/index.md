@@ -13,7 +13,7 @@ import ReleaseDate from "@theme/components/ReleaseDate.vue";
 import Changelog from "@theme/components/Changelog.vue";
 </script>
 
-# Preuzimanje
+# Preuzimanje {#download}
 
 Najnovija verzija aplikacije **Nekoyomi** objavljena je **<ReleaseDate type="stable" />**.
 

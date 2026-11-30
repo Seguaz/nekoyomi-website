@@ -3,7 +3,7 @@ title: Funcionalidades
 description: Os destaques do que o Nekoyomi acrescenta ao Aniyomi.
 ---
 
-# Funcionalidades
+# Funcionalidades {#features}
 
 O **Nekoyomi** mantém tudo o que o [Aniyomi](https://github.com/aniyomiorg/aniyomi) faz e acrescenta muito mais.
 Estes são os destaques, cada um com uma ligação para onde é explicado.

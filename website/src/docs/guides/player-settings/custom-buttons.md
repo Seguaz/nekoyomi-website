@@ -8,7 +8,7 @@ description: Edit and create custom buttons.
 import TitleIcon from "@theme/components/TitleIcon.vue";
 </script>
 
-# Custom buttons
+# Custom buttons {#custom-buttons}
 
 This section deals with custom buttons and how they work.
 
@@ -16,15 +16,15 @@ This section deals with custom buttons and how they work.
 This page explores some advanced features.
 :::
 
-## What are custom buttons?
+## What are custom buttons? {#what-are-custom-buttons}
 
 Custom buttons provide a way to execute lua code by pressing a button in the player. Nekoyomi also provides an interface to interact with some parts of the player. By default, Nekoyomi comes with a button to seek 85 seconds forward which is meant to skip intros. The duration can be changed by long pressing the button.
 
-## Adding a custom button
+## Adding a custom button {#adding-a-custom-button}
 
-To add a custom button, press the `Add` button in the bottom right. A button must have a unique title, along with some lua code that will be executed when pressed. Additionally, the custom button may include some code that will be executed when long pressed, and code that will be executed once on player startup.
+To add a custom button, press the **Add** button in the bottom right. A button must have a unique title, along with some lua code that will be executed when pressed. Additionally, the custom button may include some code that will be executed when long pressed, and code that will be executed once on player startup.
 
-## Editing a custom button
+## Editing a custom button {#editing-a-custom-button}
 
 The up or down arrow will determine the order of the custom buttons. Press the <TitleIcon name="custom_button_star"/>button to set a button as the primary one, <TitleIcon name="custom_button_edit"/>to edit a custom button, and <TitleIcon name="custom_button_delete"/>to delete a custom button.
 
@@ -32,7 +32,7 @@ The up or down arrow will determine the order of the custom buttons. Press the <
 Only one button can be set as a primary, which will appear in the player. The rest will appear in the [More](/docs/guides/video-player/sheets#more-sheet) sheet.
 :::
 
-## Examples
+## Examples {#examples}
 
 ::: details +85 s
 This one is added in as default. Tapping the custom button will seek ahead by the skip intro length, and long pressing will change the intro length for the anime.
@@ -84,13 +84,13 @@ aniyomi.int_picker("Change deband threshold", "%d", 0, 4096, 4, "deband-threshol
 ```
   :::
 
-## Advanced
+## Advanced {#advanced}
 
 Internally, buttons are dispatched through `mp.register_script_message()` with the name `call_button_<id>` and `call_button_<id>_long` where `<id>` is the button id (it is shown in the top right when editing a button). This means they can be invoked through a keybind for example. If `Double tap (center)` is set to `custom` under <nav to="gestures">, then `0x10002 script-message call_button_1_long` will invoke the long press of the custom button with id 1.
 
 Additionally, `$id` can be used as a placeholder in a custom button for its own id, and `$isPrimary` will result in a boolean whether the current button is the primary one. This can be useful if you only want to execute some code on startup if it's the primary one, see +85s for an example.
 
-## Lua interface
+## Lua interface {#lua-interface}
 
 Nekoyomi provides a lua interface that can be used both in custom buttons and in lua scripts.
 
@@ -98,91 +98,91 @@ Nekoyomi provides a lua interface that can be used both in custom buttons and in
 For compatibility with existing scripts and custom buttons, the interface keeps its original `aniyomi` name (e.g. `aniyomi.show_text`).
 :::
 
-### `aniyomi.show_text(text)`
+### `aniyomi.show_text(text)` {#aniyomi-show-text-text}
 
 Display some [Text](/docs/guides/video-player/#auto-play-is-off) on the player.
 
 * `text` (string) - The text to display.
 
-### `aniyomi.hide_ui()`
+### `aniyomi.hide_ui()` {#aniyomi-hide-ui}
 
 Hide the ui.
 
-### `aniyomi.show_ui()`
+### `aniyomi.show_ui()` {#aniyomi-show-ui}
 
 Show the ui.
 
-### `aniyomi.toggle_ui()`
+### `aniyomi.toggle_ui()` {#aniyomi-toggle-ui}
 
 Toggle the visibility of the ui.
 
-### `aniyomi.show_subtitle_settings()`
+### `aniyomi.show_subtitle_settings()` {#aniyomi-show-subtitle-settings}
 
 Show the [Subtitle settings](/docs/guides/video-player/panels#subtitle-settings) panel.
 
-### `aniyomi.show_subtitle_delay()`
+### `aniyomi.show_subtitle_delay()` {#aniyomi-show-subtitle-delay}
 
 Show the [Subtitle delay](/docs/guides/video-player/panels#subtitle-delay) panel.
 
-### `aniyomi.show_audio_delay()`
+### `aniyomi.show_audio_delay()` {#aniyomi-show-audio-delay}
 
 Show the [Audio delay](/docs/guides/video-player/panels#audio-delay) panel.
 
-### `aniyomi.show_video_filters()`
+### `aniyomi.show_video_filters()` {#aniyomi-show-video-filters}
 
 Show the [Video filters](/docs/guides/video-player/panels#video-filters) panel.
 
-### `aniyomi.show_software_keyboard()`
+### `aniyomi.show_software_keyboard()` {#aniyomi-show-software-keyboard}
 
 Show a keyboard on screen.
 
-### `aniyomi.hide_software_keyboard()`
+### `aniyomi.hide_software_keyboard()` {#aniyomi-hide-software-keyboard}
 
 Hide the on-screen keyboard.
 
-### `aniyomi.toggle_software_keyboard()`
+### `aniyomi.toggle_software_keyboard()` {#aniyomi-toggle-software-keyboard}
 
 Toggle the visibility of the on-screen keyboard.
 
-### `aniyomi.set_button_title(text)`
+### `aniyomi.set_button_title(text)` {#aniyomi-set-button-title-text}
 
 Set the title of the custom button.
 
 * `text` (string) - The text to set the button to.
 
-### `aniyomi.reset_button_title()`
+### `aniyomi.reset_button_title()` {#aniyomi-reset-button-title}
 
 Reset the custom button title.
 
-### `aniyomi.hide_button()`
+### `aniyomi.hide_button()` {#aniyomi-hide-button}
 
 Hide the primary button from the player.
 
-### `aniyomi.show_button()`
+### `aniyomi.show_button()` {#aniyomi-show-button}
 
 Show the primary button.
 
-### `aniyomi.toggle_button()`
+### `aniyomi.toggle_button()` {#aniyomi-toggle-button}
 
 Toggle the visibility of the primary button.
 
-### `aniyomi.previous_episode()`
+### `aniyomi.previous_episode()` {#aniyomi-previous-episode}
 
 Switch to the previous episode.
 
-### `aniyomi.next_episode()`
+### `aniyomi.next_episode()` {#aniyomi-next-episode}
 
 Switch to the next episode.
 
-### `aniyomi.pause()`
+### `aniyomi.pause()` {#aniyomi-pause}
 
 Pause the player.
 
-### `aniyomi.unpause()`
+### `aniyomi.unpause()` {#aniyomi-unpause}
 
 Resume the player.
 
-### `aniyomi.pauseunpause()`
+### `aniyomi.pauseunpause()` {#aniyomi-pauseunpause}
 
 Toggle pausing.
 
@@ -198,21 +198,21 @@ Seek to a position.
 
 * `value` (integer) - Position to seek to (in seconds).
 
-### `aniyomi.seek_by_with_text(value, text)`
+### `aniyomi.seek_by_with_text(value, text)` {#aniyomi-seek-by-with-text-value-text}
 
 Like [seek_by](#aniyomi-seek-by-value), but display some text in the seek ripple.
 
 * `value` (integer) - Seconds to seek by.
 * `text` (string) - Text to display.
 
-### `aniyomi.seek_to_with_text(value, text)`
+### `aniyomi.seek_to_with_text(value, text)` {#aniyomi-seek-to-with-text-value-text}
 
 Like [seek_to](#aniyomi-seek-to-value), but display some text in the seek ripple.
 
 * `value` (integer) - Position to seek to (in seconds).
 * `text` (string) - Text to display.
 
-### `aniyomi.int_picker(title, name_format, start, stop, step, property)`
+### `aniyomi.int_picker(title, name_format, start, stop, step, property)` {#aniyomi-int-picker-title-name-format-start-stop-step-property}
 
 Open up a wheel picker to set an integer value to a property.
 

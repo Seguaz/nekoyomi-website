@@ -4,7 +4,7 @@ titleTemplate: Domande frequenti
 description: Domande frequenti
 ---
 
-# Generale
+# Generale {#general}
 Domande frequenti
 
 ## Che cos'è Nekoyomi? {#what-is-nekoyomi}

@@ -4,7 +4,7 @@ titleTemplate: Foire aux questions
 description: Foire aux questions
 ---
 
-# Général
+# Général {#general}
 Foire aux questions
 
 ## Qu'est-ce que Nekoyomi ? {#what-is-nekoyomi}

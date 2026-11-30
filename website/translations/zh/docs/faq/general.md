@@ -4,7 +4,7 @@ titleTemplate: 常见问题
 description: 常见问题
 ---
 
-# 常规
+# 常规 {#general}
 常见问题
 
 ## 什么是 Nekoyomi？ {#what-is-nekoyomi}

@@ -23,6 +23,17 @@ const markdownConfig: MarkdownOptions = {
       })
       .use(tabsMarkdownPlugin)
       .use(shortcode_plugin, shortcodes)
+
+    // Explicit heading ids (`## Title {#id}`) must not end up in the "Permalink to" label read by screen readers.
+    md.core.ruler.push('clean_anchor_labels', (state) => {
+      for (const token of state.tokens) {
+        for (const child of token.children ?? []) {
+          const label = child.type === 'link_open' ? child.attrGet('aria-label') : null
+          if (label)
+            child.attrSet('aria-label', label.replace(/\s*\{#[^}]+\}/g, ''))
+        }
+      }
+    })
   },
 }
 

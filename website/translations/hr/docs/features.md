@@ -3,7 +3,7 @@ title: Značajke
 description: Najvažnije što Nekoyomi donosi povrh Aniyomija.
 ---
 
-# Značajke
+# Značajke {#features}
 
 **Nekoyomi** zadržava sve što radi [Aniyomi](https://github.com/aniyomiorg/aniyomi) i dodaje mnogo toga povrh.
 Ovo su najvažnije značajke, svaka s poveznicom na mjesto gdje je objašnjena.

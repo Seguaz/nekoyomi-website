@@ -4,7 +4,7 @@ titleTemplate: Часто задаваемые вопросы
 description: Часто задаваемые вопросы
 ---
 
-# Общее
+# Общее {#general}
 Часто задаваемые вопросы
 
 ## Что такое Nekoyomi? {#what-is-nekoyomi}

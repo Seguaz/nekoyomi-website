@@ -4,13 +4,13 @@ titleTemplate: Guides
 description: This section relates to the reading experience in the app and navigating the reader.
 ---
 
-# Reader settings
+# Reader settings {#reader-settings}
 
 This section relates to the reading experience in the app and navigating the reader.
 
-## Options
+## Options {#options}
 
-### Default reading mode <Badge type="info" text="Paged (right to left)" />
+### Default reading mode <Badge type="info" text="Paged (right to left)" /> {#default-reading-mode}
 
 This setting sets the reader's default direction when you open a series.
 
@@ -39,7 +39,7 @@ Long strip but with a little space between pages.
 You can change viewer for different series by going to the series, opening a chapter, tapping the middle of the screen, pressing the gear icon, and selecting a different viewer in **Viewer for this series**.
 :::
 
-### Double tap animation speed <Badge type="info" text="Normal" />
+### Double tap animation speed <Badge type="info" text="Normal" /> {#double-tap-animation-speed}
 Double tap animation speed changes the speed in which the zoom happens when double tapping.
 
 ::: tabs
@@ -51,25 +51,25 @@ TBA
 TBA
 :::
 
-### Show reading mode <Badge type="info" text="On" />
+### Show reading mode <Badge type="info" text="On" /> {#show-reading-mode}
 Briefly show current mode when reader is opened
 
-### Show tap zones overlay <Badge type="info" text="Off" />
+### Show tap zones overlay <Badge type="info" text="Off" /> {#show-tap-zones-overlay}
 TBA
 
-### 32-bit color <Badge type="info" text="Off" />
+### 32-bit color <Badge type="info" text="Off" /> {#_32-bit-color}
 This setting decodes images in `ARGB888` format to allow the reader to display more colors.
 
 ::: warning
 This setting will only show up on devices running **Android 8.0** or higher.
 :::
 
-### Animate page transitions <Badge type="info" text="On" />
+### Animate page transitions <Badge type="info" text="On" /> {#animate-page-transitions}
 This setting applies a smooth transition when tapping to change page.
 
-## Display
+## Display {#display}
 
-### Default rotation type <Badge type="info" text="Free" />
+### Default rotation type <Badge type="info" text="Free" /> {#default-rotation-type}
 
 This allows you to control how the screen is going to be oriented.
 
@@ -88,7 +88,7 @@ TBA
 TBA
 :::
 
-### Background color <Badge type="info" text="Black" />
+### Background color <Badge type="info" text="Black" /> {#background-color}
 
 ::: tabs
 == Black
@@ -105,33 +105,33 @@ Automatically sets the color based on the content of your page.
 The reader's own settings sheet (**General** tab) also has a **Beige** background: a warm, paper-like color with sepia text.
 :::
 
-### Fullscreen <Badge type="info" text="On" />
+### Fullscreen <Badge type="info" text="On" /> {#fullscreen}
 TBA
 
-### Show content in cutout area <Badge type="info" text="On" />
+### Show content in cutout area <Badge type="info" text="On" /> {#show-content-in-cutout-area}
 TBA
 
-### Keep screen on <Badge type="info" text="On" />
+### Keep screen on <Badge type="info" text="On" /> {#keep-screen-on}
 TBA
 
-### Show page number <Badge type="info" text="On" />
+### Show page number <Badge type="info" text="On" /> {#show-page-number}
 TBA
 
-## Reading
+## Reading {#reading}
 
-### Skip chapters marked read <Badge type="info" text="Off" />
+### Skip chapters marked read <Badge type="info" text="Off" /> {#skip-chapters-marked-read}
 TBA
 
-### Skip filtered chapters <Badge type="info" text="On" />
+### Skip filtered chapters <Badge type="info" text="On" /> {#skip-filtered-chapters}
 TBA
 
-### Skip duplicate chapters <Badge type="info" text="Off" />
+### Skip duplicate chapters <Badge type="info" text="Off" /> {#skip-duplicate-chapters}
 TBA
 
-### Always show chapter transition <Badge type="info" text="On" />
+### Always show chapter transition <Badge type="info" text="On" /> {#always-show-chapter-transition}
 TBA
 
-## Pages
+## Pages {#pages}
 
 ### Tap zones <Badge type="info" text="Default" /> {#tap-zones-pages}
 
@@ -163,7 +163,7 @@ Changes so that the tap zones are flipped vertically.
 Changes so that the tap zones are flipped horizontally and vertically.
 :::
 
-### Scale type <Badge type="info" text="Fit screen" />
+### Scale type <Badge type="info" text="Fit screen" /> {#scale-type}
 
 ::: tabs
 == Fit screen
@@ -180,7 +180,7 @@ Changes so that the tap zones are flipped horizontally and vertically.
 ![Smart fit](/docs/guides/reader-settings/scale-type_smart-fit.webp =512x788)
 :::
 
-### Zoom start position <Badge type="info" text="Automatic" />
+### Zoom start position <Badge type="info" text="Automatic" /> {#zoom-start-position}
 
 ::: tabs
 == Automatic
@@ -202,19 +202,19 @@ Changes so that the tap zones are flipped horizontally and vertically.
 ![Cropping borders](/docs/guides/reader-settings/crop-borders_on.webp =512x788)
 :::
 
-### Automatically zoom into wide images <Badge type="info" text="On" />
+### Automatically zoom into wide images <Badge type="info" text="On" /> {#automatically-zoom-into-wide-images}
 TBA
 
-### Pan wide images <Badge type="info" text="On" />
+### Pan wide images <Badge type="info" text="On" /> {#pan-wide-images}
 TBA
 
 ### Split wide pages <Badge type="info" text="Off" /> {#split-wide-pages}
 TBA
 
-### Rotate wide pages to fit <Badge type="info" text="Off" />
+### Rotate wide pages to fit <Badge type="info" text="Off" /> {#rotate-wide-pages-to-fit}
 TBA
 
-## Long strip
+## Long strip {#long-strip}
 
 ### Tap zones <Badge type="info" text="Default" /> {#tap-zones-longstrip}
 
@@ -246,10 +246,10 @@ TBA
 TBA
 :::
 
-### Side padding <Badge type="info" text="None" />
+### Side padding <Badge type="info" text="None" /> {#side-padding}
 TBA
 
-### Sensitivity for hiding menu on scroll <Badge type="info" text="Low" />
+### Sensitivity for hiding menu on scroll <Badge type="info" text="Low" /> {#sensitivity-for-hiding-menu-on-scroll}
 
 ::: tabs
 == Highest
@@ -268,25 +268,25 @@ TBA
 ### Split wide pages <Badge type="info" text="Off" /> {#split-wide-longstrip}
 TBA
 
-### Double tap to zoom <Badge type="info" text="On" />
+### Double tap to zoom <Badge type="info" text="On" /> {#double-tap-to-zoom}
 TBA
 
-### Auto-scroll
+### Auto-scroll {#auto-scroll}
 
 Tap the ▶ **Auto-scroll** button in the reader menu to scroll hands-free.
 Change the speed with **Auto-scroll speed** in the reader's settings sheet.
 Auto-scroll keeps going after you swipe manually, and the screen stays on while it runs.
 
-## Navigation
+## Navigation {#navigation}
 TBA
 
-### Volume keys <Badge type="info" text="Off" />
+### Volume keys <Badge type="info" text="Off" /> {#volume-keys}
 TBA
 
-## Actions
+## Actions {#actions}
 
-### Show on long tap <Badge type="info" text="On" />
+### Show on long tap <Badge type="info" text="On" /> {#show-on-long-tap}
 TBA
 
-### Save pages into separate folders <Badge type="info" text="Off" />
+### Save pages into separate folders <Badge type="info" text="Off" /> {#save-pages-into-separate-folders}
 TBA

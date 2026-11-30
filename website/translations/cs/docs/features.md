@@ -3,7 +3,7 @@ title: Funkce
 description: To nejdůležitější, co Nekoyomi přidává k Aniyomi.
 ---
 
-# Funkce
+# Funkce {#features}
 
 **Nekoyomi** umí vše, co umí [Aniyomi](https://github.com/aniyomiorg/aniyomi), a přidává k tomu spoustu dalšího.
 Tady je to nejdůležitější, u každé položky s odkazem na podrobné vysvětlení.
